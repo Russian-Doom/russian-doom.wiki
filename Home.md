@@ -12,5 +12,5 @@ Welcome to Russian Doom Wiki!
 
 History of changes across all versions:
 
-| [Changelog](https://github.com/JNechaevsky/russian-doom/wiki/Changelog)               | История версий                    |
+| [Changelog](https://github.com/JNechaevsky/russian-doom/wiki/Changelog)               | [История версий](https://github.com/JNechaevsky/russian-doom/wiki/Changelog-(Rus))                    |
 | ----------------------- | -------------------------- |
