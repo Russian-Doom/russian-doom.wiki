@@ -1,3 +1,5 @@
+Welcome to Russian Doom Wiki!
+
 | English                 | Русский                    |
 | ----------------------- | -------------------------- |
 | [1. About](https://github.com/JNechaevsky/russian-doom/wiki/ReadMe-(Eng)#1-about)                | О проекте                  |
@@ -7,3 +9,8 @@
 | [5. Gameplay enhancements](https://github.com/JNechaevsky/russian-doom/wiki/ReadMe-(Eng)#5-gameplay-enhancements)     | Предыстория проекта        |
 | [6. Project background](https://github.com/JNechaevsky/russian-doom/wiki/ReadMe-(Eng)#6-project-background)     | Предыстория проекта        |
 | [7. Acknowledgments](https://github.com/JNechaevsky/russian-doom/wiki/ReadMe-(Eng)#7-acknowledgments)         | Благодарности              |
+
+History of changes across all versions:
+
+| [Changelog](https://github.com/JNechaevsky/russian-doom/wiki/Changelog)               | История версий                    |
+| ----------------------- | -------------------------- |
