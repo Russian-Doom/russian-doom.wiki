@@ -61,7 +61,7 @@ Freedoom: Phase 2 ............................. FREEDOOM2.WAD
 Heretic Beta / Shareware ...................... HERETIC1.WAD
 Heretic / Shadows of the Serpent Riders ....... HERETIC.WAD
 Hexen Demo / Hexen ............................ HEXEN.WAD
-Hexen: Deathkings of the Dark Citadel ......... HEXEN.WAD and HEX-DD.WAD
+Hexen: Deathkings of the Dark Citadel ......... HEXEN.WAD and HEXDD.WAD
 ```
 	
 _Note that HACX, Strife and Chex Quest are not translated and not supported._
