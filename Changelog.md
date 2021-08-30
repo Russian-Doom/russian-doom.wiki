@@ -1,4 +1,4 @@
-## Russian Doom 5.0 (??/??/2021)
+## Russian Doom 5.0 (2021-??-??)
 
 Project five years anniversary!
 
@@ -34,7 +34,7 @@ Project five years anniversary!
 * Various performance and stability improvements.
 * Windows XP supported again (only for Win-32 version).
 
-## Russian Heretic 5.0 (??/??/2021)
+## Russian Heretic 5.0 (2021-??-??)
 
 * Following improvements has been implemented to significantly increase rendering performance (thanks Lee Killough, Colin Phipps and Andrey Budko):
   * Sprite sorting over the sectors.
@@ -116,7 +116,21 @@ autoload_retail_pwad4         ""
 * A hash table now used for faster spawning lookup (thanks Lee Killough).
 * Increase zoom/panning speed in automap.
 
+## Russian Hexen 4.2 (2021-07-03)
 
+This is a small, but critical update, nothing changed much since previous 4.1 version. Most of work has been done on Doom and Heretic (massive updates in progress) games, and once they will be updated, a necessary attention will be given to Hexen. Please stay tuned.
+
+* Fixed a nasty bug with map objects, casing an serious overflow and possible game crashing (notably on MAP10 and few others). Thanks **Anton**, **Ilko** and **Civvie 11** for pointing out and reproducing explanations, as well as thanks **Dasperal** for proper fix!
+* Updated Midiproc program and added support for tracker music format (when music system is set to "Midi/Mp3/Ogg/Flac/Tracker").
+* Text remainings will be properly cleared from Status bar in Main and Skill menu.
+* Default aspect ratio changed to 16:9.
+* Window position will be remembered after quit.
+* Setup: improved big font for high DPI.
+* Improved program portability (thanks **Dasperal**).
+* Implemented support for savegame files location by command line parameter: `-savedir <path>` (thanks **Dasperal**).
+* Implemented support for GUS patches location by command line parameter: `-gus_patches <path>`. Default location can also be set in config file, `gus_patch_path` variable (thanks **Dasperal**).
+
+![fixed](https://user-images.githubusercontent.com/21193394/124345650-ec63fe00-dbe2-11eb-8f8a-61e77cf43003.png)
 
 ## Russian Doom 4.7.1 (05/04/2021)
 
