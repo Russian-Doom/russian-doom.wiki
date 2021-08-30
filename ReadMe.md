@@ -39,6 +39,8 @@ Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 display 
 
 ## 1.1 Port specifics
 
+Doom engine:
+
 | Feature | Availability |
 | ----------------------- | -------------------------- |
 | Static engine limits removing | Yes |
