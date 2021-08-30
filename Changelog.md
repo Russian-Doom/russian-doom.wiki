@@ -6,8 +6,8 @@ Project five years anniversary!
   * Sprite sorting over the sectors.
   * Visplane hashing.
   * Improved solidsegs clipping.
-* Consolidated Keyboard and Mouse binding menus, multiple buttons can be bided to one action now (by Dasperal).
-* Fixed OPL music volume was to quite.
+* Consolidated Keyboard and Mouse binding menus, multiple buttons can be binded to one action now (by Dasperal).
+* Fixed OPL music volume was too low.
 * Fixed incorrect high damage dealt by crushers.
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
@@ -43,6 +43,7 @@ Project five years anniversary!
 * Implement low detail graphical mode.
 * Improved Options menu.
 * Implemented Key Bindings menu (by Dasperal).
+* Fixed OPL music volume was too low.
 * Removed `BLOCKMAP` lump limit, it will be recreated in case of necessity.
 * Added support for extended nodes in ZDBSP and DeePBSP formats.
 * Added 21:9 widescreen aspect, created by Nash Muhandes.
