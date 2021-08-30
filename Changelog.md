@@ -2,13 +2,19 @@
 
 Project five years anniversary!
 
+**Performance**
+
 * Following improvements has been implemented to significantly increase rendering performance (thanks Lee Killough, Colin Phipps and Andrey Budko):
   * Sprite sorting over the sectors.
   * Visplane hashing.
   * Improved solidsegs clipping.
+* A hash table now used for faster spawning lookup (thanks Lee Killough).
+* FPS counter upgraded to Performance counter: now it able to show both FPS and segs/visplanes/sprites counters.
+* Other various performance and stability improvements.
+
+**Improvements**
+
 * Consolidated Keyboard and Mouse binding menus, multiple buttons can be binded to one action now (by Dasperal).
-* Fixed OPL music volume was too low.
-* Fixed incorrect high damage dealt by crushers.
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
 * Improved program portability for various case like running from read-only network drive and others (by Dasperal).
@@ -19,36 +25,42 @@ Project five years anniversary!
 * Upgraded Midiproc program, fixed potential crash with changing digital music in some instances.
 * Implement selective status bar widget coloring (thanks Lord Taurus).
 * Floor raised by line special 67 can no longer be raised higher than ceiling level.
-* Fixed infinite corpse sliding in some rare cases.
 * Added support for DSSECRET sound if it's presented in PWAD (thanks Fabian Greffrath and Dwars).
 * Episode selection menu no longer closing after "buy a full trilogy" message.
 * Savegames location path can be specified by adding `-savedir path` command line parameter (by Dasperal).
 * GUS patches location path can be specified by adding `-gus_patches path` command line parameter (by Dasperal).
-* FPS counter upgraded to Performance counter: now it able to show both FPS and segs/visplanes/sprites counters.
 * Barrel explosion now using brightmapping for first two frames.
 * A non-compat version of Sigil can be loaded with registered version of Doom 1 (by Dasperal).
+
+**Fixes**
+
+* Fixed OPL music volume was too low.
+* Fixed incorrect high damage dealt by crushers.
+* Fixed infinite corpse sliding in some rare cases.
 * Fixed incorrect "Picked up two rockets" pickup message to "Picked up **a** two rockets." (thanks NightFright).
 * Fixed incorrect Blue Skull Key pickup message (thanks CthulhuInACan).
 * Fixed the automap bug which showed lines behind a closed door.
-* A hash table now used for faster spawning lookup (thanks Lee Killough).
-* Various performance and stability improvements.
 * Windows XP supported again (only for Win-32 version).
 
 ## Russian Heretic 5.0 (2021-??-??)
+
+**Performance**
 
 * Following improvements has been implemented to significantly increase rendering performance (thanks Lee Killough, Colin Phipps and Andrey Budko):
   * Sprite sorting over the sectors.
   * Visplane hashing.
   * Improved solidsegs clipping.
+* A hash table now used for faster spawning lookup (thanks Lee Killough).
+
+**Improvements**
+
 * Implement low detail graphical mode.
 * Improved Options menu.
 * Implemented Key Bindings menu (by Dasperal).
-* Fixed OPL music volume was too low.
 * Removed `BLOCKMAP` lump limit, it will be recreated in case of necessity.
 * Added support for extended nodes in ZDBSP and DeePBSP formats.
 * Added 21:9 widescreen aspect, created by Nash Muhandes.
 * Implemented optional extra translucency for some objects. Turned on by default, can be toggled in Gameplay/Visual menu.
-* Fixed vanilla bug when ambient sounds was stop playing ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
 * Messages will no properly disappear in paused and non-level states.
 * Implemented variable floating amplitude, can be toggled in Gameplay/Physical menu.
 * Added "Show ENDTEXT screen" menu item, can be toggled in Rendering menu.
@@ -66,32 +78,22 @@ Project five years anniversary!
 * Implemented water scrolling on any direction (on vanilla maps only).
 * Implement Z-axis sound attenuation, can be toggled in Gameplay/Audible menu.
 * Imp chunks no longer hanging partway on ledges.
-* Fixed automap scaling between levels. It is also hiding when player dies.
-* Improve splashes made by hitscan/missle attacks on liquid surfaces.
-* Fixed sky was affecting by lit torch.
+* Improved splashes made by hitscan/missle attacks on liquid surfaces.
 * Added swirling liquids feature, can be toggled in Gameplay/Visual menu.
 * Small Z momentum for Weredragon's ball smoke now applied.
 * Implemented messages timeout and fading effect.
 * Colored Status bar: changed armor type colors to more suitable (silver for Silver Shield, Gold for Enchanted shield), improved invulnerability color.
-* Fixed a bug when projectiles may sometimes pass though walls (mostly).
-* Fixed a bug when projectiles may sometimes disappear in ledges.
 * Implemented SFX and Music device hot-swapping.
-* Fixed missing brightmap for powered Gauntlets in idle states.
-* Fixed Tutti-Frutti on sky textures.
 * Implemented messages alignment feature (centered/left).
-* Fixed incorrect automap background.
-* Fix a bug when monsters was able to stuck into each other in the air or when placed into each other in map.
 * Implement blockmap bug fix (thanks Terry Hearst). Technical analysis available on following video: https://www.youtube.com/watch?v=-IYz6-KnvWU
 * Brightmap now applied to Sabreclaw's only death sequence.
 * Improved Undead Warrior and Disciple of D'Sparil brightmapping.
 * Added brightmap to Gargoyle's attacking sequence
-* Fixed infinite corpse sliding in some rare cases.
 * A small clipping now applied to Gargoyle's chunks.
 * Implemented a visual fading effect for missing key in status bar.
 * Water/lava/sludge splashes, smoke and Gargoyle's chunks now randomly flipped horizontally.
 * Dropped items no longer jittering on moving platforms.
 * Implement text skipping by pressing use/fire keys on interlude screens.
-* Fix vanilla bug with non-repeated demon scrolling on episode 3 ending.
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Implemented PWAD autoloading via config file. Usage example:
 ```
@@ -114,8 +116,24 @@ autoload_retail_pwad4         ""
 * Implement all artifact widgets / timers, available on Gameplay/Tactical menu.
 * Fixed rare crash while opening inventory menu.
 * Fixed the automap bug which showed lines behind a closed door.
-* A hash table now used for faster spawning lookup (thanks Lee Killough).
 * Increase zoom/panning speed in automap.
+
+**Fixes**
+* Fixed OPL music volume was too low.
+* Fixed vanilla bug when ambient sounds was stop playing ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
+* Fixed automap scaling between levels. It is also hiding when player dies.
+* Fixed sky was affecting by lit torch.
+* Fixed a bug when projectiles may sometimes pass though walls (mostly).
+* Fixed a bug when projectiles may sometimes disappear in ledges.
+* Fixed missing brightmap for powered Gauntlets in idle states.
+* Fixed Tutti-Frutti on sky textures.
+* Fixed incorrect automap background.
+* Fixed infinite corpse sliding in some rare cases.
+* Fixed a bug when monsters was able to stuck into each other in the air or when placed into each other in map.
+* Fixed vanilla bug with non-repeated demon scrolling on episode 3 ending.
+
+
+
 
 ## Russian Hexen 4.2 (2021-07-03)
 
