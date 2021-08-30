@@ -1,3 +1,40 @@
+## Russian Doom 5.0 (??/??/2021)
+
+Project five years anniversary!
+
+* Following improvements has been implemented to significantly increase rendering performance (thanks Lee Killough, Colin Phipps and Andrey Budko):
+  * Sprite sorting over the sectors.
+  * Visplane hashing.
+  * Improved solidsegs clipping.
+* Consolidated Keyboard and Mouse binding menus, multiple buttons can be bided to one action now (by Dasperal).
+* Fixed OPL music volume was to quite.
+* Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
+* Automap zoom/panning speed slightly increased.
+* Improved program portability for various case like running from read-only network drive and others (by Dasperal).
+* Added support for 16-bit sounds (thanks Fabian Greffrath).
+* Monsters no longer stuck in each other, even if placed in one spot in the map.
+* Implemented message fading effect.
+* Implemented messages alignment feature (left/centered).
+* Upgraded Midiproc program, fixed potential crash with changing digital music in some instances.
+* Implement selective status bar widget coloring (thanks Lord Taurus).
+* Floor raised by line special 67 can no longer be raised higher than ceiling level.
+* Fixed infinite corpse sliding in some rare cases.
+* Added support for DSSECRET sound if it's presented in PWAD (thanks Fabian Greffrath and Dwars).
+* Episode selection menu no longer closing after "buy a full trilogy" message.
+* Savegames location path can be specified by adding `-savedir path` command line parameter (by Dasperal).
+* GUS patches location path can be specified by adding `-gus_patches path` command line parameter (by Dasperal).
+* FPS counter upgraded to Performance counter: now it able to show both FPS and segs/visplanes/sprites counters.
+* Barrel explosion now using brightmapping for first two frames.
+* A non-compat version of Sigil can be loaded with registered version of Doom 1 (by Dasperal).
+* Fixed incorrect "Picked up two rockets" pickup message to "Picked up **a** two rockets." (thanks NightFright).
+* Fixed incorrect Blue Skull Key pickup message (thanks CthulhuInACan).
+* Various performance and stability improvements.
+* Windows XP supported again (only for Win-32 version).
+
+## Russian Heretic 5.0 (??/??/2021)
+
+* To be filled!
+
 ## Russian Doom 4.7.1 (05/04/2021)
 
 * Game now remember window posiotion after quit.
