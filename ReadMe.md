@@ -37,6 +37,17 @@ Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 display 
 <a name="1"></a><sup>[1](#1)</sup> Translation and restoration. No need to download anything, Beta is available "from the box" with command line parameter: `russian-doom.exe -beta`<br>
 <a name="2"></a><sup>[2](#2)</sup> As a total conversion with preserving and emulating important assets. Available "from the box" with command line parameter: `russian-doom.exe -jaguar`
 
+## 1.1 Port specifics
+
+| Feature | Availability |
+| ----------------------- | -------------------------- |
+| Static engine limits removing | Yes |
+| Support for extended nodes | Yes (DeePBSP and ZDBSP) |
+| Support for custom sprites and flats in PWAD | Yes |
+| Support for DeHackEd | Yes, as both `DEHACKED` PWAD lump and command line parameter `-deh filename.deh`, including BEX extensions and extended states range from [Doom Retro](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS) |
+| Demo compatibility | Low. All official IWAD demos are working fine, though. It is not recommended to use port for playing custom demos, recorded not in RD |
+| Support for `TRANMAP` lump | No, translucency tables are always generating automatically while startup |
+| Support for BOOM and it's extenstions | None implemented |
 
 ## 2. Install and startup
 
