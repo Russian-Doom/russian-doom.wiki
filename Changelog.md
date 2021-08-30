@@ -8,6 +8,7 @@ Project five years anniversary!
   * Improved solidsegs clipping.
 * Consolidated Keyboard and Mouse binding menus, multiple buttons can be bided to one action now (by Dasperal).
 * Fixed OPL music volume was to quite.
+* Fixed incorrect high damage dealt by crushers.
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
 * Improved program portability for various case like running from read-only network drive and others (by Dasperal).
@@ -28,12 +29,94 @@ Project five years anniversary!
 * A non-compat version of Sigil can be loaded with registered version of Doom 1 (by Dasperal).
 * Fixed incorrect "Picked up two rockets" pickup message to "Picked up **a** two rockets." (thanks NightFright).
 * Fixed incorrect Blue Skull Key pickup message (thanks CthulhuInACan).
+* Fixed the automap bug which showed lines behind a closed door.
+* A hash table now used for faster spawning lookup (thanks Lee Killough).
 * Various performance and stability improvements.
 * Windows XP supported again (only for Win-32 version).
 
 ## Russian Heretic 5.0 (??/??/2021)
 
-* To be filled!
+* Following improvements has been implemented to significantly increase rendering performance (thanks Lee Killough, Colin Phipps and Andrey Budko):
+  * Sprite sorting over the sectors.
+  * Visplane hashing.
+  * Improved solidsegs clipping.
+* Implement low detail graphical mode.
+* Improved Options menu.
+* Implemented Key Bindings menu (by Dasperal).
+* Removed `BLOCKMAP` lump limit, it will be recreated in case of necessity.
+* Added support for extended nodes in ZDBSP and DeePBSP formats.
+* Added 21:9 widescreen aspect, created by Nash Muhandes.
+* Implemented optional extra translucency for some objects. Turned on by default, can be toggled in Gameplay/Visual menu.
+* Fixed vanilla bug when ambient sounds was stop playing ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
+* Messages will no properly disappear in paused and non-level states.
+* Implemented variable floating amplitude, can be toggled in Gameplay/Physical menu.
+* Added "Show ENDTEXT screen" menu item, can be toggled in Rendering menu.
+* Implemented Level Select menu.
+* Vertical angles for staff/gauntlets/beak attacks now accounted while non-aimed mouse look.
+* Implement variable automap grid size.
+* Added option for horizontally linear sky scaling, can be toggled in Gameplay/Visual menu.
+* Implement colored health gem feature. Health gem can be colored with bright and dark colors, can be toggled in Gameplay/Visual menu.
+* Increased maximum amount of artifacts that can be set in the Level select menu to maximum carry amount (by Dasperal).
+* Implemented support for messages coloring.
+* Added back proper support for custom Status bar graphics (thanks Dwars).
+* Implemented extra statistics widgets, available in Display/Automap and Statistics menu.
+* Weapon bobbing now more smooth.
+* FPS/Performance widgets now drawing on top of everything.
+* Implemented water scrolling on any direction (on vanilla maps only).
+* Implement Z-axis sound attenuation, can be toggled in Gameplay/Audible menu.
+* Imp chunks no longer hanging partway on ledges.
+* Fixed automap scaling between levels. It is also hiding when player dies.
+* Improve splashes made by hitscan/missle attacks on liquid surfaces.
+* Fixed sky was affecting by lit torch.
+* Added swirling liquids feature, can be toggled in Gameplay/Visual menu.
+* Small Z momentum for Weredragon's ball smoke now applied.
+* Implemented messages timeout and fading effect.
+* Colored Status bar: changed armor type colors to more suitable (silver for Silver Shield, Gold for Enchanted shield), improved invulnerability color.
+* Fixed a bug when projectiles may sometimes pass though walls (mostly).
+* Fixed a bug when projectiles may sometimes disappear in ledges.
+* Implemented SFX and Music device hot-swapping.
+* Fixed missing brightmap for powered Gauntlets in idle states.
+* Fixed Tutti-Frutti on sky textures.
+* Implemented messages alignment feature (centered/left).
+* Fixed incorrect automap background.
+* Fix a bug when monsters was able to stuck into each other in the air or when placed into each other in map.
+* Implement blockmap bug fix (thanks Terry Hearst). Technical analysis available on following video: https://www.youtube.com/watch?v=-IYz6-KnvWU
+* Brightmap now applied to Sabreclaw's only death sequence.
+* Improved Undead Warrior and Disciple of D'Sparil brightmapping.
+* Added brightmap to Gargoyle's attacking sequence
+* Fixed infinite corpse sliding in some rare cases.
+* A small clipping now applied to Gargoyle's chunks.
+* Implemented a visual fading effect for missing key in status bar.
+* Water/lava/sludge splashes, smoke and Gargoyle's chunks now randomly flipped horizontally.
+* Dropped items no longer jittering on moving platforms.
+* Implement text skipping by pressing use/fire keys on interlude screens.
+* Fix vanilla bug with non-repeated demon scrolling on episode 3 ending.
+* Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
+* Implemented PWAD autoloading via config file. Usage example:
+```
+autoload_global_pwad1         "sfxpure.wad"
+autoload_global_pwad2         ""
+autoload_global_pwad3         ""
+autoload_global_pwad4         ""
+autoload_registered_pwad1     "..\regonly.wad"
+autoload_registered_pwad2     ""
+autoload_registered_pwad3     ""
+autoload_registered_pwad4     ""
+autoload_retail_pwad1         "E:\Games\CoolWads\spritefix.wad"
+autoload_retail_pwad2         ""
+autoload_retail_pwad3         ""
+autoload_retail_pwad4         ""
+```
+* Implemented ammo widget, available on Gameplay/Ammo Widget menu.
+* Replaced "Загружается уровень" with "Следующий уровень:" string.
+* Implemented various fixes in vanilla maps.
+* Implement all artifact widgets / timers, available on Gameplay/Tactical menu.
+* Fixed rare crash while opening inventory menu.
+* Fixed the automap bug which showed lines behind a closed door.
+* A hash table now used for faster spawning lookup (thanks Lee Killough).
+* Increase zoom/panning speed in automap.
+
+
 
 ## Russian Doom 4.7.1 (05/04/2021)
 
