@@ -17,6 +17,8 @@ Project five years anniversary!
 * Consolidated Keyboard and Mouse binding menus, multiple buttons can be binded to one action now (by Dasperal).
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
+* Savegames location path can be specified by adding `-savedir <path>` command line parameter (by Dasperal).
+* GUS patches location path can be specified by adding `-gus_patches <path>` command line parameter (by Dasperal).
 * Improved program portability for various case like running from read-only network drive and others (by Dasperal).
 * Added support for 16-bit sounds (thanks Fabian Greffrath).
 * Monsters no longer stuck in each other, even if placed in one spot in the map.
@@ -27,10 +29,9 @@ Project five years anniversary!
 * Floor raised by line special 67 can no longer be raised higher than ceiling level.
 * Added support for DSSECRET sound if it's presented in PWAD (thanks Fabian Greffrath and Dwars).
 * Episode selection menu no longer closing after "buy a full trilogy" message.
-* Savegames location path can be specified by adding `-savedir path` command line parameter (by Dasperal).
-* GUS patches location path can be specified by adding `-gus_patches path` command line parameter (by Dasperal).
 * Barrel explosion now using brightmapping for first two frames.
 * A non-compat version of Sigil can be loaded with registered version of Doom 1 (by Dasperal).
+* Map33 ("Betray") now accessible by pressing a secret exit switch on MAP02 (thanks Fabian Greffrath).
 
 **Fixes**
 
@@ -61,7 +62,7 @@ Project five years anniversary!
 * Added support for extended nodes in ZDBSP and DeePBSP formats.
 * Added 21:9 widescreen aspect, created by Nash Muhandes.
 * Implemented optional extra translucency for some objects. Turned on by default, can be toggled in Gameplay/Visual menu.
-* Messages will no properly disappear in paused and non-level states.
+* Messages will now properly disappear in paused and non-level states.
 * Implemented variable floating amplitude, can be toggled in Gameplay/Physical menu.
 * Added "Show ENDTEXT screen" menu item, can be toggled in Rendering menu.
 * Implemented Level Select menu.
@@ -69,7 +70,6 @@ Project five years anniversary!
 * Implement variable automap grid size.
 * Added option for horizontally linear sky scaling, can be toggled in Gameplay/Visual menu.
 * Implement colored health gem feature. Health gem can be colored with bright and dark colors, can be toggled in Gameplay/Visual menu.
-* Increased maximum amount of artifacts that can be set in the Level select menu to maximum carry amount (by Dasperal).
 * Implemented support for messages coloring.
 * Added back proper support for custom Status bar graphics (thanks Dwars).
 * Implemented extra statistics widgets, available in Display/Automap and Statistics menu.
@@ -117,6 +117,9 @@ autoload_retail_pwad4         ""
 * Fixed rare crash while opening inventory menu.
 * Fixed the automap bug which showed lines behind a closed door.
 * Increase zoom/panning speed in automap.
+* Savegames location path can be specified by adding `-savedir <path>` command line parameter (by Dasperal).
+* GUS patches location path can be specified by adding `-gus_patches <path>` command line parameter (by Dasperal).
+* Improved program portability for various case like running from read-only network drive and others (by Dasperal).
 
 **Fixes**
 * Fixed OPL music volume was too low.
