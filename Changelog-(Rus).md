@@ -23,29 +23,23 @@
 * Стали учитываться углы вертикального обзора при атаках посохом/рукавицами/клювом.
 * Добавлена возможность изменения сетки на карте.
 * Добавлена возможность линейного скейлинга текстуры неба. Включена по умолчанию, изменить можно в разделе Геймплей/Графика.
-* 
-* Implement colored health gem feature. Health gem can be colored with bright and dark colors, can be toggled in Gameplay/Visual menu.
-* Implemented support for messages coloring.
-* Added back proper support for custom Status bar graphics (thanks Dwars).
-* Implemented extra statistics widgets, available in Display/Automap and Statistics menu.
-* Weapon bobbing now more smooth.
-* FPS/Performance widgets now drawing on top of everything.
-* Implemented water scrolling on any direction (on vanilla maps only).
-* Implement Z-axis sound attenuation, can be toggled in Gameplay/Audible menu.
-* Imp chunks no longer hanging partway on ledges.
-* Improved splashes made by hitscan/missle attacks on liquid surfaces.
-* Added swirling liquids feature, can be toggled in Gameplay/Visual menu.
-* Small Z momentum for Weredragon's ball smoke now applied.
-* Implemented messages timeout and fading effect.
-* Colored Status bar: changed armor type colors to more suitable (silver for Silver Shield, Gold for Enchanted shield), improved invulnerability color.
-* Implemented SFX and Music device hot-swapping.
-* Implemented messages alignment feature (centered/left).
-* Implement blockmap bug fix (thanks Terry Hearst). Technical analysis available on following video: https://www.youtube.com/watch?v=-IYz6-KnvWU
-* Brightmap now applied to Sabreclaw's only death sequence.
-* Improved Undead Warrior and Disciple of D'Sparil brightmapping.
-* Added brightmap to Gargoyle's attacking sequence
-* A small clipping now applied to Gargoyle's chunks.
-* Implemented a visual fading effect for missing key in status bar.
+* Добавлена возможность окрашивания камня здоровья в статус-баре. Выключена по умолчанию, изменить можно в разделе Геймплей/Статус-бар.
+* Возвращена поддержка кастомных статус-баров (спасибо Dwars)
+* Добавлена возможность окрашивания сообщений, доступна в Экран/Сообщения и тексты.
+* Добавлены новые виджеты статистики, доступны в Экран/Карта и статистика.
+* Улучшено покачивание оружия.
+* Счётчик кадровой частоты теперь рисуется поверх всех меню/экранов.
+* Текстуры поверхности воды прокручивается в заданном направлении (только на оригинальных уровнях).
+* Добавлена возможность угасания звука по оси Z, доступна в Геймплей/Звук.
+* Ошмётки гаргулий более не зависают в воздухе на выступах.
+* Улучшены всплески при попадании атак в жидкие поверхности.
+* Добавлена улучшенная анимация жидкостей, доступна в Геймплей/Графика.
+* Добавлена возможность задать расположение, таймаут и плавное исчезновение сообщений.
+* Изменена логика окрашивания показателей брони в статус-баре, добавлен новый цвет для неуязвимости.
+* Реализована возможность "горячего" переключения звуковой и музыкальной системы, перезапуск программы более не требуется.
+* Добавлено исправление проблемы BLOCKMAP (спасибо Terry Hearst).
+* Улучшен брайтмаппинг некоторых спрайтов.ж
+* Добавлен визуальный эффект отсутствующего ключа при активации линии, требующей ключ.
 * Water/lava/sludge splashes, smoke and Gargoyle's chunks now randomly flipped horizontally.
 * Dropped items no longer jittering on moving platforms.
 * Implement text skipping by pressing use/fire keys on interlude screens.
