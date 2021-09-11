@@ -41,10 +41,10 @@
 * Улучшен брайтмаппинг некоторых спрайтов.ж
 * Добавлен визуальный эффект отсутствующего ключа при активации линии, требующей ключ.
 * Water/lava/sludge splashes, smoke and Gargoyle's chunks now randomly flipped horizontally.
-* Dropped items no longer jittering on moving platforms.
-* Implement text skipping by pressing use/fire keys on interlude screens.
-* Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
-* Implemented PWAD autoloading via config file. Usage example:
+* Выпавшие предметы более не трясуться на движущихся платформах.
+* Тексты в конце эпизодов можно пропскать нажатием кнопки атаки/стрельбы.
+* Линии карты перерисовываются значительно плавнее.
+* Добавлена возможность автоматической загрузки PWAD-файлов в конфигурационном файле. Пример использования:
 ```
 autoload_global_pwad1         "sfxpure.wad"
 autoload_global_pwad2         ""
@@ -59,9 +59,9 @@ autoload_retail_pwad2         ""
 autoload_retail_pwad3         ""
 autoload_retail_pwad4         ""
 ```
-* Implemented ammo widget, available on Gameplay/Ammo Widget menu.
-* Replaced "Загружается уровень" with "Следующий уровень:" string.
-* Implemented various fixes in vanilla maps.
+* Добавлен опциональный виджет боезапаса, доступен в одноимённом разделе меню Геймплея.
+* Текст "Загружается уровень" заменён на "Следующий уровень:".
+* Добавлен механизм внесения изменений на оригинальные уровни.
 * Implement all artifact widgets / timers, available on Gameplay/Tactical menu.
 * Fixed rare crash while opening inventory menu.
 * Fixed the automap bug which showed lines behind a closed door.
