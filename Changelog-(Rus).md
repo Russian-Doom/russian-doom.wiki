@@ -61,16 +61,16 @@ autoload_retail_pwad4         ""
 ```
 * Добавлен опциональный виджет боезапаса, доступен в одноимённом разделе меню Геймплея.
 * Текст "Загружается уровень" заменён на "Следующий уровень:".
-* Добавлен механизм внесения изменений на оригинальные уровни.
-* Implement all artifact widgets / timers, available on Gameplay/Tactical menu.
-* Fixed rare crash while opening inventory menu.
-* Fixed the automap bug which showed lines behind a closed door.
-* Increase zoom/panning speed in automap.
-* Savegames location path can be specified by adding `-savedir <path>` command line parameter (by Dasperal).
-* GUS patches location path can be specified by adding `-gus_patches <path>` command line parameter (by Dasperal).
-* Improved program portability for various case like running from read-only network drive and others (by Dasperal).
+* Добавлен механизм внесения исправлений на оригинальные уровни.
+* Добавлена возможность отображения всех активных артефактов и их таймеров, доступна в разделе Геймплей/Тактика.
+* Увеличена скорость приближения/отдаления и прокрутки карты.
+* Добавлена возможность указания папки с сохраненными играми: `-savedir <путь>` (Dasperal).
+* Добавлена возможность указания папки с патчами GUS `-gus_patches <путь>` (Dasperal).
+* Улучшена портативность программы (Dasperal).
 
 **Исправления**
+* Fixed rare crash while opening inventory menu.
+* Fixed the automap bug which showed lines behind a closed door.
 * Текстовые сообщения теперь корректно пропадают в неигровых стадиях.
 * Fixed OPL music volume was too low.
 * Fixed vanilla bug when ambient sounds was stop playing ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
