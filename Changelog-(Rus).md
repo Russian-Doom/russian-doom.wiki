@@ -69,22 +69,20 @@ autoload_retail_pwad4         ""
 * Улучшена портативность программы (Dasperal).
 
 **Исправления**
-* Fixed rare crash while opening inventory menu.
-* Fixed the automap bug which showed lines behind a closed door.
+* Исправлена потенциальная критическая ошибка при открытии инвентаря.
+* Исправлен оригинальный баг, при котором линии на карте могли прорисовываться за закрытой дверью.
 * Текстовые сообщения теперь корректно пропадают в неигровых стадиях.
-* Fixed OPL music volume was too low.
-* Fixed vanilla bug when ambient sounds was stop playing ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
-* Fixed automap scaling between levels. It is also hiding when player dies.
-* Fixed sky was affecting by lit torch.
-* Fixed a bug when projectiles may sometimes pass though walls (mostly).
-* Fixed a bug when projectiles may sometimes disappear in ledges.
-* Fixed missing brightmap for powered Gauntlets in idle states.
-* Fixed Tutti-Frutti on sky textures.
-* Fixed incorrect automap background.
-* Fixed infinite corpse sliding in some rare cases.
-* Fixed a bug when monsters was able to stuck into each other in the air or when placed into each other in map.
-* Fixed vanilla bug with non-repeated demon scrolling on episode 3 ending.
-* Windows XP supported again (only for Win-32 version).
+* Исправлена заниженная громкость синтеза OPL.
+* Исправлен оригинальный баг игры из за которого эмбиент-звуки прекращали проигрываться ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
+* Исправлен оригинальный баг игры из за которого карта могли некорректно отображаться после перехода на другой уровень.
+* Текстура неба более не изменяет освещение при активном факеле.
+* Практически полностью исправлен оригинальный баг, из за которого снаряды могли пролетать через стены.
+* Исправлен оригинальный баг, из за которого снаряды могли пропадать в выступах стен.
+* Исправлен баг Тутти-фрутти на текстурах неба.
+* Исправлено некорректное отображение фона карты.
+* Исправлено бесконечное скольжение трупов в редких случаях.
+* Монстры более не застревают друг в друге.
+* Возвращена поддержка Windows XP SP3 (только для Win-32 версии).
 
 
 
