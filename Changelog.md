@@ -1,4 +1,4 @@
-## Russian Doom 5.0 (2021-??-??)
+## Russian Doom 5.0 (2021-09-16)
 
 Project five years anniversary!
 
@@ -43,7 +43,7 @@ Project five years anniversary!
 * Fixed the automap bug which showed lines behind a closed door.
 * Windows XP supported again (only for Win-32 version).
 
-## Russian Heretic 5.0 (2021-??-??)
+## Russian Heretic 5.0 (2021-09-16)
 
 **Performance**
 
