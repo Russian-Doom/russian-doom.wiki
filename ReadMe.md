@@ -44,7 +44,7 @@ Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 display 
 | Static engine limits removed                         | ✔️ | ✔️ | ✔️ |
 | Support for extended nodes<br>(DeePBSP and ZDBSP formats) | ✔️ | ❌ | ✔️ |
 | Support for custom sprites<br>and flats in PWAD | ✔️ | ✔️ | ✔️ |
-| Support for DeHackEd<sup>[3](#3)</sup><br>of HeHackEd in Heretic | ✔️ | ❌ | ✔️ |
+| Support for DeHackEd<sup>[3](#3)</sup><br>or HeHackEd in Heretic | ✔️ | ❌ | ✔️ |
 | [Vanilla bugs](https://doomwiki.org/wiki/Engine_bug) fixed (mostly all) | ✔️ | ✔️ | ✔️ |
 | Support for `TRANMAP` lump | ❌ | ❌ | ❌ |
 | Support for BOOM/MBF<br>and it's extensions | ❌ | ❌ | ❌ |
