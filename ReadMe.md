@@ -39,18 +39,22 @@ Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 display 
 
 ## 1.1 Port specifics
 
-Doom engine:
+| Feature | Doom | Doom<br>(DOS) | Heretic |
+| ----------------------- | -------------------------- | -------------- | -- |
+| Static engine limits removed                         | ✔️ | ✔️ | ✔️ |
+| Support for extended nodes<br>(DeePBSP and ZDBSP formats) | ✔️ | ❌ | ✔️ |
+| Support for custom sprites<br>and flats in PWAD | ✔️ | ✔️ | ✔️ |
+| Support for DeHackEd<sup>[3](#3)</sup><br>of HeHackEd in Heretic | ✔️ | ❌ | ✔️ |
+| [Vanilla bugs](https://doomwiki.org/wiki/Engine_bug) fixed (mostly all) | ✔️ | ✔️ | ✔️ |
+| Support for `TRANMAP` lump | ❌ | ❌ | ❌ |
+| Support for BOOM/MBF<br>and it's extensions | ❌ | ❌ | ❌ |
 
-| Feature | Availability |
-| ----------------------- | -------------------------- |
-| Static engine limits removing | Yes. |
-| Support for extended nodes | Yes (DeePBSP and ZDBSP). |
-| Support for custom sprites and flats in PWAD | Yes. |
-| Support for DeHackEd | Yes, as both `DEHACKED` PWAD lump and command line parameter `-deh filename.deh`, including BEX extensions and extended states range from [Doom Retro](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS). |
-| Demo compatibility | Low. All official IWAD demos are working fine, though. It is not recommended to use port for playing custom demos, recorded not in RD. |
-| [Vanilla bugs](https://doomwiki.org/wiki/Engine_bug) fixed | Mostly all, as non-optional. Most of fixes aren't applied while playing/recording demo or in network game, but still, game mechanics is no longer 100% identical to vanilla executable and thus, port is not recommended for speedrunning purposes. |
-| Support for `TRANMAP` lump | No, translucency tables are always generating automatically while startup. |
-| Support for BOOM/MBF and it's extensions | None implemented. |
+<a name="3"></a><sup>[3](#3)</sup> _Lump or `-deh` parameter, including BEX extensions and extended states range from [Doom Retro](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS)._
+<br>
+
+**Across all games:**
+* **Demo compatibility:**  Low. All official IWAD demos are working fine, though. It is not recommended to use port for playing custom demos, recorded outside of port. 
+
 
 ## 2. Install and startup
 
