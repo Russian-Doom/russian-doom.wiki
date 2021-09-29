@@ -1,3 +1,9 @@
+## Russian Doom 5.1 (????-??-??)
+
+* Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
+* Implemented Color Tuning menu, available in Display Options, where is possible to adjust color saturtion and brightness values.
+
+
 ## Russian Doom 5.0 (2021-09-16)
 
 Project five years anniversary!
