@@ -1,7 +1,10 @@
 ## Russian Doom 5.1 (????-??-??)
 
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
-* Implemented Color Tuning menu, available in Display Options, where is possible to adjust color saturtion and brightness values.
+* Equalized music volume of all available synthezes (by Dasperal).
+* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
+* Fixed player was moving in reverse direction while using 256-400 `-turbo` values (thanks Brad Harding).
+* Amplitude of floating powerups can now be selected from low (default) / middle / high (same to Heretic).
 
 
 ## Russian Doom 5.0 (2021-09-16)
