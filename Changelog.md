@@ -2,6 +2,7 @@
 
 * Changed screen renderer from Direct3D to OpenGles2 which is working more effective for source port needs.
 * Removed CPU renderer from menu and config, but it's still available as fallback.
+* Chaning pixel smoothing in Rendering menu and setting reset no longer randomly chashing the game and freezing picture on Windows 11.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
 * Equalized music volume of all available synthezes (by Dasperal).
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
