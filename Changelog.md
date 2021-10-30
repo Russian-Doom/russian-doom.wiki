@@ -1,10 +1,25 @@
 ## Russian Doom 5.1 (????-??-??)
 
-* Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
+* Changed screen renderer from Direct3D to OpenGles2 which is working more effective for source port needs.
+* Removed CPU renderer from menu and config, but it's still available as fallback.
+* Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
 * Equalized music volume of all available synthezes (by Dasperal).
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
-* Fixed player was moving in reverse direction while using 256-400 `-turbo` values (thanks Brad Harding).
+* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
+* Fixed player was moving in reverse direction while using `256-400` of `-turbo` values (thanks Brad Harding).
 * Amplitude of floating powerups can now be selected from low (default) / middle / high (same to Heretic).
+* An "oof" sound is no longer audible for when key-locked door is opened and not visible.
+* Removed delay on intermission screen for counting secrets, if there are no secrets at map at all.
+* Improved crosshair highliting color logic (thanks Arthur Mauer).
+* Finally fixed potential crash on changing ammount of sound channels.
+* Sliding along diagonal two-sided blocking lines is now much smoother.
+* Following fixes has been consolidation into one optional feature "Collision physics" (avaialbe in "Gameplay/Physical" menu) and will be applied if feature is set to "Improved":
+  * BLOCKMAP bug fix.
+  * No wallrunning on horizontal walls.
+  * Fireballs no longer fly trough walls sometimes.
+  * Speed drop after impact on solid map objects.
+  * Smooth sliding and speed dropping after impact on two-sided blocking lines.
+* Fixed OPL music playing after changing PC Speaker/Digital SFX sound system.
 
 
 ## Russian Doom 5.0 (2021-09-16)
