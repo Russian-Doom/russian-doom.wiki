@@ -21,6 +21,7 @@
   * Speed drop after impact on solid map objects.
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 * Fixed OPL music playing after changing PC Speaker/Digital SFX sound system.
+* Fixed missing mirrored "You are here" arrow on intermission screens of Doom 1.
 
 
 ## Russian Doom 5.0 (2021-09-16)
