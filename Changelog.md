@@ -1,8 +1,8 @@
 ## Russian Doom 5.1 (????-??-??)
 
 * Changed screen renderer from Direct3D to OpenGles2 which is working more effective for source port needs.
-* Removed CPU renderer from menu and config, but it's still available as fallback.
-* Chaning pixel smoothing in Rendering menu and setting reset no longer randomly chashing the game and freezing picture on Windows 11.
+* Removed CPU renderer from menu and config, but it's still available as a fallback.
+* Chaning pixel smoothing in Rendering menu and setting reset no longer randomly chashing the game.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
 * Equalized music volume of all available synthezes (by Dasperal).
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
@@ -11,7 +11,7 @@
 * Amplitude of floating powerups can now be selected from low (default) / middle / high (same to Heretic).
 * An "oof" sound is no longer audible for when key-locked door is opened and not visible.
 * Removed delay on intermission screen for counting secrets, if there are no secrets at map at all.
-* Improved crosshair highliting color logic (thanks Arthur Mauer).
+* Improved crosshair highliting color logic (thanks autreart).
 * Finally fixed potential crash on changing ammount of sound channels.
 * Sliding along diagonal two-sided blocking lines is now much smoother.
 * Following fixes has been consolidation into one optional feature "Collision physics" (avaialbe in "Gameplay/Physical" menu) and will be applied if feature is set to "Improved":
