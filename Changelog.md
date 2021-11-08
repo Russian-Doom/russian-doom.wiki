@@ -1,6 +1,5 @@
 ## Russian Doom 5.1 (????-??-??)
 
-* Changed screen renderer from Direct3D to OpenGles2 which is working more effective for source port needs.
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Chaning pixel smoothing in Rendering menu and setting reset no longer randomly chashing the game.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
