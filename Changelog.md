@@ -1,5 +1,6 @@
 ## Russian Doom 5.1 (????-??-??)
 
+* Midiproc program for playing MIDI and ditital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Chaning pixel smoothing in Rendering menu and setting reset no longer randomly chashing the game.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
@@ -21,6 +22,8 @@
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 * Fixed OPL music playing after changing PC Speaker/Digital SFX sound system.
 * Fixed missing mirrored "You are here" arrow on intermission screens of Doom 1.
+* Added a «Horizontal Autoaiming» feature, available in «Gameplay/Tactical», which allows to manually adjust autoaiming settings.
+* Slighly improved distance formula for calculating Z axis sound attenuation.
 
 
 ## Russian Doom 5.0 (2021-09-16)
