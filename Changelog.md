@@ -42,6 +42,7 @@ Project five years anniversary!
 
 **Improvements**
 
+* **For Linux users:** Installation rules have changed, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Consolidated Keyboard and Mouse binding menus, multiple buttons can be binded to one action now (by Dasperal).
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
@@ -83,6 +84,7 @@ Project five years anniversary!
 
 **Improvements**
 
+* **For Linux users:** Installation rules have changed, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Implement low detail graphical mode.
 * Improved Options menu.
 * Implemented Key Bindings menu (by Dasperal).
@@ -170,6 +172,7 @@ autoload_retail_pwad4         ""
 
 This is a small, but critical update, nothing changed much since previous 4.1 version. Most of work has been done on Doom and Heretic (massive updates in progress) games, and once they will be updated, a necessary attention will be given to Hexen. Please stay tuned.
 
+* **For Linux users:** Installation rules have changed, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Fixed a nasty bug with map objects, casing an serious overflow and possible game crashing (notably on MAP10 and few others). Thanks **Anton**, **Ilko** and **Civvie 11** for pointing out and reproducing explanations, as well as thanks **Dasperal** for proper fix!
 * Updated Midiproc program and added support for tracker music format (when music system is set to "Midi/Mp3/Ogg/Flac/Tracker").
 * Text remainings will be properly cleared from Status bar in Main and Skill menu.
