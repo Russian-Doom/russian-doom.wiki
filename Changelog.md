@@ -2,7 +2,7 @@
 
 * Midiproc program for playing MIDI and ditital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
-* Chaning pixel smoothing in Rendering menu and setting reset no longer randomly chashing the game.
+* Chaning pixel smoothing in Rendering menu and setting reset no longer may randomly chash the game.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
 * Equalized music volume of all available synthezes (by Dasperal).
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
@@ -22,8 +22,12 @@
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 * Fixed OPL music playing after changing PC Speaker/Digital SFX sound system.
 * Fixed missing mirrored "You are here" arrow on intermission screens of Doom 1.
-* Added a «Horizontal Autoaiming» feature, available in «Gameplay/Tactical», which allows to manually adjust autoaiming settings.
+* Added a "Horizontal Autoaiming" feature, available in "Gameplay/Tactical", which allows to manually adjust autoaiming settings.
 * Slighly improved distance formula for calculating Z axis sound attenuation.
+* Slighly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
+* Implemented simple speaker test, available in Sound System menu.
+* Updated SDL library to version 2.0.18.
+* Improved compatibility with Windows 11.
 
 
 ## Russian Doom 5.0 (2021-09-16)
