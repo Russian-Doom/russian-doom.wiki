@@ -1,3 +1,28 @@
+## Russian Heretic 5.1 (????-??-??)
+
+* **For Linux users:** Changed Cmake option for building portable version, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
+* Removed graphical startup.
+* Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
+* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
+* Equalized music volume of all available synthesizers (by Dasperal).
+* Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
+* Added support for autoloading GOG.com release of Heretic.
+* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
+* Removed CPU renderer from menu and config, but it's still available as a fallback.
+* Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
+* Changed config file format. Config in the old format will be converted to the new one automatically. **Support of the old format will be removed in the next version** (by Dasperal).
+* Added ability to resize the window by changing only its width or height (by Dasperal).
+* Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
+* Reimplemented variable FPS capper.
+* Amplitude of floating powerups can now be selected from low (default) / middle / high.
+* Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
+* Implemented simple speaker test, available in Sound System menu.
+* Updated SDL library to version 2.0.18.
+* Improved compatibility with Windows 11.
+* Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
+* Extended gamepad support (by Dasperal).
+
+
 ## Russian Doom 5.1 (????-??-??)
 
 * **For Linux users:** Changed Cmake option for building portable version, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
@@ -9,7 +34,7 @@
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
 * An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
 * Fixed player was moving in reverse direction while using `256-400` of `-turbo` values (thanks Brad Harding).
-* Amplitude of floating powerups can now be selected from low (default) / middle / high (same to Heretic).
+* Amplitude of floating powerups can now be selected from low (default) / middle / high.
 * An "oof" sound is no longer audible for when key-locked door is opened and not visible.
 * Removed delay on intermission screen for counting secrets, if there are no secrets at map at all.
 * Improved crosshair highliting color logic (thanks autreart).
