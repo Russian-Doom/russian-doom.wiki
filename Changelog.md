@@ -1,5 +1,6 @@
 ## Russian Doom 5.1 (????-??-??)
 
+* **For Linux users:** Changed Cmake option for building portable version, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and ditital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Chaning pixel smoothing in Rendering menu and setting reset no longer may randomly chash the game.
@@ -24,10 +25,21 @@
 * Fixed missing mirrored "You are here" arrow on intermission screens of Doom 1.
 * Added a "Horizontal Autoaiming" feature, available in "Gameplay/Tactical", which allows to manually adjust autoaiming settings.
 * Slighly improved distance formula for calculating Z axis sound attenuation.
+* Added back HUD background detail level feature.
+* Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
 * Slighly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
 * Implemented simple speaker test, available in Sound System menu.
 * Updated SDL library to version 2.0.18.
 * Improved compatibility with Windows 11.
+* Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
+* Changed config file format. Config in the old format will be converted to the new one automatically. **Support of the old format will be removed in the next version** (by Dasperal).
+* Added ability to resize the window by changing only its width or height (by Dasperal).
+* Reimplemented variable FPS capper.
+* Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
+* Fixed missing status bar background in automap + wider status bar.
+* Fixed wrong SFX pitch after changing the sampling frequency.
+* Extended gamepad support (by Dasperal).
+* No opening sound for the opened door.
 
 
 ## Russian Doom 5.0 (2021-09-16)
