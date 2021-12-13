@@ -21,6 +21,13 @@
 * Improved compatibility with Windows 11.
 * Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
 * Extended gamepad support (by Dasperal).
+  * Analog value of an axis now represents the percentage of the player's max speed applied on this game tick.
+  * Added sensitivity slider for each gamepad axis. The analog value of an axis is multiplied by the number
+    based on the value of the sensitivity slider. Sensitivity 8 means multiplication by 1.0 and sensitivity 16 means multiplication by 2.0.
+  * Added dead zone slider for each gamepad axis. It determines the percentage of the analog value range around 0 treated as 0.
+  * Axes now can be treated as buttons and used in keybinds.
+  * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
+  * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/) to add mapping for your controller via an environment variable.
 
 
 ## Russian Doom 5.1 (????-??-??)
@@ -64,7 +71,15 @@
 * Fixed missing status bar background in automap + wider status bar.
 * Fixed wrong SFX pitch after changing the sampling frequency.
 * Extended gamepad support (by Dasperal).
+  * Analog value of an axis now represents the percentage of the player's max speed applied on this game tick.
+  * Added sensitivity slider for each gamepad axis. The analog value of an axis is multiplied by the number
+    based on the value of the sensitivity slider. Sensitivity 8 means multiplication by 1.0 and sensitivity 16 means multiplication by 2.0.
+  * Added dead zone slider for each gamepad axis. It determines the percentage of the analog value range around 0 treated as 0.
+  * Axes now can be treated as buttons and used in keybinds.
+  * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
+  * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/) to add mapping for your controller via an environment variable.
 * No opening sound for the opened door.
+* Fixed blinking while drawing ToB on intermission screen.
 
 
 ## Russian Doom 5.0 (2021-09-16)
