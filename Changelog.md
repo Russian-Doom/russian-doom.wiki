@@ -32,41 +32,46 @@
 
 ## Russian Doom 5.1 (????-??-??)
 
-* **For Linux users:** Changed Cmake option for building portable version, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
-* Midiproc program for playing MIDI and ditital music is no longer needed (thanks Roman Formin).
+* **For Linux users:** Changed Cmake option for building portable version,
+  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
+* Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
-* Chaning pixel smoothing in Rendering menu and setting reset no longer may randomly chash the game.
-* Fixed a bug when MIDI music was not able to play if full port path was containing spaces. GUS music still have same problem, but it can't be fixed via source port code.
-* Equalized music volume of all available synthezes (by Dasperal).
-* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturtion and color intensity values.
+* Channing pixel smoothing in Rendering menu and setting reset no longer may randomly chash the game.
+* Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
+  GUS music still have same problem, but it can't be fixed via source port code.
+* Equalized music volume of all available synthesizers (by Dasperal).
+* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
 * An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
 * Fixed player was moving in reverse direction while using `256-400` of `-turbo` values (thanks Brad Harding).
 * Amplitude of floating powerups can now be selected from low (default) / middle / high.
 * An "oof" sound is no longer audible for when key-locked door is opened and not visible.
 * Removed delay on intermission screen for counting secrets, if there are no secrets at map at all.
-* Improved crosshair highliting color logic (thanks autreart).
-* Finally fixed potential crash on changing ammount of sound channels.
+* Improved crosshair highlighting color logic (thanks autreart).
+* Finally, fixed potential crash on changing amount of sound channels.
 * Sliding along diagonal two-sided blocking lines is now much smoother.
-* Following fixes has been consolidation into one optional feature "Collision physics" (avaialbe in "Gameplay/Physical" menu) and will be applied if feature is set to "Improved":
+* Following fixes has been consolidation into one optional feature "Collision physics" (available in "Gameplay/Physical" menu)
+  and will be applied if feature is set to "Improved":
   * BLOCKMAP bug fix.
-  * No wallrunning on horizontal walls.
+  * No wall-running on horizontal walls.
   * Fireballs no longer fly trough walls sometimes.
   * Speed drop after impact on solid map objects.
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 * Fixed OPL music playing after changing PC Speaker/Digital SFX sound system.
 * Fixed missing mirrored "You are here" arrow on intermission screens of Doom 1.
 * Added a "Horizontal Autoaiming" feature, available in "Gameplay/Tactical", which allows to manually adjust autoaiming settings.
-* Slighly improved distance formula for calculating Z axis sound attenuation.
+* Slightly improved distance formula for calculating Z axis sound attenuation.
 * Added back HUD background detail level feature.
 * Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
-* Slighly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
+* Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
 * Implemented simple speaker test, available in Sound System menu.
 * Updated SDL library to version 2.0.18.
 * Improved compatibility with Windows 11.
 * Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
-* Changed config file format. Config in the old format will be converted to the new one automatically. **Support of the old format will be removed in the next version** (by Dasperal).
+* Changed config file format. Config in the old format will be converted to the new one automatically.
+  **Support of the old format will be removed in the next version** (by Dasperal).
 * Added ability to resize the window by changing only its width or height (by Dasperal).
-* Reimplemented variable FPS capper.
+* The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
+  _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
 * Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
 * Fixed missing status bar background in automap + wider status bar.
 * Fixed wrong SFX pitch after changing the sampling frequency.
@@ -77,7 +82,8 @@
   * Added dead zone slider for each gamepad axis. It determines the percentage of the analog value range around 0 treated as 0.
   * Axes now can be treated as buttons and used in keybinds.
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
-  * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/) to add mapping for your controller via an environment variable.
+  * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
+    to add mapping for your controller via an environment variable.
 * No opening sound for the opened door.
 * Fixed blinking while drawing ToB on intermission screen.
 
