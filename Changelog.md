@@ -71,7 +71,7 @@
   **Support of the old format will be removed in the next version** (by Dasperal).
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
-  _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
+  * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
 * Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
 * Fixed missing status bar background in automap + wider status bar.
 * Fixed wrong SFX pitch after changing the sampling frequency.
@@ -84,7 +84,7 @@
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
-* No opening sound for the opened door.
+* Removed opening sound for the opened door.
 * Fixed blinking while drawing ToB on intermission screen.
 
 
