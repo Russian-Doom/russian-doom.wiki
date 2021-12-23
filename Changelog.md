@@ -35,6 +35,13 @@
     to add mapping for your controller via an environment variable.
 * Add flipped weapons feature.
 * Slightly improved distance formula for calculating Z axis sound attenuation.
+* Following fixes has been consolidation into one optional feature "Collision physics" (available in "Gameplay/Physical" menu)
+  and will be applied if feature is set to "Improved":
+  * BLOCKMAP bug fix.
+  * No wall-running on horizontal walls.
+  * Fireballs no longer fly trough walls sometimes.
+  * Speed drop after impact on solid map objects.
+  * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 
 
 ## Russian Doom 5.1 (????-??-??)
