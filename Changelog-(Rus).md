@@ -45,7 +45,7 @@
   * Улучшенное скольжение вдоль диагональных линий.
 
 
-## Russian Doom 5.1 (????-??-??)
+## Russian Doom 5.1 (2021-12-26)
 
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
   см. [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1).
