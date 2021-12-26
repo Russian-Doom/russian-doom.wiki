@@ -44,13 +44,13 @@
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 
 
-## Russian Doom 5.1 (????-??-??)
+## Russian Doom 5.1 (2021-12-26)
 
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
-* Channing pixel smoothing in Rendering menu and setting reset no longer may randomly chash the game.
+* Channing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
   GUS music still have same problem, but it can't be fixed via source port code.
 * Equalized music volume of all available synthesizers (by Dasperal).
@@ -98,8 +98,8 @@
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
-* Removed opening sound for the opened door.
-* Fixed blinking while drawing ToB on intermission screen.
+* Removed opening sound for a door which already opened.
+* Fixed blinking while drawing Tower of Babel on intermission screen.
 
 
 ## Russian Doom 5.0 (2021-09-16)
