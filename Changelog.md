@@ -42,6 +42,7 @@
   * Fireballs no longer fly trough walls sometimes.
   * Speed drop after impact on solid map objects.
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
+* The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
 
 
 ## Russian Doom 5.1 (2021-12-26)
