@@ -400,6 +400,5 @@ Project's author would like to thank everyone for code, technical, linguistic, i
 
 - Heretic widescreen HUD by Hellser, Neoworm, TerminusEst13 and PSTrooper
 - Hexen widescreen HUD and weapons by Neoworm
-- Hexen menu background based on art by [ULTRAZEALOt](https://www.deviantart.com/ultrazealot/art/Hexen-Title-Screen-572468821) and released under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)
 
 * Gameplay features documentation and significant suggestions by [cubebert](https://github.com/cubebert-github)
