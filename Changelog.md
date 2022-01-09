@@ -17,6 +17,7 @@
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
+  In order to change the value of the slider by 10 at a time hold the "Run" button.
   * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
 * Amplitude of floating powerups can now be selected from low (default) / middle / high.
 * Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
@@ -43,6 +44,14 @@
   * Speed drop after impact on solid map objects.
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 * The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
+* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
+* Added automap marks feature. Color of the marks can be set in automap options menu. Added keybinds for "Add mark" and "Clear mark" actions.
+  To clear all marks use the "Clear mark" action while holding the "Run" button.
+  Automap marks are written in savegame. **This change breaks compatibility with old saves**.
+* Removed "Maximum zoom out" action from keybinds menu.
+* Added `RAVMUSxx` and `IDMUSxx` cheat codes where `xx` is episode and map number e.g. E3M7 => 37.
+* Current music is now written in savegame. **This change breaks compatibility with old saves**.
+* Added ability to delete savegame by pressing DEL.
 
 
 ## Russian Doom 5.1 (2021-12-26)
