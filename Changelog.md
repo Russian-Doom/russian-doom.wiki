@@ -1,3 +1,17 @@
+## Russian Doom 5.2 (????-??-??)
+
+* Added the ability to change the value of the FPS limit slider by 10 at a time by holding the "Run" button.
+* Current music is now written in savegame. **This change breaks compatibility with old saves**.
+* Removed limit of Automap marks.
+* Automap marks are now written in savegame. **This change breaks compatibility with old saves**.
+* Added the ability to move and zoom automap faster by holding the "Run" button.
+* Replaced "Clear all marks" action with "Clear last mark" action.
+  To clear all marks use the "Clear last mark" action while holding the "Run" button.
+* Added option for changing marks color in automap options menu.
+* Removed "Grid size" option form automap options menu.
+* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
+
+
 ## Russian Heretic 5.1 (????-??-??)
 
 * **For Linux users:** Changed Cmake option for building portable version,
