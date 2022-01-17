@@ -68,6 +68,54 @@
 * Added ability to delete savegame by pressing DEL.
 
 
+## Russian Hexen 5.0 (????-??-??)
+
+**Technical**
+* **For Linux users:** Changed Cmake option for building portable version,
+  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
+* Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
+* Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
+  GUS music still have same problem, but it can't be fixed via source port code.
+* Equalized music volume of all available synthesizers (by Dasperal).
+* Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
+* Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
+* Added ability to resize the window by changing only its width or height (by Dasperal).
+* Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
+* Updated SDL library to version 2.0.20.
+* Improved compatibility with Windows 11.
+* Changed config file format. Config in the old format will be converted to the new one automatically.
+  **Support of the old format will be removed in the next version** (by Dasperal).
+* Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
+* Extended gamepad support (by Dasperal).
+  * Analog value of an axis now represents the percentage of the player's max speed applied on this game tick.
+  * Added sensitivity slider for each gamepad axis. The analog value of an axis is multiplied by the number
+    based on the value of the sensitivity slider. Sensitivity 8 means multiplication by 1.0 and sensitivity 16 means multiplication by 2.0.
+  * Added dead zone slider for each gamepad axis. It determines the percentage of the analog value range around 0 treated as 0.
+  * Axes now can be treated as buttons and used in keybinds.
+  * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
+  * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
+    to add mapping for your controller via an environment variable.
+
+**Rendering**
+* Improved rendering performance and program stability.
+* Removed CPU renderer from menu and config, but it's still available as a fallback.
+* Channing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
+* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
+* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
+* Added back HUD background detail level feature.
+* The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
+  * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
+
+**Gameplay**
+* Amplitude of floating powerups can now be selected from low (default) / middle / high.
+* Following fixes has been consolidation into one optional feature "Collision physics" (available in "Gameplay/Physical" menu)
+  and will be applied if feature is set to "Improved":
+  * BLOCKMAP bug fix.
+  * No wall-running on horizontal walls.
+  * Fireballs no longer fly trough walls sometimes.
+  * Smooth sliding and speed dropping after impact on two-sided blocking lines.
+
+
 ## Russian Doom 5.1 (2021-12-26)
 
 * **For Linux users:** Changed Cmake option for building portable version,
