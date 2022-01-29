@@ -1,15 +1,21 @@
-## Russian Doom 5.2 (????-??-??)
+## Russian Doom 5.2 (2022-??-??)
 
-* Added the ability to change the value of the FPS limit slider by 10 at a time by holding the "Run" button.
-* Current music is now written in savegame. **This change breaks compatibility with old saves**.
-* Removed limit of Automap marks.
-* Automap marks are now written in savegame. **This change breaks compatibility with old saves**.
-* Added the ability to move and zoom automap faster by holding the "Run" button.
-* Replaced "Clear all marks" action with "Clear last mark" action.
-  To clear all marks use the "Clear last mark" action while holding the "Run" button.
-* Added option for changing marks color in automap options menu.
-* Removed "Grid size" option form automap options menu.
-* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
+**Attention:** save games from previous versions aren't compatible with this version.
+
+* FPS Limit slider can be scrolled faster by holding the "Run" button.
+* Music set by `IDMUS` cheat code now written into saved game.
+* Improved Automap functions:
+  * Removed marks limit.
+  * Marks are now stored in saved game.
+  * Panning/zooming speed can be increased by holding the "Run" button.
+  * Replaced "Clear all marks" action with "Clear last mark" action. To clear all marks use the "Clear last mark" action while holding the "Run" button.
+  * Added option for changing marks color in Automap options menu.
+  * Added option for changing background opacity of overlay mode in Automap options menu.
+* Save/Load slots can again be choosen by pressing number key.
+* Updated Level Brightness feature with brightness new levels (thanks Fabian Greffrath).
+* Fixed potential crash upon exit on OS X with Retina displays (thanks Gibbon).
+* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by system locale.
+* Updated SDL library to version 2.0.20.
 
 
 ## Russian Heretic 5.1 (????-??-??)
