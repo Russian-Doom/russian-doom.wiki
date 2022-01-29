@@ -13,37 +13,30 @@
   * Added option for changing background opacity of overlay mode in Automap options menu.
 * Save/Load slots can again be choosen by pressing number key.
 * Updated Level Brightness feature with brightness new levels (thanks Fabian Greffrath).
-* Fixed potential crash upon exit on OS X with Retina displays (thanks Gibbon).
-* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by system locale.
+* Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
+* Added MacOS app bundle icons (thanks Gibbon).
+* Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system locale.
 * Updated SDL library to version 2.0.20.
 
 
-## Russian Heretic 5.1 (????-??-??)
+## Russian Heretic 5.1 (2022-??-??)
+
+**Attention:** save games from previous versions aren't compatible with this version.
+
+**Technical improvements**
 
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Removed graphical startup.
 * Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
   GUS music still have same problem, but it can't be fixed via source port code.
-* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
 * Equalized music volume of all available synthesizers (by Dasperal).
 * Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
 * Added support for autoloading GOG.com release of Heretic.
-* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
 * Changed config file format. Config in the old format will be converted to the new one automatically.
   **Support of the old format will be removed in the next version** (by Dasperal).
-* Added ability to resize the window by changing only its width or height (by Dasperal).
-* Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
-* The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
-  In order to change the value of the slider by 10 at a time hold the "Run" button.
-  * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
-* Amplitude of floating powerups can now be selected from low (default) / middle / high.
-* Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
-* Implemented simple speaker test, available in Sound System menu.
-* Updated SDL library to version 2.0.18.
-* Improved compatibility with Windows 11.
 * Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
 * Extended gamepad support (by Dasperal).
   * Analog value of an axis now represents the percentage of the player's max speed applied on this game tick.
@@ -54,6 +47,27 @@
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
+* Added ability to resize the window by changing only its width or height (by Dasperal).
+* Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
+* Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
+* Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
+* Added MacOS app bundle icons (thanks Gibbon).
+* Updated SDL library to version 2.0.20.
+* Improved compatibility with Windows 11.
+
+**Renderer**
+
+* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
+* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
+* The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
+  In order to change the value of the slider by 10 at a time hold the "Run" button.
+  * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
+
+
+**Gameplay**
+
+* Amplitude of floating powerups can now be selected from low (default) / middle / high.
+* Implemented simple speaker test, available in Sound System menu.
 * Add flipped weapons feature.
 * Slightly improved distance formula for calculating Z axis sound attenuation.
 * Following fixes has been consolidation into one optional feature "Collision physics" (available in "Gameplay/Physical" menu)
@@ -64,14 +78,16 @@
   * Speed drop after impact on solid map objects.
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
 * The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
-* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
-* Added automap marks feature. Color of the marks can be set in automap options menu. Added keybinds for "Add mark" and "Clear mark" actions.
-  To clear all marks use the "Clear mark" action while holding the "Run" button.
-  Automap marks are written in savegame. **This change breaks compatibility with old saves**.
-* Removed "Maximum zoom out" action from keybinds menu.
 * Added `RAVMUSxx` and `IDMUSxx` cheat codes where `xx` is episode and map number e.g. E3M7 => 37.
-* Current music is now written in savegame. **This change breaks compatibility with old saves**.
-* Added ability to delete savegame by pressing DEL.
+* Music set by `RAVMUSxx` or `IDMUS` cheat code now written into saved game.
+* Improved Automap functions:
+  * Removed marks limit.
+  * Marks are now stored in saved game.
+  * Panning/zooming speed can be increased by holding the "Run" button.
+  * Replaced "Clear all marks" action with "Clear last mark" action. To clear all marks use the "Clear last mark" action while holding the "Run" button.
+  * Added option for changing marks color in Automap options menu.
+  * Added option for changing background opacity of overlay mode in Automap options menu.
+* Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
 
 
 ## Russian Hexen 5.0 (????-??-??)
