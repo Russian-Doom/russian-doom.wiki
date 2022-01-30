@@ -11,6 +11,7 @@
   * Replaced "Clear all marks" action with "Clear last mark" action. To clear all marks use the "Clear last mark" action while holding the "Run" button.
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
+  * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
 * Save/Load slots can again be choosen by pressing number key.
 * Updated Level Brightness feature with brightness new levels (thanks Fabian Greffrath).
 * Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
@@ -87,6 +88,7 @@
   * Replaced "Clear all marks" action with "Clear last mark" action. To clear all marks use the "Clear last mark" action while holding the "Run" button.
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
+  * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
 * Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
 
 
