@@ -12,7 +12,8 @@
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
-* Save/Load slots can again be choosen by pressing number key.
+* Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
+* Save/Load slots can again be chosen by pressing number key.
 * Updated Level Brightness feature with brightness new levels (thanks Fabian Greffrath).
 * Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
 * Added MacOS app bundle icons (thanks Gibbon).
@@ -48,6 +49,7 @@
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
+* Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
