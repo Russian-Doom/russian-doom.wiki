@@ -49,7 +49,6 @@
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
-* Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
@@ -92,6 +91,7 @@
   * Added option for changing background opacity of overlay mode in Automap options menu.
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
 * Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
+* Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
 
 
 ## Russian Hexen 5.0 (????-??-??)
