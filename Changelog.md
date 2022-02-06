@@ -92,6 +92,7 @@
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
 * Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
 * Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
+* Improved crosshair highlighting color logic.
 
 
 ## Russian Hexen 5.0 (????-??-??)
