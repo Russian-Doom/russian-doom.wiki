@@ -12,8 +12,9 @@
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
-* Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
+* Resurrected or respawned monsters are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
 * Save/Load slots can again be chosen by pressing number key.
+* Sound behaviour of Save/Load menu now more corresponds to the original game.
 * Updated Level Brightness feature with brightness new levels (thanks Fabian Greffrath).
 * Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
 * Added MacOS app bundle icons (thanks Gibbon).
@@ -90,8 +91,11 @@
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
+* Amount of save/load slots increased to 7.
+* Quick saving/loading no longer requies confirmation.
 * Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
-* Resurrected or respawned monster are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
+* Sound behaviour of Save/Load menu now more corresponds to the original game.
+* Resurrected or respawned monsters are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
 * Improved crosshair highlighting color logic.
 
 
