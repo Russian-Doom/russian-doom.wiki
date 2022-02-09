@@ -101,6 +101,10 @@
 
 ## Russian Hexen 5.0 (????-??-??)
 
+This is a new major version with significantly improved port functions, performance and stability.
+
+**Attention:** save games from previous versions aren't compatible with this version.
+
 **Technical**
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
@@ -112,8 +116,6 @@
 * Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
-* Updated SDL library to version 2.0.20.
-* Improved compatibility with Windows 11.
 * Changed config file format. Config in the old format will be converted to the new one automatically.
   **Support of the old format will be removed in the next version** (by Dasperal).
 * Fixed bug with some actions weren't working when bound to mouse wheel scroll (by Dasperal).
@@ -126,25 +128,30 @@
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
+* Implemented PWAD autoloading via config file. Usage example:
+```
+autoload_global_pwad1 = "coolmap.wad"
+autoload_global_pwad2 = "..\coolsfx.wad"
+autoload_global_pwad3 = "E:\Games\CoolMidi\coolmus.wad"
+autoload_global_pwad4 = ""
+```
+* Added support for extended nodes: port now able to load more complex maps, altrough nodes in DeePBSP and ZDBSP format aren't supported.
+* Updated SDL library to version 2.0.20.
+* Improved compatibility with Windows 11.
 
 **Rendering**
 * Improved rendering performance and program stability.
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
-* Channing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
+* Changing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
 * An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
 * Added back HUD background detail level feature.
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
   * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
+* Fixed "black holes" in wall segments, primaly notable on foggy maps.
 
 **Gameplay**
-* Amplitude of floating powerups can now be selected from low (default) / middle / high.
-* Following fixes has been consolidation into one optional feature "Collision physics" (available in "Gameplay/Physical" menu)
-  and will be applied if feature is set to "Improved":
-  * BLOCKMAP bug fix.
-  * No wall-running on horizontal walls.
-  * Fireballs no longer fly trough walls sometimes.
-  * Smooth sliding and speed dropping after impact on two-sided blocking lines.
+* Added various optional enhancements from Doom and Heretic into Gameplay/Physical menu.
 
 
 ## Russian Doom 5.1 (2021-12-26)
