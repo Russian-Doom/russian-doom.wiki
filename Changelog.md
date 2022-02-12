@@ -15,7 +15,7 @@
 * Resurrected or respawned monsters are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
 * Save/Load slots can again be chosen by pressing number key.
 * Sound behaviour of Save/Load menu now more corresponds to the original game.
-* Updated Level Brightness feature with brightness new levels (thanks Fabian Greffrath).
+* Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
 * Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
 * Added MacOS app bundle icons (thanks Gibbon).
 * Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system locale.
@@ -65,6 +65,7 @@
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
   In order to change the value of the slider by 10 at a time hold the "Run" button.
   * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
+* Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
 
 
 **Gameplay**
@@ -92,7 +93,7 @@
   * Added option for changing background opacity of overlay mode in Automap options menu.
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
 * Amount of save/load slots increased to 7.
-* Quick saving/loading no longer requies confirmation.
+* Quick saving/loading no longer requires confirmation.
 * Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
 * Sound behaviour of Save/Load menu now more corresponds to the original game.
 * Resurrected or respawned monsters are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
@@ -106,6 +107,7 @@ This is a new major version with significantly improved port functions, performa
 **Attention:** save games from previous versions aren't compatible with this version.
 
 **Technical**
+* Finally, fixed crash on startup on Linux (by Fabian Greffrath).
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
@@ -135,7 +137,7 @@ autoload_global_pwad2 = "..\coolsfx.wad"
 autoload_global_pwad3 = "E:\Games\CoolMidi\coolmus.wad"
 autoload_global_pwad4 = ""
 ```
-* Added support for extended nodes: port now able to load more complex maps, altrough nodes in DeePBSP and ZDBSP format aren't supported.
+* Added support for extended nodes: port now able to load more complex maps, although nodes in DeePBSP and ZDBSP format aren't supported.
 * Updated SDL library to version 2.0.20.
 * Improved compatibility with Windows 11.
 
@@ -146,12 +148,23 @@ autoload_global_pwad4 = ""
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
 * An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
 * Added back HUD background detail level feature.
+* Added "Graphics detail" option to display options menu.
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
   * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
-* Fixed "black holes" in wall segments, primaly notable on foggy maps.
+  * FPS Limit slider can be scrolled faster by holding the "Run" button.
+* Fixed "black holes" in wall segments, primarily notable on foggy maps.
+* Improved brightmaps.
+* Added Colored Health Gem and Colored Status Bar features.
+* Added optional negative health showing.
+* Fix Tutti-Frutti effect on sky textures
+* Implemented messages timeout and fading effect.
+* Implemented messages alignment feature (centered/left).
+* Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
 
 **Gameplay**
 * Added various optional enhancements from Doom and Heretic into Gameplay/Physical menu.
+* Added the ability to move and zoom automap faster by holding the "Run" button.
+* Added missing translation for the string "The way back is open" on MAP54 of Deathkings of the Dark Citadel.
 
 
 ## Russian Doom 5.1 (2021-12-26)
