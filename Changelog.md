@@ -100,14 +100,43 @@
 * Improved crosshair highlighting color logic.
 
 
-## Russian Hexen 5.0 (????-??-??)
+## Russian Hexen 5.0 (2022-??-??)
 
 This is a new major version with significantly improved port functions, performance and stability.
 
 **Attention:** save games from previous versions aren't compatible with this version.
 
-**Technical**
-* Finally, fixed crash on startup on Linux (by Fabian Greffrath).
+**Rendering**
+* Add Masterpiece widescreen assets by Nash Muhandes.
+* Applied various optimizations and improved overall stability.
+* Fixed appearing of odd sprites in extreme heights.
+* Local time and Performance widgets are drawing on top of everything.
+* Reduced possibility of slime trail appearing.
+* Implement variable FPS capper, available in Rendering menu.
+* Implement LOW graphics detail mode.
+* Any kind of brightmapped textures are no longer applied on foggy maps.
+* Fixed Tutti-Frutti effect on sky textures.
+* Added interpolation for weapon bobbing.
+* Upgraded FPS counter to Performance counter: now it is able to show amount of renered visplanes, segments and sprites.
+* Status bar now mod friendly, same to original one.
+* Fixed "black lines" in wall rendering, especially notable on foggy maps.
+* Implemented new brightmaps for: mana cubes, Reaver and Heresiarch.
+* Blue Heresiarch mana cube now exploding with blue color.
+* Disabled save/load/travel graphics as no longer needed on fast modern CPUs.
+* Removed CPU renderer from menu and config, but it's still available as a fallback.
+* Changing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
+* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
+* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
+* Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
+
+**Technical improvements**
+* Added support for extended nodes. Port now able to load more complex maps, but nodes like ZDBsp are not supported.
+* Removed `BLOCKMAP` limit, it will recreated if necessary.
+* Added intercepts overflow guards.
+* Fixed Hexen crush at startup on Linux (thanks Fabian Greffrath).
+* Support autoloading GOG.com releases Hexen (Dasperal).
+* Implemented autoloading up to 4 PWAD files via config file.
+* Fixed missing pickup stings on possible crash when game was started with "-playdemo".
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
@@ -130,41 +159,57 @@ This is a new major version with significantly improved port functions, performa
   * Added support for simultaneous use of multiple controllers. Controllers are distinguished based on their GUID.
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
-* Implemented PWAD autoloading via config file. Usage example:
-```
-autoload_global_pwad1 = "coolmap.wad"
-autoload_global_pwad2 = "..\coolsfx.wad"
-autoload_global_pwad3 = "E:\Games\CoolMidi\coolmus.wad"
-autoload_global_pwad4 = ""
-```
-* Added support for extended nodes: port now able to load more complex maps, although nodes in DeePBSP and ZDBSP format aren't supported.
 * Updated SDL library to version 2.0.20.
 * Improved compatibility with Windows 11.
 
-**Rendering**
-* Improved rendering performance and program stability.
-* Removed CPU renderer from menu and config, but it's still available as a fallback.
-* Changing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
-* Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
-* An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
-* Added back HUD background detail level feature.
-* Added "Graphics detail" option to display options menu.
-* The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
-  * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
-  * FPS Limit slider can be scrolled faster by holding the "Run" button.
-* Fixed "black holes" in wall segments, primarily notable on foggy maps.
-* Improved brightmaps.
-* Added Colored Health Gem and Colored Status Bar features.
-* Added optional negative health showing.
-* Fix Tutti-Frutti effect on sky textures
-* Implemented messages timeout and fading effect.
-* Implemented messages alignment feature (centered/left).
-* Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
+**Menu**
+* Upgraded menu API (Dasperal).
+* Added "Level select" menu (Dasperal).
+* Chosen artifact will be correctly restored after loading a save game (Dasperal).
+* Added key bindings menu (Dasperal).
+* Implemented Color Options submenu, available in Display Options menu.
+* Implemented message fading effect.
+* Implemented messages alignment feature.
+* Implemented message timeout feature.
+* Increased save slot text lenght.
+* Implemented Recommended/Original settings reset.
+* Improved skill names positions for both languages.
+* Extend save/load slots to 7.
+* Music will not be restarted if it is already playing.
+* Rename Russian characted class "Клерик" to "Клирик".
 
-**Gameplay**
-* Added various optional enhancements from Doom and Heretic into Gameplay/Physical menu.
-* Added the ability to move and zoom automap faster by holding the "Run" button.
+**Game Mechanics**
+* Cheat code `NRA` now gives pieces of the fourth weapon (Dasperal)
+* Fixed vanilla bug when projectiles may sometimes pass though walls.
+* Fixed vanilla bug when projectiles may sometimes dissapear in ledges.
+* Weapon bobbing amplitude now halfed when player is walking (i.e. not running).
+* Dropped items no longer jittering on moving platforms.
+* Total game time will be shown on last CHESS screen after game completion.
+* Implemented interlude text skipping by double pressing attack/use key. Finale screens remain unskippable.
+* Dead player no longer making an "oof" sounds when falling to the ground from heights.
 * Added missing translation for the string "The way back is open" on MAP54 of Deathkings of the Dark Citadel.
+
+**Gameplay Features**
+* Added linear sky drawing feature.
+* Implement improved collision physics feature.
+* Added Flip Weapons feature.
+* Added randomly mirrored corpses feature.
+* Implemented Torque feature, which making corpses sliding from ledges.
+* Implemented variable floating amplitude feature.
+* Implemented Colored Health Gem feature.
+* Implemented Colored Status Bar feature.
+* Implemented Negative Health feature.
+* Implemented Extra Translucensy feature.
+* Implemented Artifacts timer feature.
+
+**Automap**
+* Fixed incorrect, limited zoom.
+* Implement smooth automap scrolling.
+* Changed time format to HHHHH:MM:SS.
+* Automap now properly scaled after starting a new game.
+* Panning/zooming now faster while holding "run" button.
+* Implemented support for Automap marks. On existing config files keys for marks adding/clearing must be binded manually.
+* Implemented background opacity in automap overlay mode feature.
 
 
 ## Russian Doom 5.1 (2021-12-26)
