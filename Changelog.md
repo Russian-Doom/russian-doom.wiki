@@ -11,14 +11,13 @@
   * Replaced "Clear all marks" action with "Clear last mark" action. To clear all marks use the "Clear last mark" action while holding the "Run" button.
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
-  * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
-* Resurrected or respawned monsters are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
-* Save/Load slots can again be chosen by pressing number key.
-* Sound behaviour of Save/Load menu now more corresponds to the original game.
+  * Fixed broken line drawing after starting the game in non-widescreen mode and bordered view.
+* Resurrected or respawned monsters are no longer counted as killed monsters but appear in kills statistics counter as extra kills.
+* Save/Load slots can again be chosen by pressing a number key.
+* The sound behavior of the Save/Load menu now more corresponds to the original game.
 * Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
-* Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
-* Added MacOS app bundle icons (thanks Gibbon).
-* Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system locale.
+* Fixed potential crash upon exit on macOS with Retina displays (thanks Gibbon).
+* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by the system locale.
 * Updated SDL library to version 2.0.20.
 
 
