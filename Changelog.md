@@ -122,6 +122,7 @@ This is a new major version with significantly improved port functions, performa
 * Fixed "black lines" in wall rendering, especially notable on foggy maps.
 * Implemented new brightmaps for: mana cubes, Reaver and Heresiarch.
 * Blue Heresiarch mana cube now exploding with blue color.
+* Fixed vanilla bug of incorrectly lit sectors when game was saved/loaded while active lightning effect.
 * Disabled save/load/travel graphics as no longer needed on fast modern CPUs.
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Changing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
@@ -175,13 +176,13 @@ This is a new major version with significantly improved port functions, performa
 * Implemented Recommended/Original settings reset.
 * Improved skill names positions for both languages.
 * Extend save/load slots to 7.
-* Music will not be restarted if it is already playing.
+* Music no longer starts over when loading a map with the same music track.
 * Rename Russian characted class "Клерик" to "Клирик".
 
 **Game Mechanics**
 * Cheat code `NRA` now gives pieces of the fourth weapon (Dasperal)
 * Fixed vanilla bug when projectiles may sometimes pass though walls.
-* Fixed vanilla bug when projectiles may sometimes dissapear in ledges.
+* Fixed vanilla bug when projectiles may sometimes disappear in ledges.
 * Weapon bobbing amplitude now halfed when player is walking (i.e. not running).
 * Dropped items no longer jittering on moving platforms.
 * Total game time will be shown on last CHESS screen after game completion.
@@ -199,7 +200,7 @@ This is a new major version with significantly improved port functions, performa
 * Implemented Colored Health Gem feature.
 * Implemented Colored Status Bar feature.
 * Implemented Negative Health feature.
-* Implemented Extra Translucensy feature.
+* Implemented Extra Translucency feature.
 * Implemented Artifacts timer feature.
 
 **Automap**
