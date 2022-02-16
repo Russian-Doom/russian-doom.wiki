@@ -51,27 +51,28 @@
     to add mapping for your controller via an environment variable.
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
-* Default language on non-Windows OSes is changed to English. On Windows, it is still determined by system language.
-* Fixed potential crash upon exit on MacOS with Retina displays (thanks Gibbon).
-* Added MacOS app bundle icons (thanks Gibbon).
+* The default language on non-Windows OSes is changed to English. On Windows, it is still determined by the system locale.
+* Fixed potential crash upon exit on macOS with Retina displays (thanks Gibbon).
+* Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
 * Updated SDL library to version 2.0.20.
 * Improved compatibility with Windows 11.
+* Implemented simple speaker test, available in Sound System menu.
+* The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
 
 **Renderer**
 
 * An improved, darker palette no longer using custom palette lump (thanks Brad Harding).
 * Implemented Color Options menu (available in Display Options), where is possible to adjust brightness, gamma, saturation and color intensity values.
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
-  In order to change the value of the slider by 10 at a time hold the "Run" button.
+  In order to change the value of the slider faster hold the "Run" button.
   * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
 * Updated Level Brightness feature with new brightness levels (thanks Fabian Greffrath).
-
+* Add flipped weapons feature.
+* Improved crosshair highlighting color logic.
 
 **Gameplay**
 
 * Amplitude of floating powerups can now be selected from low (default) / middle / high.
-* Implemented simple speaker test, available in Sound System menu.
-* Add flipped weapons feature.
 * Slightly improved distance formula for calculating Z axis sound attenuation.
 * Following fixes has been consolidation into one optional feature "Collision physics" (available in "Gameplay/Physical" menu)
   and will be applied if feature is set to "Improved":
@@ -80,7 +81,6 @@
   * Fireballs no longer fly trough walls sometimes.
   * Speed drop after impact on solid map objects.
   * Smooth sliding and speed dropping after impact on two-sided blocking lines.
-* The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
 * Added `RAVMUSxx` and `IDMUSxx` cheat codes where `xx` is episode and map number e.g. E3M7 => 37.
 * Music set by `RAVMUSxx` or `IDMUS` cheat code now written into saved game.
 * Improved Automap functions:
@@ -91,12 +91,11 @@
   * Added option for changing marks color in Automap options menu.
   * Added option for changing background opacity of overlay mode in Automap options menu.
   * Fixed broken line drawing after starting game in non wide screen mode and bordered view.
-* Amount of save/load slots increased to 7.
+* Amount of save slots increased to 7.
 * Quick saving/loading no longer requires confirmation.
 * Saved games can be deleted by pressing Added ability to delete savegame by pressing <kbd>DEL</kbd>.
 * Sound behaviour of Save/Load menu now more corresponds to the original game.
 * Resurrected or respawned monsters are no longer counted as killed monsters, but appearing in kills statistics counter as extra kills.
-* Improved crosshair highlighting color logic.
 
 
 ## Russian Hexen 5.0 (2022-??-??)
