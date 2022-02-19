@@ -20,6 +20,8 @@
 * The default language on non-Windows OSes is changed to English. On Windows, it is still determined by the system locale.
 * Updated SDL library to version 2.0.20.
 * Updated SDL_Mixer library to revision [6845d9f](https://github.com/libsdl-org/SDL_mixer/commit/6845d9f3cb3f35542f1ec7e74dba6b30bf968959).
+* Fixed a bug when GUS music was not able to play if a full port path was containing spaces.
+  Linux distros with the old SDL_Mixer library still have this problem.
 
 
 ## Russian Heretic 5.1 (2022-??-??)
@@ -31,8 +33,8 @@
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Removed graphical startup.
-* Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
-  GUS music still have same problem, but it can't be fixed via source port code.
+* Fixed a bug when MIDI and GUS music was not able to play if a full port path was containing spaces.
+  Linux distros with the old SDL_Mixer library still have this problem.
 * Equalized music volume of all available synthesizers (by Dasperal).
 * Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
 * Added support for autoloading GOG.com release of Heretic.
@@ -141,8 +143,8 @@ This is a new major version with significantly improved port functions, performa
 * **For Linux users:** Changed Cmake option for building portable version,
   see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
-* Fixed a bug when MIDI music was not able to play if full port path was containing spaces.
-  GUS music still have same problem, but it can't be fixed via source port code.
+* Fixed a bug when MIDI and GUS music was not able to play if a full port path was containing spaces.
+  Linux distros with the old SDL_Mixer library still have this problem.
 * Equalized music volume of all available synthesizers (by Dasperal).
 * Added `-response <path>` command line parameter as alternative to `@<filename>` syntax for specifying response file (by Dasperal).
 * Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
