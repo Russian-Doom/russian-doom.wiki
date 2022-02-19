@@ -19,6 +19,7 @@
 * Fixed potential crash upon exit on macOS with Retina displays (thanks Gibbon).
 * The default language on non-Windows OSes is changed to English. On Windows, it is still determined by the system locale.
 * Updated SDL library to version 2.0.20.
+* Updated SDL_Mixer library to revision [6845d9f](https://github.com/libsdl-org/SDL_mixer/commit/6845d9f3cb3f35542f1ec7e74dba6b30bf968959).
 
 
 ## Russian Heretic 5.1 (2022-??-??)
@@ -55,6 +56,7 @@
 * Fixed potential crash upon exit on macOS with Retina displays (thanks Gibbon).
 * Slightly improved window resizing: it's content now redrawing while resizing, not after mouse button release.
 * Updated SDL library to version 2.0.20.
+* Updated SDL_Mixer library to revision [6845d9f](https://github.com/libsdl-org/SDL_mixer/commit/6845d9f3cb3f35542f1ec7e74dba6b30bf968959).
 * Improved compatibility with Windows 11.
 * Implemented simple speaker test, available in Sound System menu.
 * The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
@@ -159,6 +161,7 @@ This is a new major version with significantly improved port functions, performa
   * If your controller is not supported by SDL you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)
     to add mapping for your controller via an environment variable.
 * Updated SDL library to version 2.0.20.
+* Updated SDL_Mixer library to revision [6845d9f](https://github.com/libsdl-org/SDL_mixer/commit/6845d9f3cb3f35542f1ec7e74dba6b30bf968959).
 * Improved compatibility with Windows 11.
 
 **Menu**
