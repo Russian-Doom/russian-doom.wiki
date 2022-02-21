@@ -234,7 +234,7 @@ This is a new major version with significantly improved port functions, performa
 ## Russian Doom 5.1 (2021-12-26)
 
 * **For Linux users:** Changed Cmake option for building portable version,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Channing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
@@ -269,7 +269,7 @@ This is a new major version with significantly improved port functions, performa
 * Improved compatibility with Windows 11.
 * Removed `-extraconfig <path>` command line parameter, `-config <path>` should be used instead (by Dasperal).
 * Changed config file format. Config in the old format will be converted to the new one automatically.
-  **Support of the old format will be removed in the next version** (by Dasperal).
+  **Support of the old format will be removed in the next versions** (by Dasperal).
 * Added ability to resize the window by changing only its width or height (by Dasperal).
 * The frame rate change item in the rendering menu has been replaced with a full-fledged limiter. You can set any value from 35 to 999.
   * _Note: To get an FPS limit above the refresh rate of the monitor, you need to turn off vertical synchronization._
@@ -305,7 +305,8 @@ Project five years anniversary!
 
 **Improvements**
 
-* **For Linux users:** Installation rules have changed, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-3-installing-russian-doom-1) for more information.
+* **For Linux users:** Installation rules have changed,
+  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Consolidated Keyboard and Mouse binding menus, multiple buttons can be binded to one action now (by Dasperal).
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
@@ -347,7 +348,8 @@ Project five years anniversary!
 
 **Improvements**
 
-* **For Linux users:** Installation rules have changed, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-3-installing-russian-doom-1) for more information.
+* **For Linux users:** Installation rules have changed,
+  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Implement low detail graphical mode.
 * Improved Options menu.
 * Implemented Key Bindings menu (by Dasperal).
@@ -433,10 +435,14 @@ autoload_retail_pwad4         ""
 
 ## Russian Hexen 4.2 (2021-07-03)
 
-This is a small, but critical update, nothing changed much since previous 4.1 version. Most of work has been done on Doom and Heretic (massive updates in progress) games, and once they will be updated, a necessary attention will be given to Hexen. Please stay tuned.
+This is a small, but critical update, nothing changed much since previous 4.1 version.
+Most of work has been done on Doom and Heretic (massive updates in progress) games, and once they will be updated,
+a necessary attention will be given to Hexen. Please stay tuned.
 
-* **For Linux users:** Installation rules have changed, see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-3-installing-russian-doom-1) for more information.
-* Fixed a nasty bug with map objects, casing an serious overflow and possible game crashing (notably on MAP10 and few others). Thanks **Anton**, **Ilko** and **Civvie 11** for pointing out and reproducing explanations, as well as thanks **Dasperal** for proper fix!
+* **For Linux users:** Installation rules have changed,
+  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1) for more information.
+* Fixed a nasty bug with map objects, casing an serious overflow and possible game crashing (notably on MAP10 and few others).
+  Thanks **Anton**, **Ilko** and **Civvie 11** for pointing out and reproducing explanations, as well as thanks **Dasperal** for proper fix!
 * Updated Midiproc program and added support for tracker music format (when music system is set to "Midi/Mp3/Ogg/Flac/Tracker").
 * Text remainings will be properly cleared from Status bar in Main and Skill menu.
 * Default aspect ratio changed to 16:9.
@@ -444,7 +450,8 @@ This is a small, but critical update, nothing changed much since previous 4.1 ve
 * Setup: improved big font for high DPI.
 * Improved program portability (thanks **Dasperal**).
 * Implemented support for savegame files location by command line parameter: `-savedir <path>` (thanks **Dasperal**).
-* Implemented support for GUS patches location by command line parameter: `-gus_patches <path>`. Default location can also be set in config file, `gus_patch_path` variable (thanks **Dasperal**).
+* Implemented support for GUS patches location by command line parameter: `-gus_patches <path>`.
+  Default location can also be set in config file, `gus_patch_path` variable (thanks **Dasperal**).
 
 ![fixed](https://user-images.githubusercontent.com/21193394/124345650-ec63fe00-dbe2-11eb-8f8a-61e77cf43003.png)
 
