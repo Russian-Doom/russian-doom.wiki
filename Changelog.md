@@ -197,6 +197,7 @@ This is a new major version with significantly improved port functions, performa
 * Implemented interlude text skipping by double pressing attack/use key. Finale screens remain non-skippable.
 * Dead player no longer making an "oof" sounds when falling to the ground from heights.
 * Added missing translation for the string "The way back is open" on MAP54 of Deathkings of the Dark Citadel.
+* Looking direction no longer resets after landing on solid thing.
 
 **Gameplay Features**
 
