@@ -33,7 +33,7 @@
 **Технические улучшения**
 
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
-  см. [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1).
+  см. [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/heretic-5.1/COMPILING.md#step-21-building-with-cmake-1).
 * Убран графический экран загрузки игры.
 * Исправлена невозможность звучания MIDI и GUS в том случае, если путь к папке с портом содержит пробелы.
   Данная проблема осталась на Linux дистрибутивах с устаревшей библиотекой SDL_Mixer.
@@ -151,7 +151,7 @@
 * Добавлена возможность автоматической загрузки до 4 PWAD-файлов в конфигурационном файле.
 * Исправлены отсутствующие строки при подборе предметов и возможный краш при запуске игры с параметром `-playdemo`.
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
-  см. [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1).
+  см. [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/hexen-5.0/COMPILING.md#step-21-building-with-cmake-1).
 * Программа Midiproc более не требуется для проигрывания MIDI и цифровой музыки (спасибо Roman Formin).
 * Исправлена невозможность звучания MIDI и GUS в том случае, если путь к папке с портом содержит пробелы.
   Данная проблема осталась на Linux дистрибутивах с устаревшей библиотекой SDL_Mixer.
@@ -239,7 +239,7 @@
 ## Russian Doom 5.1 (2021-12-26)
 
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
-  см. [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1).
+  см. [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1).
 * Программа Midiproc более не требуется для проигрывания MIDI и цифровой музыки (спасибо Роман Фомин).
 * Переключение на программную обработку кадров более недоступно в меню реднеринга,
   однако порт автоматически переключится в режим "Software" при невозможности инициализации графического процессора.
@@ -310,7 +310,7 @@
 **Улучшения**
 
 * **Для пользователей Linux:** Правила установки изменились,
-  смотри [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
+  смотри [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
 * Объединено меню биндинга клавиатуры и мыши, добавлена возможность назначения нескольких клавиш и назначения кнопок геймпада (Dasperal).
 * Линии карты стали перерисовываться значительно плавнее.
 * Увеличена скорость приближения/отдаления и прокрутки карты.
@@ -353,7 +353,7 @@
 **Улучшения**
 
 * **Для пользователей Linux:** Правила установки изменились,
-  смотри [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
+  смотри [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
 * В игру возвращён режим низкой детализации. Доступен по нажатию `F5` или в меню настройки экрана.
 * Значительно улучшено меню настроек.
 * Реализовано меню биндинга клавиш управления (Dasperal).
@@ -440,7 +440,7 @@ autoload_retail_pwad4         ""
 * Исправлен неприятный баг с мусорными данными в объектах приводивших к крашу игры (Заметно на MAP10 и некоторых других).
   Спасибо **Anton**, **Ilko** и **Civvie 11** за обнаружение, а также спасибо **Dasperal** за правильное исправление!
 * **Для пользователей Linux:** Правила установки изменились,
-  смотри [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1).
+  смотри [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1).
 * Обновлена программа Midiproc и добавлена поддержка трекерной музыки (когда выбрана "Midi/Mp3/Ogg/Flac/Tracker" музыка).
 * Остатки текста от главного меню и меню выбора уровня сложности будут правильно очищаться из статус-бара.
 * Соотношение сторон по умолчанию изменено на 16:9.

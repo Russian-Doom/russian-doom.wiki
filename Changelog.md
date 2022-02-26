@@ -31,7 +31,7 @@
 **Technical improvements**
 
 * **For Linux users:** Changed Cmake option for building portable version,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/heretic-5.1/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Removed graphical startup.
 * Fixed a bug when MIDI and GUS music was not able to play if a full port path was containing spaces.
   Linux distros with the old SDL_Mixer library still have this problem.
@@ -146,7 +146,7 @@ This is a new major version with significantly improved port functions, performa
 * Implemented autoloading up to 4 PWAD files via config file.
 * Fixed missing pickup strings and possible crash when the game was started with `-playdemo`.
 * **For Linux users:** Changed Cmake option for building portable version,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/master/COMPILING.md#step-21-building-with-cmake-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/hexen-5.0/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Fixed a bug when MIDI and GUS music was not able to play if a full port path was containing spaces.
   Linux distros with the old SDL_Mixer library still have this problem.
@@ -237,7 +237,7 @@ This is a new major version with significantly improved port functions, performa
 ## Russian Doom 5.1 (2021-12-26)
 
 * **For Linux users:** Changed Cmake option for building portable version,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1) for more information.
 * Midiproc program for playing MIDI and digital music is no longer needed (thanks Roman Formin).
 * Removed CPU renderer from menu and config, but it's still available as a fallback.
 * Channing pixel smoothing in Rendering menu and setting reset no longer may randomly crash the game.
@@ -309,7 +309,7 @@ Project five years anniversary!
 **Improvements**
 
 * **For Linux users:** Installation rules have changed,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Consolidated Keyboard and Mouse binding menus, multiple buttons can be binded to one action now (by Dasperal).
 * Automap lines redrawing now more smooth, player arrow no longer shaking while movement.
 * Automap zoom/panning speed slightly increased.
@@ -352,7 +352,7 @@ Project five years anniversary!
 **Improvements**
 
 * **For Linux users:** Installation rules have changed,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Implement low detail graphical mode.
 * Improved Options menu.
 * Implemented Key Bindings menu (by Dasperal).
@@ -443,7 +443,7 @@ Most of work has been done on Doom and Heretic (massive updates in progress) gam
 a necessary attention will be given to Hexen. Please stay tuned.
 
 * **For Linux users:** Installation rules have changed,
-  see [COMPILING.MD](https://github.com/JNechaevsky/russian-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1) for more information.
+  see [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1) for more information.
 * Fixed a nasty bug with map objects, casing an serious overflow and possible game crashing (notably on MAP10 and few others).
   Thanks **Anton**, **Ilko** and **Civvie 11** for pointing out and reproducing explanations, as well as thanks **Dasperal** for proper fix!
 * Updated Midiproc program and added support for tracker music format (when music system is set to "Midi/Mp3/Ogg/Flac/Tracker").
