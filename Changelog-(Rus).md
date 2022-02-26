@@ -1,3 +1,18 @@
+## International Doom 5.3 (????-??-??)
+
+WIP
+
+
+## International Heretic 5.2 (????-??-??)
+
+WIP
+
+
+## International Hexen 5.1 (????-??-??)
+
+WIP
+
+
 ## International Doom 5.2 (2022-02-26)
 
 **Внимание:** сохранения из предыдущих версий несовместимы с этой версией.

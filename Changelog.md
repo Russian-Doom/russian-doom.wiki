@@ -1,3 +1,18 @@
+## International Doom 5.3 (????-??-??)
+
+WIP
+
+
+## International Heretic 5.2 (????-??-??)
+
+WIP
+
+
+## International Hexen 5.1 (????-??-??)
+
+WIP
+
+
 ## International Doom 5.2 (2022-02-26)
 
 **Attention:** save games from previous versions aren't compatible with this version.
@@ -23,6 +38,7 @@
 * Fixed a bug when GUS music was not able to play if a full port path was containing spaces.
   Linux distros with the old SDL_Mixer library still have this problem.
 * Added support for UTF-8 characters in paths. **Any paths in the config file must be in UTF-8.**
+
 
 ## International Heretic 5.1 (2022-02-26)
 
