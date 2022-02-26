@@ -22,7 +22,7 @@
 * Updated SDL_Mixer library to revision [6845d9f](https://github.com/libsdl-org/SDL_mixer/commit/6845d9f3cb3f35542f1ec7e74dba6b30bf968959).
 * Fixed a bug when GUS music was not able to play if a full port path was containing spaces.
   Linux distros with the old SDL_Mixer library still have this problem.
-
+* Added support for UTF-8 characters in paths. **Any paths in the config file must be in UTF-8.**
 
 ## Russian Heretic 5.1 (2022-??-??)
 
@@ -62,6 +62,7 @@
 * Improved compatibility with Windows 11.
 * Implemented simple speaker test, available in Sound System menu.
 * The hot switching of Sound effects, Music, and Sampling Rate was removed, as it led to a distortion of the sound.
+* Added support for UTF-8 characters in paths. **Any paths in the config file must be in UTF-8.**
 
 **Renderer**
 
@@ -170,6 +171,7 @@ This is a new major version with significantly improved port functions, performa
 * Updated SDL_Mixer library to revision [6845d9f](https://github.com/libsdl-org/SDL_mixer/commit/6845d9f3cb3f35542f1ec7e74dba6b30bf968959).
 * Improved compatibility with Windows 11.
 * The default language on non-Windows OSes is changed to English. On Windows, it is still determined by the system locale.
+* Added support for UTF-8 characters in paths. **Any paths in the config file must be in UTF-8.**
 
 **Menu**
 
