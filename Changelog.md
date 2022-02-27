@@ -5,12 +5,11 @@ WIP
 
 ## International Heretic 5.2 (????-??-??)
 
-WIP
-
+* Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 
 ## International Hexen 5.1 (????-??-??)
 
-WIP
+* Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 
 
 ## International Doom 5.2 (2022-02-26)
