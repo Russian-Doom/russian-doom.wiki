@@ -10,6 +10,9 @@ WIP
 ## International Hexen 5.1 (????-??-??)
 
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
+* Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
+* Implemented random player class selection.
+* Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
 
 
 ## International Doom 5.2 (2022-02-26)
