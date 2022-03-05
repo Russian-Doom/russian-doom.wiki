@@ -1,11 +1,13 @@
 ## International Doom 5.3 (????-??-??)
 
-WIP
+* Fixed incorrect distance calculation for sound volume, which was causing sounds always play in full volume.
 
 
 ## International Heretic 5.2 (????-??-??)
 
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
+* Fixed incorrect distance calculation for sound volume, which was causing sounds always play in full volume.
+* Crosshair now appearing in the center of the screen when automap isn't following player.
 
 ## International Hexen 5.1 (????-??-??)
 
@@ -13,6 +15,7 @@ WIP
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
 * Implemented random player class selection.
 * Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
+* Crosshair now appearing in the center of the screen when automap isn't following player.
 
 
 ## International Doom 5.2 (2022-02-26)
