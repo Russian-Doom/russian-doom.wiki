@@ -1,15 +1,3 @@
-## International Doom 5.3 (????-??-??)
-
-* Fixed incorrect distance calculation for sound volume, which was causing sounds always play in full volume.
-* Reduced startup time if no custom `PLAYPAL` is loaded.
-
-## International Heretic 5.2 (????-??-??)
-
-* Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
-* Fixed incorrect distance calculation for sound volume, which was causing sounds always play in full volume.
-* Crosshair now appearing in the center of the screen when automap isn't following player.
-* Reduced startup time if no custom `PLAYPAL` is loaded.
-
 ## International Hexen 5.1 (????-??-??)
 
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
@@ -19,6 +7,23 @@
 * Crosshair now appearing in the center of the screen when automap isn't following player.
 * Implemented messages colorization.
 * Reduced startup time if no custom `PLAYPAL` is loaded.
+* Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
+
+
+## International Doom 5.2.1 (2022-03-08)
+
+* Fixed incorrect distance calculation for sound volume, which was causing sounds always play in full volume.
+* Reduced startup time if no custom `PLAYPAL` is loaded.
+* Implemented new feature "Imitate player's breathing" (available in Gameplay Features / Gameplay menu).
+* Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
+
+## International Heretic 5.1.1 (2022-03-08)
+
+* Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
+* Crosshair now appearing in the center of the screen when automap isn't following player.
+* Reduced startup time if no custom `PLAYPAL` is loaded.
+* Implemented new feature "Imitate player's breathing" (available in Gameplay Features / Gameplay menu).
+* Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
 
 
 ## International Doom 5.2 (2022-02-26)
