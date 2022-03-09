@@ -1,14 +1,24 @@
-## International Hexen 5.1 (????-??-??)
+## International Hexen 5.1 (2022-??-??)
+
+**Technical improvements**
 
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
-* Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
-* Implemented random player class selection.
-* Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
-* Crosshair now appearing in the center of the screen when automap isn't following player.
-* Implemented messages colorization.
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
 
+**Game Mechanics**
+* Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
+
+**Menu**
+* Implemented messages colorization.
+* Implemented random player class selection.
+
+**Gameplay Features**
+* Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
+* Implemented "Imitate player's breathing" feature.
+
+**Automap**
+* Crosshair now appearing in the center of the screen when automap isn't following player.
 
 ## International Doom 5.2.1 (2022-03-08)
 
