@@ -8,11 +8,12 @@
 
 **Game Mechanics**
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
+* Glitter bridge orbit now much smoother.
 
 **Menu**
 * Implemented messages colorization.
 * Implemented random player class selection.
-* Added Mouse acceleration and threshold adjustment sliders into Controls menu (Thanks RICALHO MILOS).
+* Added Mouse acceleration and threshold adjustment sliders into Controls menu (еhanks RICALHO MILOS).
 
 **Gameplay Features**
 * Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
