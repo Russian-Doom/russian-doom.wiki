@@ -9,10 +9,10 @@
 **Rendering**
 * Scrolling of sky textures now interpolated.
 * Scrolling of wall textures now interpolated.
+* Glitter bridge orbit now much smoother.
 
 **Game Mechanics**
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
-* Glitter bridge orbit now much smoother.
 
 **Menu**
 * Implemented messages colorization.
