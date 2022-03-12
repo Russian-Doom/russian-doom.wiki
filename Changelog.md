@@ -6,6 +6,10 @@
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
 
+**Rendering**
+* Scrolling of sky textures now interpolated.
+* Scrolling of wall textures now interpolated.
+
 **Game Mechanics**
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
 * Glitter bridge orbit now much smoother.
@@ -18,6 +22,7 @@
 **Gameplay Features**
 * Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
 * Implemented "Imitate player's breathing" feature.
+* Implement various crosshairs types.
 
 **Automap**
 * Crosshair now appearing in the center of the screen when automap isn't following player.
