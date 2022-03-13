@@ -1,3 +1,6 @@
+## International Heretic 5.2 (2022-??-??)
+* Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
+
 ## International Hexen 5.1 (2022-??-??)
 
 **Technical improvements**
@@ -22,6 +25,7 @@
 
 **Gameplay Features**
 * Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
+* Added "Swirling liquids" feature.
 * Implemented "Imitate player's breathing" feature.
 * Implement various crosshairs types.
 
