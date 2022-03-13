@@ -9,6 +9,7 @@
 **Rendering**
 * Scrolling of sky textures now interpolated.
 * Scrolling of wall textures now interpolated.
+* Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
 * Glitter bridge orbit now much smoother.
 
 **Game Mechanics**
