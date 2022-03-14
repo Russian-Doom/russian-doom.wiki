@@ -13,6 +13,7 @@
 * Scrolling of sky textures now interpolated.
 * Scrolling of wall textures now interpolated.
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
+* Earthquake now properly interpolated, fixed missing effect in capped (35 fps) mode (thanks Michael Day).
 * Glitter bridge orbit now much smoother.
 
 **Game Mechanics**
