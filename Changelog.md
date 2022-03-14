@@ -8,6 +8,7 @@
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
+* Removed `MAX_FRAME_DEFS` (96 animation frames in the textre) vanilla limit.
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
