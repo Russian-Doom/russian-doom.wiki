@@ -1,5 +1,6 @@
 ## International Heretic 5.2 (2022-??-??)
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
+* Removed ambient sound limit (thanks Fabian Greffrath).
 
 ## International Hexen 5.1 (2022-??-??)
 
@@ -8,7 +9,8 @@
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
-* Removed `MAX_FRAME_DEFS` (96 animation frames in the textre) vanilla limit.
+* Increased `MAX_ANIM_DEFS` (ammount of defined textures in `ANIMDEFS` lump) from 20 to 1024.
+* Removed `MAX_FRAME_DEFS` (96 animation frames in the texture) vanilla limit.
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
