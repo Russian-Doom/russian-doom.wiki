@@ -1,6 +1,18 @@
+## International Doom 5.3 (2022-??-??)
+
+* Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
+* Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
+* Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
+
+
 ## International Heretic 5.2 (2022-??-??)
+
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
 * Removed ambient sound limit (thanks Fabian Greffrath).
+* Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
+* Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
+* Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
+
 
 ## International Hexen 5.1 (2022-??-??)
 
@@ -11,6 +23,8 @@
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
 * Removed `MAX_ANIM_DEFS` (amount of defined textures in `ANIMDEFS` lump) vanilla limit (thanks Fabian Greffrath).
 * Removed `MAX_FRAME_DEFS` (amount of texture animation frames in `ANIMDEFS` lump ) vanilla limit.
+* Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
+* Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
@@ -25,10 +39,11 @@
 **Menu**
 * Implemented messages colorization.
 * Implemented random player class selection.
-* Added Mouse acceleration and threshold adjustment sliders into Controls menu (еhanks RICALHO MILOS).
+* Added Mouse acceleration and threshold adjustment sliders into Controls menu (thanks RICALHO MILOS).
 
 **Gameplay Features**
-* Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps. Death Kings support is currently planned, but not implemented.
+* Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps.
+  Death Kings support is currently planned, but not implemented.
 * Added "Swirling liquids" feature.
 * Implemented "Imitate player's breathing" feature.
 * Implement various crosshairs types.
@@ -36,12 +51,14 @@
 **Automap**
 * Crosshair now appearing in the center of the screen when automap isn't following player.
 
+
 ## International Doom 5.2.1 (2022-03-08)
 
 * Fixed incorrect distance calculation for sound volume, which was causing sounds always play in full volume.
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Implemented new feature "Imitate player's breathing" (available in Gameplay Features / Gameplay menu).
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
+
 
 ## International Heretic 5.1.1 (2022-03-08)
 
