@@ -35,6 +35,10 @@
 
 **Game Mechanics**
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
+* Improved falling leafs (id 113) physics. Now they:
+  * Can fly down from tall ledges.
+  * No longer stucking in non-shootable objects.
+  * Flowing and sinking in water/sludge, disappearing in lava floors.
 
 **Menu**
 * Implemented messages colorization.
