@@ -3,6 +3,8 @@
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
+* Enabled sound precaching when `libsamplerate` is disabled on not compiled.
+  This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 
 
 ## International Heretic 5.2 (2022-??-??)
@@ -12,6 +14,8 @@
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
+* Enabled sound precaching when `libsamplerate` is disabled on not compiled.
+  This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 
 
 ## International Hexen 5.1 (2022-??-??)
@@ -25,6 +29,8 @@
 * Removed `MAX_FRAME_DEFS` (amount of texture animation frames in `ANIMDEFS` lump ) vanilla limit.
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
+* Enabled sound precaching when `libsamplerate` is disabled on not compiled.
+  This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
