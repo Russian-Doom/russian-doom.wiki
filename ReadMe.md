@@ -354,7 +354,7 @@ Project's author would like to thank everyone for code, technical, linguistic, i
 * Brad Harding
 
 **[Russian GZDoom](https://i.iddqd.ru/viewtopic.php?t=1492) project and theleo_ua collective**
-* theleo_ua, Nemrtvi, Invisible Warrior, NormanSeven, RICALHO MILOS
+* theleo_ua, Nemrtvi, Invisible Warrior, NormanSeven, RICALHO MILOS, Kenon
 
 **Significant development and technical assistance**
 * Dasperal 
