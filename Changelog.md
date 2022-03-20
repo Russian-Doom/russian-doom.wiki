@@ -3,7 +3,7 @@
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
-* Enabled sound precaching when `libsamplerate` is disabled on not compiled.
+* Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 
 
@@ -14,7 +14,7 @@
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
-* Enabled sound precaching when `libsamplerate` is disabled on not compiled.
+* Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 
 
@@ -29,7 +29,7 @@
 * Removed `MAX_FRAME_DEFS` (amount of texture animation frames in `ANIMDEFS` lump ) vanilla limit.
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
-* Enabled sound precaching when `libsamplerate` is disabled on not compiled.
+* Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 
 **Rendering**
