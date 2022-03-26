@@ -5,7 +5,6 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
-* Updated libsmaplerate library from 0.1.9 to 0.2.2.
 
 
 ## International Heretic 5.2 (2022-??-??)
@@ -17,7 +16,6 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
-* Updated libsmaplerate library from 0.1.9 to 0.2.2.
 
 
 ## International Hexen 5.1 (2022-??-??)
@@ -33,7 +31,6 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
-* Updated libsmaplerate library from 0.1.9 to 0.2.2.
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
