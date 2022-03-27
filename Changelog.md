@@ -36,9 +36,10 @@
 * Scrolling of sky textures now interpolated.
 * Scrolling of wall textures now interpolated.
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
+* Moving polyobjects now interpolated (thanks Michael Day).
 * Earthquake now properly interpolated, fixed missing effect in capped (35 fps) mode (thanks Michael Day).
 * Glitter bridge orbit now much smoother.
-* Wooden spike raising/lowering abunation now interpolated.
+* Wooden spike raising/lowering animation now interpolated.
 
 **Game Mechanics**
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
