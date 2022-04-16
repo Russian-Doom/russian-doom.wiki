@@ -5,6 +5,7 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
+* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
 
 
 ## International Heretic 5.2 (2022-??-??)
