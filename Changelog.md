@@ -1,11 +1,18 @@
 ## International Doom 5.3 (2022-??-??)
 
+**Technical improvements**
+
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
+
+**Gameplay Features**
+
+* Added new various crosshair types and ability to set translucency. 
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
+* Renamed "Swirling liquids" feature to "Liquid animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
 
 
 ## International Heretic 5.2 (2022-??-??)
