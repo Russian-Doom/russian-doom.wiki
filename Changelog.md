@@ -11,7 +11,7 @@
 **Gameplay Features**
 
 * Added new various crosshair types and ability to set translucency. 
-* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
+* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, coloring logics improved and coloring is now on by default.
 * Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
 
 
