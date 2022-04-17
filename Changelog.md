@@ -12,7 +12,7 @@
 
 * Added new various crosshair types and ability to set translucency. 
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
-* Renamed "Swirling liquids" feature to "Liquid animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
+* Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
 
 
 ## International Heretic 5.2 (2022-??-??)
