@@ -7,12 +7,14 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
+* Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
 
 **Gameplay Features**
 
 * Added new various crosshair types and ability to set translucency. 
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, coloring logics improved and coloring is now on by default.
 * Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
+* Spectres no longer bleeds fuzzy blood by default, but fuzzy blood can be set back by setting "on+fuzz" in Colored Blood feature.
 
 
 ## International Heretic 5.2 (2022-??-??)
@@ -24,7 +26,10 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
+* Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
 
+**Gameplay Features**
+* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
 
 ## International Hexen 5.1 (2022-??-??)
 
@@ -39,6 +44,7 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
+* Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
