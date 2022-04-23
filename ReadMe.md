@@ -396,7 +396,7 @@ Project's author would like to thank everyone for code, technical, linguistic, i
 * Andrew Grischenko, Nemrtvi
 
 **And also:**
-* Maxim "MaxLeon" Pyanov, Oleg Zik, Oleg “Kai” Sudarikov, [LeD] Jake Crusher, Dmitry D. Chernov aka Black Doomer, Manul12, PVS, Alex, VlaDMiR, Shadowman, Y-Dr. Now, MAJOR93MOREAU, Sergey "Districh" Ivanov, Zodomaniac, David Carlier, Tamás "BlooD2oo1" Mélykuti, Pavel "Corak" Zegelman, Michael Francis, Danfun64, Sabhotep, mykola-ambar, hfc2x, Daniil Petrov, Manuel Alfayate Corchete, Orfeus94, Artyom "Allard" Andreyev, Dwars, mtvile666, Wells Lu, Terry Hearst, CthulhuInACan, Michael Day, NightFright, autreart, Roman Fomin, Gibbon
+* Maxim "MaxLeon" Pyanov, Oleg Zik, Oleg “Kai” Sudarikov, [LeD] Jake Crusher, Dmitry D. Chernov aka Black Doomer, Manul12, PVS, Alex, VlaDMiR, Shadowman, Y-Dr. Now, MAJOR93MOREAU, Sergey "Districh" Ivanov, Zodomaniac, David Carlier, Tamás "BlooD2oo1" Mélykuti, Pavel "Corak" Zegelman, Michael Francis, Danfun64, Sabhotep, mykola-ambar, hfc2x, Daniil Petrov, Manuel Alfayate Corchete, Orfeus94, Artyom "Allard" Andreyev, Dwars, mtvile666, Wells Lu, Terry Hearst, CthulhuInACan, Michael Day, NightFright, autreart, Roman Fomin, Gibbon, Paul Haeberli
 
 - Heretic widescreen HUD by Hellser, Neoworm, TerminusEst13 and PSTrooper
 
