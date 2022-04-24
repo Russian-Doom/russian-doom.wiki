@@ -15,7 +15,7 @@
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, coloring logic improved and coloring is now on by default.
 * Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
 * Specters no longer bleeds fuzzy blood by default, but fuzzy blood can be set back by setting "on+fuzz" in Colored Blood feature.
-* Extended thing colors by IDDT cheat: alive monsterns now colored red, Lost Souls and explosive barrels are colored yellow, consumables are colored green and the rest of thing are colored gray.
+* Extended thing colors by IDDT cheat code: alive monsterns now colored red, Lost Souls and explosive barrels are colored yellow, consumables are colored green and the rest of things are colored gray.
 
 
 ## International Heretic 5.2 (2022-??-??)
