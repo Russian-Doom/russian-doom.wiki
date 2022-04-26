@@ -8,6 +8,7 @@
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 * Upgraded graphical patches coloring to HSV algorithm (thanks Fabian Greffrath and Paul Haeberli).
+* Refactored HUD and messages system for simpler and hopefully faster implementation (thanks Raven Software).
 
 **Gameplay Features**
 
