@@ -9,6 +9,8 @@
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 * Upgraded graphical patches coloring to HSV algorithm (thanks Fabian Greffrath and Paul Haeberli).
 * Refactored HUD and messages system for simpler and hopefully faster implementation (thanks Raven Software).
+* Updated SDL library to version 2.0.22.
+* Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 
 **Gameplay Features**
 
@@ -29,6 +31,8 @@
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 * Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
+* Updated SDL library to version 2.0.22.
+* Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 
 **Gameplay Features**
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
@@ -47,6 +51,8 @@
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 * Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
+* Updated SDL library to version 2.0.22.
+* Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
