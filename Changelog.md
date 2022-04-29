@@ -84,6 +84,8 @@
 
 **Automap**
 * Crosshair now appearing in the center of the screen when automap isn't following player.
+* Implemented variable grid size.
+* Implemented variable marks color.
 
 **Bug fixes**
 * Fixed a bug when opening door sound may interrupt in some instances (thanks Kenon).
