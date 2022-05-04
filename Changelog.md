@@ -8,7 +8,7 @@
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 * Upgraded graphical patches coloring to HSV algorithm (thanks Fabian Greffrath and Paul Haeberli).
-* Refactored HUD and messages system for simpler and hopefully faster implementation (thanks Raven Software).
+* Completelly rewritten status bar and messages system for simpler and hopefully faster implementation (thanks Raven Software for general idea and bits of code).
 * Updated SDL library to version 2.0.22.
 * Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 
