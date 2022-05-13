@@ -8,9 +8,22 @@
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
 * Upgraded graphical patches coloring to HSV algorithm (thanks Fabian Greffrath and Paul Haeberli).
-* Completelly rewritten status bar and messages system for simpler and hopefully faster implementation (thanks Raven Software for general idea and bits of code).
+* Completely rewritten status bar and messages system for simpler and hopefully faster implementation
+  (thanks Raven Software for general idea and bits of code).
 * Updated SDL library to version 2.0.22.
-* Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
+* Removed support of legacy config format used in versions before 5.1.
+  If you previously used legacy version firstly update to one of the intermediate versions (by Dasperal).
+* Enhanced keybindings system (by Dasperal).
+  * Added support for all scancodes available in SDL. This should add ability to bind every possible button.
+  * Allowed to input characters from numpad in `vanilla_keyboard_mapping` mode.
+  * Added key bindings for previously hardcoded shortcuts.
+  * Implemented sections for keybindings previously present in Setup.
+    This allows to bind different functions to one key if those functions do not overlap in game.
+  * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
+    Two default control schemas available: Recommended and Original.
+  * Added default key bindings for gamepad.
+* Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
+* Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 
 **Gameplay Features**
 
@@ -18,7 +31,7 @@
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, coloring logic improved and coloring is now on by default.
 * Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
 * Specters no longer bleeds fuzzy blood by default, but fuzzy blood can be set back by setting "on+fuzz" in Colored Blood feature.
-* Extended thing colors by IDDT cheat code: alive monsterns now colored red, Lost Souls and explosive barrels are colored yellow, consumables are colored green and the rest of things are colored gray.
+* Extended thing colors by IDDT cheat code: alive monsters now colored red, Lost Souls and explosive barrels are colored yellow, consumables are colored green and the rest of things are colored gray.
 
 
 ## International Heretic 5.2 (2022-??-??)
@@ -30,9 +43,22 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
-* Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
+* Upgraded graphical patches coloring to HSV algorithm (thanks Fabian Greffrath and Paul Haeberli).
 * Updated SDL library to version 2.0.22.
-* Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
+* Removed support of legacy config format used in versions before 5.1.
+  If you previously used legacy version firstly update to 5.1 (by Dasperal).
+* Enhanced keybindings system (by Dasperal).
+  * Added support for all scancodes available in SDL. This should add ability to bind every possible button.
+  * Allowed to input characters from numpad in `vanilla_keyboard_mapping` mode.
+  * Added key bindings for previously hardcoded shortcuts.
+  * Implemented sections for keybindings previously present in Setup.
+    This allows to bind different functions to one key if those functions do not overlap in game.
+  * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
+    Two default control schemas available: Recommended and Original.
+  * Added default key bindings for gamepad.
+* Fixed bug with gamepad view axes wasn't scaled (by Dasperal).
+* Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
+* Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 
 **Gameplay Features**
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
@@ -50,9 +76,22 @@
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
 * Enabled sound precaching when `libsamplerate` is disabled or not compiled.
   This prevents nasty hick-ups during playing (by Fabian Greffrath, thanks vanfanel).
-* Upgraded graphical patches coloring to HSV algorythm (thanks Fabian Greffrath and Paul Haeberli).
+* Upgraded graphical patches coloring to HSV algorithm (thanks Fabian Greffrath and Paul Haeberli).
 * Updated SDL library to version 2.0.22.
-* Windows 11: disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
+* Removed support of legacy config format used in versions before 5.0.
+  If you previously used legacy version firstly update to 5.0 (by Dasperal).
+* Enhanced keybindings system (by Dasperal).
+  * Added support for all scancodes available in SDL. This should add ability to bind every possible button.
+  * Allowed to input characters from numpad in `vanilla_keyboard_mapping` mode.
+  * Added key bindings for previously hardcoded shortcuts.
+  * Implemented sections for keybindings previously present in Setup.
+    This allows to bind different functions to one key if those functions do not overlap in game.
+  * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
+    Two default control schemas available: Recommended and Original.
+  * Added default key bindings for gamepad.
+* Fixed bug with gamepad view axes wasn't scaled (by Dasperal).
+* Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
+* Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 
 **Rendering**
 * Scrolling of sky textures now interpolated.
