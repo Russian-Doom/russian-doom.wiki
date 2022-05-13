@@ -24,6 +24,7 @@
   * Added default key bindings for gamepad.
 * Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 * Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
+* Fixed capitalization of result message of `-timedemo` (by Dasperal).
 
 **Gameplay Features**
 
@@ -59,6 +60,7 @@
 * Fixed bug with gamepad view axes wasn't scaled (by Dasperal).
 * Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 * Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
+* Fixed capitalization of result message of `-timedemo` (by Dasperal).
 
 **Gameplay Features**
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
