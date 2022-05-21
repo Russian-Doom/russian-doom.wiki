@@ -57,7 +57,7 @@
   * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
     Two default control schemas available: Recommended and Original.
   * Added default key bindings for gamepad.
-* Fixed bug with gamepad view axes wasn't scaled (by Dasperal).
+* Fixed bug with gamepad axes wasn't scaled (by Dasperal).
 * Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 * Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 * Fixed capitalization of result message of `-timedemo` (by Dasperal).
@@ -91,7 +91,7 @@
   * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
     Two default control schemas available: Recommended and Original.
   * Added default key bindings for gamepad.
-* Fixed bug with gamepad view axes wasn't scaled (by Dasperal).
+* Fixed bug with gamepad axes wasn't scaled (by Dasperal).
 * Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 * Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 
