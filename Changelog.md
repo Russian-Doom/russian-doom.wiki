@@ -2,6 +2,7 @@
 
 **Technical improvements**
 
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
@@ -37,6 +38,7 @@
 
 ## International Heretic 5.2 (2022-??-??)
 
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
 * Removed ambient sound limit (thanks Fabian Greffrath).
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
@@ -69,6 +71,7 @@
 
 **Technical improvements**
 
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
