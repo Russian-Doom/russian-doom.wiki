@@ -2,7 +2,7 @@
 
 **Technical improvements**
 
-* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath). Additionally, animated brightmaps of light sources.
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
