@@ -35,6 +35,8 @@
 * Specters no longer bleeds fuzzy blood by default, but fuzzy blood can be set back by setting "on+fuzz" in Colored Blood feature.
 * Extended thing colors by IDDT cheat code: alive monsters now colored red, Lost Souls and explosive barrels are colored yellow, consumables are colored green and the rest of things are colored gray.
 
+**Bug fixes**
+* Fixed pickup inability in `-vanilla` mode in some rare instances.
 
 ## International Heretic 5.2 (2022-??-??)
 
@@ -131,8 +133,6 @@
 * Implemented variable grid size.
 * Implemented variable marks color.
 
-**Bug fixes**
-* Fixed a bug when opening door sound may interrupt in some instances (thanks Kenon).
 
 ## International Doom 5.2.1 (2022-03-08)
 
