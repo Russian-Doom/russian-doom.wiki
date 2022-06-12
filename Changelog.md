@@ -1,4 +1,4 @@
-## International Doom 5.3 (2022-??-??)
+## International Doom 5.3 (2022-06-12)
 
 **Technical improvements**
 
@@ -38,7 +38,7 @@
 **Bug fixes**
 * Fixed pickup inability in `-vanilla` mode in some rare instances.
 
-## International Heretic 5.2 (2022-??-??)
+## International Heretic 5.2 (2022-06-12)
 
 * Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
@@ -69,7 +69,7 @@
 **Gameplay Features**
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
 
-## International Hexen 5.1 (2022-??-??)
+## International Hexen 5.1 (2022-06-12)
 
 **Technical improvements**
 
