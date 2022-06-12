@@ -122,8 +122,7 @@
 * Added Mouse acceleration and threshold adjustment sliders into Controls menu (thanks RICALHO MILOS).
 
 **Gameplay Features**
-* Implemented "Fix errors on vanilla maps" feature. It will fix various texture misalignments on original Hexen maps.
-  Death Kings support is currently planned, but not implemented.
+* Implemented "Fix errors on vanilla maps" feature, which will fix various texture misalignments on original Hexen and Death Kings maps.
 * Added "Swirling liquids" feature.
 * Implemented "Imitate player's breathing" feature.
 * Implement various crosshairs types.
