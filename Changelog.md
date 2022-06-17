@@ -16,10 +16,13 @@
   If you previously used legacy version firstly update to one of the intermediate versions (by Dasperal).
 * Enhanced keybindings system (by Dasperal).
   * Added support for all scancodes available in SDL. This should add ability to bind every possible button.
+  * Changed config representation of the NumPad Del key. **Check your settings**.
   * Allowed to input characters from numpad in `vanilla_keyboard_mapping` mode.
   * Added key bindings for previously hardcoded shortcuts.
   * Implemented sections for keybindings previously present in Setup.
-    This allows to bind different functions to one key if those functions do not overlap in game.
+    This allows to bind different functions to one key if those functions aren't simultaneously available in game.
+    * Due to the initial error in the selection of default bindings, this update may cause changes
+      in the bindings of map functions and multiplayer chat functions if you used them. **Check your settings**.
   * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
     Two default control schemas available: Recommended and Original.
   * Added default key bindings for gamepad.
@@ -38,6 +41,7 @@
 **Bug fixes**
 * Fixed pickup inability in `-vanilla` mode in some rare instances.
 
+
 ## International Heretic 5.2 (2022-06-12)
 
 * Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
@@ -54,10 +58,13 @@
   If you previously used legacy version firstly update to 5.1 (by Dasperal).
 * Enhanced keybindings system (by Dasperal).
   * Added support for all scancodes available in SDL. This should add ability to bind every possible button.
+  * Changed config representation of the NumPad Del key. **Check your settings**.
   * Allowed to input characters from numpad in `vanilla_keyboard_mapping` mode.
   * Added key bindings for previously hardcoded shortcuts.
   * Implemented sections for keybindings previously present in Setup.
-    This allows to bind different functions to one key if those functions do not overlap in game.
+    This allows to bind different functions to one key if those functions aren't simultaneously available in game.
+    * Due to the initial error in the selection of default bindings, this update may cause changes
+      in the bindings of map functions and multiplayer chat functions if you used them. **Check your settings**.
   * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
     Two default control schemas available: Recommended and Original.
   * Added default key bindings for gamepad.
@@ -68,6 +75,7 @@
 
 **Gameplay Features**
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
+
 
 ## International Hexen 5.1 (2022-06-12)
 
@@ -89,10 +97,13 @@
   If you previously used legacy version firstly update to 5.0 (by Dasperal).
 * Enhanced keybindings system (by Dasperal).
   * Added support for all scancodes available in SDL. This should add ability to bind every possible button.
+  * Changed config representation of the NumPad Del key. **Check your settings**.
   * Allowed to input characters from numpad in `vanilla_keyboard_mapping` mode.
   * Added key bindings for previously hardcoded shortcuts.
   * Implemented sections for keybindings previously present in Setup.
-    This allows to bind different functions to one key if those functions do not overlap in game.
+    This allows to bind different functions to one key if those functions aren't simultaneously available in game.
+    * Due to the initial error in the selection of default bindings, this update may cause changes
+      in the bindings of map functions and multiplayer chat functions if you used them. **Check your settings**.
   * Added "Reset controls..." menu item on the last page of "Customize controls" menu.
     Two default control schemas available: Recommended and Original.
   * Added default key bindings for gamepad.
