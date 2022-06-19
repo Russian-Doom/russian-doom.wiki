@@ -17,7 +17,9 @@ WIP
 
 **Technical improvements**
 
-* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath). Additionally, animated brightmaps of light sources.
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility
+  with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
+  Additionally, animated brightmaps of light sources.
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
 * Fixed bug with mouse acceleration slider can exit min/max limit (by Dasperal).
 * Fixed bug with value of `libsamplerate_scale` being set to 0 due to locale mishap (by Fabian Greffrath).
@@ -47,11 +49,17 @@ WIP
 
 **Gameplay Features**
 
-* Added new various crosshair types and ability to set translucency. 
-* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, coloring logic improved and coloring is now on by default.
-* Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
+* Added new various crosshair types and ability to set translucency.
+* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
+  Additionally, coloring logic improved and coloring is now on by default.
+* Renamed "Swirling liquids" feature to "Liquids animation", added flowing and scrolling effect to liquids
+  on vanilla maps of Doom 1, Doom 2, TNT and Plutonia.
 * Specters no longer bleeds fuzzy blood by default, but fuzzy blood can be set back by setting "on+fuzz" in Colored Blood feature.
-* Extended thing colors by IDDT cheat code: alive monsters now colored red, Lost Souls and explosive barrels are colored yellow, consumables are colored green and the rest of things are colored gray.
+* Extended thing colors by `IDDT` cheat code:
+  * Alive monsters now colored red.
+  * Lost Souls and explosive barrels are colored yellow.
+  * Consumables are colored green.
+  * The rest of things are colored gray.
 
 **Bug fixes**
 * Fixed pickup inability in `-vanilla` mode in some rare instances.
@@ -59,7 +67,8 @@ WIP
 
 ## International Heretic 5.2 (2022-06-12)
 
-* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility
+  with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
 * Removed ambient sound limit (thanks Fabian Greffrath).
 * Fixed bug with MIDI music still playing when music volume is set to 0 (by Dasperal).
@@ -87,16 +96,19 @@ WIP
 * Windows 11: Disabled rounding of game window corners (thanks Dasperal, Roman Fomin, kmeaw).
 * Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 * Fixed capitalization of result message of `-timedemo` (by Dasperal).
+* Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 
 **Gameplay Features**
-* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright). Additionally, added coloring feature.
+* Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
+  Additionally, added coloring feature.
 
 
 ## International Hexen 5.1 (2022-06-12)
 
 **Technical improvements**
 
-* Upgraded brightmaps to use colors from game palette to provide better mod compatibility with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
+* Upgraded brightmaps to use colors from game palette to provide better mod compatibility
+  with custom COLORMAPs (thanks Brad Harding and Fabian Greffrath).
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 * Reduced startup time if no custom `PLAYPAL` is loaded.
 * Added mouse movement smoothing while running uncapped framerate mode (thanks Michael Day).
@@ -139,7 +151,7 @@ WIP
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
 * Improved falling leafs (id 113) physics. Now they:
   * Can fly down from tall ledges.
-  * No longer stucking in non-shootable objects.
+  * No longer stuck in non-shootable objects.
   * Flowing and sinking in water/sludge, disappearing in lava floors.
 
 **Menu**
