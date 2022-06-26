@@ -1,6 +1,20 @@
 ## International Doom 5.4 (2022-??-??)
 
-WIP
+**Visual**
+* Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
+  * Animation now smoother.
+  * Objects no longer unlit sometimes while wipe animation of game loading.
+  * Safer code.
+* Crushed monsters resurrected by Arch-Vile (a.k.a "Ghost monsters") now more translucent and having less color saturion for more "ghostly" effect, 
+if "Colored blood and corpses" feature is enabled.
+
+**Status Bar**
+* Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
+* Face background representing player color in netgame again.
+
+**New cheat codes**
+* Added `BUDDHA` cheat code (thanks Roman Fomin).
+* Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing same thing, excpect it explodes monsters.
 
 
 ## International Heretic 5.3 (2022-??-??)
