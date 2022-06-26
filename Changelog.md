@@ -16,6 +16,8 @@ if "Colored blood and corpses" feature is enabled.
 * Added `BUDDHA` cheat code (thanks Roman Fomin).
 * Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing same thing, excpect it explodes monsters.
 
+**Intermission screen**
+* Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once text is fully printed.
 
 ## International Heretic 5.3 (2022-??-??)
 
