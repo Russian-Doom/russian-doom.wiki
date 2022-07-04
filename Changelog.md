@@ -22,6 +22,9 @@ if "Colored blood and corpses" feature is enabled.
 **Intermission screen**
 * Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once text is fully printed.
 
+**Automap**
+* Fixed possible automap lines overflow/dissapearing near the edges of extreme big maps.
+
 ## International Heretic 5.3 (2022-??-??)
 
 WIP
