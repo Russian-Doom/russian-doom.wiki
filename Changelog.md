@@ -1,6 +1,7 @@
 ## International Doom 5.4 (2022-??-??)
 
 **Technical improvements**
+* More performance improvements have been made to drawing functions.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 
 **Visual**
