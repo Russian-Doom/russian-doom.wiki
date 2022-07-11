@@ -1,7 +1,7 @@
 ## International Doom 5.4 (2022-??-??)
 
 **Technical improvements**
-* More performance improvements have been made to drawing functions.
+* More performance improvements have been made to rendering and drawing functions.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 
 **Visual**
@@ -28,12 +28,13 @@ if "Colored blood and corpses" feature is enabled.
 
 ## International Heretic 5.3 (2022-??-??)
 
-WIP
-
+**Technical improvements**
+* More performance improvements have been made to rendering and drawing functions.
 
 ## International Hexen 5.2 (2022-??-??)
 
-WIP
+**Technical improvements**
+* More performance improvements have been made to rendering and drawing functions.
 
 
 ## International Doom 5.3 (2022-06-12)
