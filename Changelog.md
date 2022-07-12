@@ -15,17 +15,18 @@ if "Colored blood and corpses" feature is enabled.
 **Status Bar**
 * Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
 * Face background representing player color in netgame again.
+* Berserk pack no longer appearing on status bar with background while active automap.
 
 **New cheat codes**
 * Added `BUDDHA` cheat code (thanks Roman Fomin).
-* Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing same thing, excpect it explodes monsters.
+* Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing same thing, but it explodes monsters.
 
 **Intermission screen**
 * Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once text is fully printed.
 
 **Automap**
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
-* Fixed possible automap lines overflow/dissapearing near the edges of extreme big maps (thanks Andrey Budko).
+* Fixed possible automap lines overflow/disappearing near the edges of extreme big maps (thanks Andrey Budko).
 
 ## International Heretic 5.3 (2022-??-??)
 
