@@ -24,7 +24,7 @@ if "Colored blood and corpses" feature is enabled.
 * Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once text is fully printed.
 
 **Automap**
-* Redrawing of map lines while player movement now interpolated.
+* Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
 * Fixed possible automap lines overflow/dissapearing near the edges of extreme big maps (thanks Andrey Budko).
 
 ## International Heretic 5.3 (2022-??-??)
