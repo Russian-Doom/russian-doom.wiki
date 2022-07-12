@@ -10,7 +10,7 @@
   * Objects no longer unlit sometimes while wipe animation of game loading.
   * Safer code.
 * Crushed monsters resurrected by Arch-Vile (a.k.a "Ghost monsters") now more translucent and having less color saturation for more "ghostly" effect, 
-if "Colored blood and corpses" feature is enabled.
+  if "Colored blood and corpses" feature is enabled.
 
 **Status Bar**
 * Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
@@ -26,17 +26,19 @@ if "Colored blood and corpses" feature is enabled.
 
 **Automap**
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
-* Fixed possible automap lines overflow/disappearing near the edges of extreme big maps (thanks Andrey Budko).
+* Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
+
 
 ## International Heretic 5.3 (2022-??-??)
 
 **Technical improvements**
 * More performance improvements have been made to rendering and drawing functions.
 
+
 ## International Hexen 5.2 (2022-??-??)
 
 **Technical improvements**
-* More performance improvements have been made to rendering and drawing functions.
+* (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
 
 
 ## International Doom 5.3 (2022-06-12)
