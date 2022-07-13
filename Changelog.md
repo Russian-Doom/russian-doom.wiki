@@ -4,6 +4,9 @@
 * More performance improvements have been made to rendering and drawing functions.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 
+**Bug fixes**
+* Fixed incorrect monster movement speeds, provided in Dehacked patches.
+
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
   * Animation now smoother.
