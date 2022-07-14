@@ -342,7 +342,7 @@ have own pages on Worldwide resource DoomWiki:
 Project's author would like to thank everyone for code, technical, linguistic, informative, moral and spiritual support:
 
 **[Chocolate Doom](https://www.chocolate-doom.org) source port collective**
-* Simon Howard, Thomas "CapnClever" Birkel, Mike "chungy" Swanson, Jonathan "jmtd" Dowland, Alex "AlexMax" Mayfield, James "Quasar" Haley
+* Simon Howard, Thomas "CapnClever" Birkel, Mike "chungy" Swanson, Jonathan "jmtd" Dowland, James "Quasar" Haley
 
 **[Crispy Doom](https://www.chocolate-doom.org/wiki/index.php/Crispy_Doom) source port**
 * Fabian Greffrath
@@ -379,6 +379,9 @@ Project's author would like to thank everyone for code, technical, linguistic, i
 
 **[DOSBox](http://www.dosbox.com/) emulator**
 * The DOSBox Team, SDL2 patch by NY00123
+
+**Render interpolation code**
+* Alex "AlexMax" Mayfield
 
 **Gravis Ultrasound synth by Advanced Gravis Computer Technology**
 * GUS patches provided by Simon Howard ([dgguspat.zip](https://www.doomworld.com/idgames/music/dgguspat))
