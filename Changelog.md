@@ -6,7 +6,7 @@
 
 **Bug fixes**
 * Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
-* Fixed possible crash on drawing fuzzy sprties as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucensy. (thanks Daniil Petrov).
+* Fixed possible crash on drawing fuzzy sprites as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucency. (thanks Daniil Petrov).
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
