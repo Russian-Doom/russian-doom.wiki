@@ -5,7 +5,8 @@
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 
 **Bug fixes**
-* Fixed incorrect monster movement speeds, provided in Dehacked patches.
+* Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
+* Fixed possible crash on drawing fuzzy sprties as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucensy. (thanks Daniil Petrov).
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
