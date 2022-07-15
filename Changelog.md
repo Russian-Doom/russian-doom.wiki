@@ -3,6 +3,17 @@
 **Technical improvements**
 * More performance improvements have been made to rendering and drawing functions.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
+* Added `--version` command line parameter (by Dasperal).
+* Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
+* Updated zlib library to 1.2.12 (by Dasperal).
+* Made `-nodehlump` command line parameter full alias of `-nodeh` (by Dasperal).
+* Removed `-netdemo` command line parameter. Use `-solo-net` instead (by Dasperal).
+* Added `-map` alias for `-warp` command lime parameter and extend their syntax 
+  with `E<x>M<y>` for Doom and `MAP<x>` for Doom 2 (thanks GreenCake, by Dasperal).
+* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
+* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+  Affected by `-lang` (by Dasperal).
 
 **Bug fixes**
 * Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
@@ -21,9 +32,10 @@
 * Face background representing player color in netgame again.
 * Berserk pack no longer appearing on status bar with background while active automap.
 
-**New cheat codes**
+**Cheat codes**
 * Added `BUDDHA` cheat code (thanks Roman Fomin).
 * Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing same thing, but it explodes monsters.
+* Reimplemented `VERSION` cheat code (by Dasperal).
 
 **Intermission screen**
 * Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once text is fully printed.
@@ -37,12 +49,43 @@
 
 **Technical improvements**
 * More performance improvements have been made to rendering and drawing functions.
+* Added `--version` command line parameter (by Dasperal).
+* Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
+* Updated zlib library to 1.2.12 (by Dasperal).
+* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
+* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `E<x>M<y>` (thanks GreenCake, by Dasperal).
+* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
+* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+  Affected by `-lang` (by Dasperal).
+
+**Cheat codes**
+* Reimplemented `VERSION` cheat code (by Dasperal).
+
+**Menu**
+* Added "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
 
 
 ## International Hexen 5.2 (2022-??-??)
 
 **Technical improvements**
+* Added `--version` command line parameter (by Dasperal).
+* Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
+* Updated zlib library to 1.2.12 (by Dasperal).
+* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
+* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `MAP<x>` which 
+  selects level by map number instead of hxvisit number (thanks GreenCake, by Dasperal).
+* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
+* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+  Affected by `-lang` (by Dasperal).
 * (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
+
+**Cheat codes**
+* Reimplemented `VERSION` cheat code (by Dasperal).
+
+**Menu**
+* Added "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 
 
 ## International Doom 5.3 (2022-06-12)
