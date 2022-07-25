@@ -3,6 +3,7 @@
 **Technical improvements**
 * More performance improvements have been made to rendering and drawing functions.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
+* Removed `MAXSPECIALCROSS` vanilla limit.
 * Added `--version` command line parameter (by Dasperal).
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
@@ -18,6 +19,7 @@
 **Bug fixes**
 * Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
 * Fixed possible crash on drawing fuzzy sprites as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucency. (thanks Daniil Petrov).
+* Negative health is showing correctly when player dies by voodoo doll kill.
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
@@ -43,6 +45,7 @@
 **Automap**
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
 * Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
+* Things drawn by `IDDT` cheat now have their actual radius.
 
 
 ## International Heretic 5.3 (2022-??-??)
