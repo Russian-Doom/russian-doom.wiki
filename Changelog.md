@@ -68,6 +68,10 @@
 **Menu**
 * Added "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
 
+**Automap**
+* Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
+* Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
+* `RAVMAP` cheat code working again, added extended colors and things now have their actual radius.
 
 ## International Hexen 5.2 (2022-??-??)
 
