@@ -62,6 +62,10 @@
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang` (by Dasperal).
 
+**Bug fixes**
+* [Linux] Fixed possible framebuffer overflow on drawing automap background (thanks hfc2x).
+* Fixed glitched translucency of Shadowspere pickup fog.
+
 **Cheat codes**
 * Reimplemented `VERSION` cheat code (by Dasperal).
 
