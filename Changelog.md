@@ -2,6 +2,7 @@
 
 **Technical improvements**
 * More performance improvements have been made to rendering and drawing functions.
+* Reduced loading time of vanilla level with "Fix errors on vanilla maps" feature enabled.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 * Removed `MAXSPECIALCROSS` vanilla limit.
 * Added `--version` command line parameter (by Dasperal).
@@ -28,6 +29,7 @@
   * Safer code.
 * Crushed monsters resurrected by Arch-Vile (a.k.a "Ghost monsters") now more translucent and having less color saturation for more "ghostly" effect, 
   if "Colored blood and corpses" feature is enabled.
+* Status bar weapon no longer "shaking" for one frame while bobbing and toggling automap on/off.
 
 **Status Bar**
 * Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
