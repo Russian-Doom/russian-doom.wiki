@@ -46,6 +46,7 @@
 * Level fixes: kept only small texture fixes and removed all others. Enabled feature now safe for demos and network games.
 * Added an option to display disk icon activity on top of the screen.
 * Dead monster placed on maps now also can be randomly flipped.
+* Blue and red Wolfenstein background now showing only in original Doom II upon entering MAP31 and MAP32 respectevly.
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
