@@ -1,11 +1,13 @@
-## International Doom 5.4 (2022-??-??)
+## International Doom 6.0 (2022-??-??)
 
 **Technical improvements**
-* More performance improvements have been made to rendering and drawing functions.
-* Reduced loading time of vanilla level with "Fix errors on vanilla maps" feature enabled.
+* Significant performance improvements have been made to level loading time and rendering functions.
+* Slightly optimized memory consumption.
+* Reduced loading time of vanilla levels with "Fix errors on vanilla maps" feature enabled.
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 * Removed `MAXSPECIALCROSS` vanilla limit.
 * Added `--version` command line parameter (by Dasperal).
+* Updated SDL library to 2.24.0.
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
@@ -16,11 +18,34 @@
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang` (by Dasperal).
+* Fixed Windows native MIDI transitions across level changes (thanks ceski-1).
 
 **Bug fixes**
+* Fixed bug when status bar background was turned into Tutti-Frutti effect. It was causing rare silent crashes as well.
 * Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
 * Fixed possible crash on drawing fuzzy sprites as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucency. (thanks Daniil Petrov).
 * Negative health is showing correctly when player dies by voodoo doll kill.
+* Fixed non-working brown/red color translation.
+* Fixed barely notable weapon shaking while closing automap.
+
+**Demos**
+* Restored full compatibility with Doom 1/2 1.9 and Final Doom demos (a.k.a. complevels 2, 3 and 4).
+* Spy mode (`F12`) now showing status bar and messages of chosen player.
+* Demo recording/playback timer now using HH:MM:SS.MS values.
+* Fixed incorrect demo timer value and demo bar lenght for multiplayer demos (thanks Fabian Greffrath and Roman Fomin).
+* Fixed incorrect length of demo progress bar in emulated 4:3 screen of wide screen mode.
+
+**Multiplayer**
+* Level Time widget will be replaced with Timer if `-timer` parameter is present.
+* In Deathmatch mode all automap is revealed initially.
+* Added interpolation and fixed incorrect angles for all players.
+* Added support for color translation of "translucent" fuzz effect. Players with partipal invisibility now colored properly.
+
+**Gameplay**
+* Added new option "Game mechanics: strict vanilla mode" for restoring full vanilla game mechanics.
+* Level fixes: kept only small texture fixes and removed all others. Enabled feature now safe for demos and network games.
+* Added an option to display disk icon activity on top of the screen.
+* Dead monster placed on maps now also can be randomly flipped.
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
