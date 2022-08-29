@@ -1,5 +1,41 @@
 ## International Doom 6.0 (2022-??-??)
 
+Sixth anniversary of the project! This is a new major vesion, with lots of performance and stability improvements, with restored full compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics, available in one simple menu item.
+
+### Demo compatibility restored
+
+Full compatibility with "vanilla" demos now restored. This include complevel-standards:
+* **`0`** – Doom v1.2 
+* **`1`** – Doom v1.666
+* **`2`** – Doom v1.9
+* **`3`** – Ultimate Doom
+* **`4`** – Final Doom
+
+Recorded under original DOS executables and famous demo-friendly source ports like Crispy Doom, PrBoom+ and DSDA Doom.
+
+### Optional 100% vanilla game mechanics
+
+There are numerous of small bug fixes which sometimes affecting game mechanics more or less. Some of them are optional, but many are not. Having dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item, available in Gameplay section: «Game Mechanics: Strict vanilla mode». By setting it to «on» all fixes will be disabled for retaining 100% original game mechanics. No changes will be made to "unsafe" gameplay options, they just will be shaded to indicate ther anavailability.
+
+Note: while demo playing or recording all fixes are always disabled for compatibility reasons.
+
+In more simple words: if you preffer accurate gameplay, set this option to «on». If you preffer casual gameplay, then leave this option as «off».
+
+### New screen renderer: OpenGL ES 2.0
+
+Or blitter, or backend, or scaling api, or whatever you preffer, available in Rendering menu. In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking. To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers and see which one is giving more average FPS. Example of benchmarking command:
+```
+inter-doom.exe -timedemo demo1
+```
+
+Hovewer, it have few limitations:
+* Not very friendly with screen capturing software.
+* Not working under Windows XP.
+
+
+
+### The rest of changes
+
 **Technical improvements**
 * Significant performance improvements have been made to level loading time and rendering functions.
 * Slightly optimized memory consumption.
