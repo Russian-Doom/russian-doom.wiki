@@ -1,6 +1,6 @@
 ## International Doom 6.0 (2022-??-??)
 
-Sixth anniversary of the project! This is a new major vesion, with lots of performance and stability improvements, with restored full compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics, available in one simple menu item.
+Sixth anniversary of the project! This is a new major vesion, with lots of performance and stability improvements, with fully restored compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics, available in one simple menu item.
 
 ### Demo compatibility restored
 
