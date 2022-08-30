@@ -15,11 +15,11 @@ Recorded under original DOS executables and famous demo-friendly source ports li
 
 ### Optional 100% vanilla game mechanics
 
-There are numerous of small bug fixes which sometimes affecting game mechanics more or less. Some of them are optional, but many are not. Having dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item, available in Gameplay section: «Game Mechanics: Strict vanilla mode». By setting it to «on» all fixes will be disabled for retaining 100% original game mechanics. No changes will be made to "unsafe" gameplay options, they just will be shaded to indicate ther anavailability.
-
-Note: while demo playing or recording all fixes are always disabled for compatibility reasons.
+There are numerous of small bug fixes which sometimes affecting game mechanics more or less. Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode. Having a dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item, available in Gameplay section: «Game Mechanics: Strict vanilla mode». By setting it to «on» all fixes will be disabled for retaining 100% original game mechanics. No changes will be made to "unsafe" gameplay options, they just will be shaded to indicate ther inactivity.
 
 In more simple words: if you preffer accurate gameplay, set this option to «on». If you preffer casual gameplay, then leave this option as «off».
+
+Note: while demo playing or recording all fixes are always disabled for compatibility reasons.
 
 ### New screen renderer: OpenGL ES 2.0
 
