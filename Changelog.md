@@ -4,14 +4,12 @@ Sixth anniversary of the project! This is a new major vesion, with lots of perfo
 
 ### Demo compatibility restored
 
-Full compatibility with "vanilla" demos now restored. This include complevel-standards:
+Full compatibility with "vanilla" demos now restored. This include complevel-standards, recorded under original DOS executables and famous demo-friendly source ports like Crispy Doom, PrBoom+ and DSDA Doom:
 * **`0`** – Doom v1.2 
 * **`1`** – Doom v1.666
 * **`2`** – Doom v1.9
 * **`3`** – Ultimate Doom
 * **`4`** – Final Doom
-
-Recorded under original DOS executables and famous demo-friendly source ports like Crispy Doom, PrBoom+ and DSDA Doom.
 
 ### Optional 100% vanilla game mechanics
 
@@ -43,7 +41,6 @@ Hovewer, it have few limitations:
 * Port now supports `ANIMATED` and `SWITCHES` lumps (thanks Fabian Greffrath).
 * Removed `MAXSPECIALCROSS` vanilla limit.
 * Added `--version` command line parameter (by Dasperal).
-* Updated SDL library to 2.24.0.
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
@@ -52,9 +49,11 @@ Hovewer, it have few limitations:
 * Added `-map` alias for `-warp` command lime parameter and extend their syntax 
   with `E<x>M<y>` for Doom and `MAP<x>` for Doom 2 (thanks GreenCake, by Dasperal).
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
-* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+* Added `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang` (by Dasperal).
 * Fixed Windows native MIDI transitions across level changes (thanks ceski-1).
+* Added support for Doom 1 IWADs version 1.0 and 1.1. 
+* Add `-shorttics` command line parameter for playing with low turning resolution to emulate demo recording.
 
 **Bug fixes**
 * Fixed bug when status bar background was turned into Tutti-Frutti effect. It was causing rare silent crashes as well.
@@ -83,6 +82,7 @@ Hovewer, it have few limitations:
 * Added an option to display disk icon activity on top of the screen.
 * Dead monster placed on maps now also can be randomly flipped.
 * Blue and red Wolfenstein background now showing only in original Doom II upon entering MAP31 and MAP32 respectevly.
+* Gameplay Features: removed "Agressive Lost Souls" features as an abscure and added "Default Skill Level".
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
