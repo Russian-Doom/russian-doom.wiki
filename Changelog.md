@@ -1,6 +1,6 @@
 ## International Doom 6.0 (2022-??-??)
 
-Sixth anniversary of the project! This is a new major vesion, with lots of performance and stability improvements, with fully restored compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics, available in one simple menu item.
+Sixth anniversary of the project! This is a new major version, with lots of performance and stability improvements, with fully restored compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics, available in one simple menu item.
 
 ### Demo compatibility restored
 
@@ -11,25 +11,24 @@ Full compatibility with "vanilla" demos now restored. This include complevel-sta
 * **`3`** – Ultimate Doom
 * **`4`** – Final Doom
 
+Demos recorded under Inter-Doom are also playable in respective engines.
+
 ### Optional 100% vanilla game mechanics
 
-There are numerous of small bug fixes which sometimes affecting game mechanics more or less. Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode. Having a dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item, available in Gameplay section: «Game Mechanics: Strict vanilla mode». By setting it to «on» all fixes will be disabled for retaining 100% original game mechanics. No changes will be made to "unsafe" gameplay options, they just will be shaded to indicate ther inactivity.
+There are numerous of small bug fixes which sometimes affecting game mechanics more or less. Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode. Having a dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item, available in Gameplay section: «Game Mechanics: Strict vanilla mode». By setting it to «on» all fixes will be disabled for retaining 100% original game mechanics. No changes will be made to "unsafe" gameplay options, they just will be shaded to indicate their inactivity.
 
-In more simple words: if you preffer accurate gameplay, set this option to «on». If you preffer casual gameplay, then leave this option as «off».
+In more simple words: if you prefer accurate gameplay, set this option to «on». If you prefer casual gameplay, then leave this option as «off».
 
 Note: while demo playing or recording all fixes are always disabled for compatibility reasons.
 
 ### New screen renderer: OpenGL ES 2.0
 
-Or blitter, or backend, or scaling api, or whatever you preffer, available in Rendering menu. In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking. To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers and see which one is giving more average FPS. Example of benchmarking command:
+Or blitter, or backend, or scaling api, or whatever you prefer, available in Rendering menu. In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking. To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers and see which one is giving more average FPS. Example of benchmarking command:
 ```
 inter-doom.exe -timedemo demo1
 ```
 
-Hovewer, it have few limitations:
-* Not very friendly with screen capturing software.
-* Not working under Windows XP.
-
+However, it have notable limitation on Windows OS - it's not very friendly with screen capturing software.
 
 
 ### The rest of changes
@@ -64,25 +63,25 @@ Hovewer, it have few limitations:
 * Fixed barely notable weapon shaking while closing automap.
 
 **Demos**
-* Restored full compatibility with Doom 1/2 1.9 and Final Doom demos (a.k.a. complevels 2, 3 and 4).
+* Restored full compatibility with Doom 1.2/1.25, 1.6/1.666, 1.9 and Final Doom demos (a.k.a. complevels 0, 1, 2, 3 and 4).
 * Spy mode (`F12`) now showing status bar and messages of chosen player.
 * Demo recording/playback timer now using HH:MM:SS.MS values.
-* Fixed incorrect demo timer value and demo bar lenght for multiplayer demos (thanks Fabian Greffrath and Roman Fomin).
+* Fixed incorrect demo timer value and demo bar length for multiplayer demos (thanks Fabian Greffrath and Roman Fomin).
 * Fixed incorrect length of demo progress bar in emulated 4:3 screen of wide screen mode.
 
 **Multiplayer**
 * Level Time widget will be replaced with Timer if `-timer` parameter is present.
 * In Deathmatch mode all automap is revealed initially.
 * Added interpolation and fixed incorrect angles for all players.
-* Added support for color translation of "translucent" fuzz effect. Players with partipal invisibility now colored properly.
+* Added support for color translation of "translucent" fuzz effect. Players with partial invisibility now colored properly.
 
 **Gameplay**
 * Added new option "Game mechanics: strict vanilla mode" for restoring full vanilla game mechanics.
 * Level fixes: kept only small texture fixes and removed all others. Enabled feature now safe for demos and network games.
 * Added an option to display disk icon activity on top of the screen.
 * Dead monster placed on maps now also can be randomly flipped.
-* Blue and red Wolfenstein background now showing only in original Doom II upon entering MAP31 and MAP32 respectevly.
-* Gameplay Features: removed "Agressive Lost Souls" features as an abscure and added "Default Skill Level".
+* Blue and red Wolfenstein background now showing only in original Doom II upon entering MAP31 and MAP32 respectively.
+* Gameplay Features: removed "Aggressive Lost Souls" features as an obscure and added "Default Skill Level".
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
