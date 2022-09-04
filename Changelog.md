@@ -63,7 +63,7 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
 * Fixed barely notable weapon shaking while closing automap.
 
 **Demos**
-* Restored full compatibility with Doom 1.2/1.25, 1.6/1.666, 1.9 and Final Doom demos (a.k.a. complevels 0, 1, 2, 3 and 4).
+* Restored full compatibility with Doom 1.2/1.25, 1.6/1.666, 1.9, Ultimate Doom and Final Doom demos (a.k.a. complevels 0, 1, 2, 3 and 4).
 * Spy mode (`F12`) now showing status bar and messages of chosen player.
 * Demo recording/playback timer now using HH:MM:SS.MS values.
 * Fixed incorrect demo timer value and demo bar length for multiplayer demos (thanks Fabian Greffrath and Roman Fomin).
