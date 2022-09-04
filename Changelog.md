@@ -41,6 +41,7 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
 * Removed `MAXSPECIALCROSS` vanilla limit.
 * Added `--version` command line parameter (by Dasperal).
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated SDL_net library to 2.2.0.
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
 * Made `-nodehlump` command line parameter full alias of `-nodeh` (by Dasperal).
