@@ -67,8 +67,13 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Added `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang` (by Dasperal).
 * Fixed Windows native MIDI transitions across level changes (thanks ceski-1).
-* Added support for Doom 1 IWADs version 1.0 and 1.1. 
-* Add `-shorttics` command line parameter for playing with low turning resolution to emulate demo recording.
+* Added support for Doom 1 IWADs version 1.0 and 1.1.
+* Added `-shorttics` command line parameter for playing with low turning resolution to emulate demo recording.
+* Added bash completion and Man pages on Linux (by Dasperal).
+* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
+* Added component-based install when building from sources
+  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+* Added `-complevel <0-4>` command line parameter.
 
 **Bug fixes**
 * Fixed bug when the status bar background was turned into Tutti-Frutti effect. It was causing rare silent crashes as well.
@@ -140,6 +145,10 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang` (by Dasperal).
+* Added bash completion and Man pages on Linux (by Dasperal).
+* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
+* Added component-based install when building from sources
+  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
 
 **Bug fixes**
 * [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
@@ -170,6 +179,10 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang` (by Dasperal).
 * (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
+* Added bash completion and Man pages on Linux (by Dasperal).
+* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
+* Added component-based install when building from sources
+  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
 
 **Cheat codes**
 * Reimplemented `VERSION` cheat code (by Dasperal).
