@@ -1,18 +1,3 @@
-## International Doom 5.4 (2022-??-??)
-
-WIP
-
-
-## International Heretic 5.3 (2022-??-??)
-
-WIP
-
-
-## International Hexen 5.2 (2022-??-??)
-
-WIP
-
-
 ## International Doom 5.3 (2022-06-12)
 
 **Технические улучшения**
