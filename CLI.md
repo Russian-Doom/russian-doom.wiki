@@ -22,7 +22,7 @@ inter-hexen [options]
 | -nwtmerge &lt;path&gt; ... | Simulates the behavior of NWT`s -merge option. Multiple files may be specified | Doom, Heretic, Hexen |
 | -af &lt;path&gt; ... | Simulates the behavior of NWT`s -af option, merging flats into the main IWAD. Multiple files may be specified | Doom, Heretic, Hexen |
 | -as &lt;path&gt; ... | Simulates the behavior of NWT`s -as option, merging sprites into the main IWAD. Multiple files may be specified | Doom, Heretic, Hexen |
-| -aa &lt;path&gt; ... | Equivalent to `-af &lt;paths&gt; -as &lt;paths&gt;` | Doom, Heretic, Hexen |
+| -aa &lt;path&gt; ... | Equivalent to `-af <paths> -as <paths>` | Doom, Heretic, Hexen |
 | -scripts &lt;path&gt; | Specify &lt;path&gt; to level scripts. Development option | Hexen |
 | -response &lt;path&gt; | Load extra command line arguments from the given response file | Doom, Heretic, Hexen |
 | -gus_patches &lt;dir&gt; | Specify GUS patches location | Doom, Heretic, Hexen |
@@ -80,7 +80,7 @@ inter-hexen [options]
 | -timedemo &lt;demo&gt; | Play back the demo named &lt;demo&gt;.lmp with uncapped tic rate. Demo lumps in working directory have priority over ones from wad files | Doom, Heretic, Hexen |
 | -nodraw | Disable rendering the screen entirely in -timedemo mode | Doom |
 | -record &lt;demo&gt; | Record demo to file &lt;demo&gt;.lmp stored into working directory | Doom, Heretic, Hexen |
-| -recordfrom &lt;slot&gt; &lt;demo&gt; | Load the game in savegame &lt;slot&gt; and start recording demo to file &lt;demo&gt;.lmp stored into working directory. Equivalent to `-loadgame &lt;slot&gt; -record &lt;demo&gt;` | Heretic, Hexen |
+| -recordfrom &lt;slot&gt; &lt;demo&gt; | Load the game in savegame &lt;slot&gt; and start recording demo to file &lt;demo&gt;.lmp stored into working directory. Equivalent to `-loadgame <slot> -record <demo>` | Heretic, Hexen |
 | -maxdemo &lt;size&gt; | Specify the demo buffer size (KiB) | Doom, Heretic, Hexen |
 | -strictdemos | When recording or playing back demos, disable any extensions of the vanilla demo format - record demos as vanilla would do, and play back demos as vanilla would do | Doom, Heretic, Hexen |
 | -demoextend | Record or playback a demo without automatically quitting after either level exit or player respawn | Heretic, Hexen |

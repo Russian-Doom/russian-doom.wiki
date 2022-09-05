@@ -22,7 +22,7 @@ inter-hexen [параметры]
 | -nwtmerge &lt;path&gt; ... | Эмулировать поведение опции -merge из NWT. Можно указать несколько файлов | Doom, Heretic, Hexen |
 | -af &lt;path&gt; ... | Эмулировать поведение опции -af из NWT, объединяя текстуры полов с главным IWAD`ом. Можно указать несколько файлов | Doom, Heretic, Hexen |
 | -as &lt;path&gt; ... | Эмулировать поведение опции -as из NWT, объединяя спрайты с главным IWAD`ом. Можно указать несколько файлов | Doom, Heretic, Hexen |
-| -aa &lt;path&gt; ... | Эквивалент `-af &lt;paths&gt; -as &lt;paths&gt;` | Doom, Heretic, Hexen |
+| -aa &lt;path&gt; ... | Эквивалент `-af <paths> -as <paths>` | Doom, Heretic, Hexen |
 | -scripts &lt;path&gt; | Задать путь к скриптам уровней. Опция для разработки | Hexen |
 | -response &lt;path&gt; | Загрузить дополнительные параметры командной строки из данного файла ответов | Doom, Heretic, Hexen |
 | -gus_patches &lt;dir&gt; | Задать расположение патчей GUS | Doom, Heretic, Hexen |
@@ -80,7 +80,7 @@ inter-hexen [параметры]
 | -timedemo &lt;demo&gt; | Проиграть демо &lt;demo&gt;.lmp с неограниченным тикрейтом. Демо лампы в рабочей директории имеют приоритет над лампами в вадах | Doom, Heretic, Hexen |
 | -nodraw | Полностью отключить рендер экрана в режиме -timedemo | Doom |
 | -record &lt;demo&gt; | Записать демо в файл &lt;demo&gt;.lmp расположенный в рабочей директории | Doom, Heretic, Hexen |
-| -recordfrom &lt;slot&gt; &lt;demo&gt; | Загрузить сохранённую игру из слота &lt;slot&gt; и начать запись демо в файл &lt;demo&gt;.lmp расположенный в рабочей директории. Эквивалент `-loadgame &lt;slot&gt; -record &lt;demo&gt;` | Heretic, Hexen |
+| -recordfrom &lt;slot&gt; &lt;demo&gt; | Загрузить сохранённую игру из слота &lt;slot&gt; и начать запись демо в файл &lt;demo&gt;.lmp расположенный в рабочей директории. Эквивалент `-loadgame <slot> -record <demo>` | Heretic, Hexen |
 | -maxdemo &lt;size&gt; | Задать размер буфера для демо (KiB) | Doom, Heretic, Hexen |
 | -strictdemos | При записи или проигрывании демо отключить все расширения оригинального формата демо - записывать демо как это бы делал оригинал, и проигрывать демо как это бы делал оригинал | Doom, Heretic, Hexen |
 | -demoextend | Записать или проиграть демо без автоматического выхода после завершения уровня или возрождения игрока | Heretic, Hexen |
