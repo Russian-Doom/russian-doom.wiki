@@ -12,4 +12,4 @@ WIP
 
 WIP
 
-[**Older versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions))
+[**Старые версии**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions))
