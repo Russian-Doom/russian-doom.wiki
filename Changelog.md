@@ -1,10 +1,15 @@
 ## International Doom 6.0 (2022-??-??)
 
-Sixth anniversary of the project! This is a new major version, with lots of performance and stability improvements, with fully restored compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics, available in one simple menu item.
+Sixth anniversary of the project!
+This is a new major version, with lots of performance and stability improvements,
+with fully restored compatibility with vanilla demos (complevels 0-4) and 100% original game mechanics,
+available in one simple menu item.
 
 ### Demo compatibility restored
 
-Full compatibility with "vanilla" demos now restored. This include complevel-standards, recorded under original DOS executables and famous demo-friendly source ports like Crispy Doom, PrBoom+ and DSDA Doom:
+Full compatibility with "vanilla" demos now restored.
+This includes complevel-standards, recorded under original DOS executables
+and famous demo-friendly source ports like Crispy Doom, PrBoom+ and DSDA Doom:
 * **`0`** – Doom v1.2 
 * **`1`** – Doom v1.666
 * **`2`** – Doom v1.9
@@ -15,20 +20,30 @@ Demos recorded under Inter-Doom are also playable in respective engines.
 
 ### Optional 100% vanilla game mechanics
 
-There are numerous of small bug fixes which sometimes affecting game mechanics more or less. Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode. Having a dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item, available in Gameplay section: «Game Mechanics: Strict vanilla mode». By setting it to «on» all fixes will be disabled for retaining 100% original game mechanics. No changes will be made to "unsafe" gameplay options, they just will be shaded to indicate their inactivity.
+There are numerous small bug fixes which sometimes affect game mechanics more or less.
+Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode.
+Having dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item,
+available in the Gameplay section: «Game Mechanics: Strict vanilla mode».
+By setting it to «on», all fixes will be disabled for retaining 100% original game mechanics.
+No changes will be made to "unsafe" gameplay options, they just be shaded to indicate their inactivity.
 
-In more simple words: if you prefer accurate gameplay, set this option to «on». If you prefer casual gameplay, then leave this option as «off».
+In more simple words: if you prefer accurate gameplay, set this option to «on».
+If you prefer casual gameplay, then leave this option as «off».
 
-Note: while demo playing or recording all fixes are always disabled for compatibility reasons.
+Note: while demo playing or recording, all fixes are always disabled for compatibility reasons.
 
 ### New screen renderer: OpenGL ES 2.0
 
-Or blitter, or backend, or scaling api, or whatever you prefer, available in Rendering menu. In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking. To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers and see which one is giving more average FPS. Example of benchmarking command:
+Or blitter, or backend, or scaling api, or whatever you prefer, available in the Rendering menu.
+In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking.
+To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers
+and see which one is giving more average FPS.
+Example of benchmarking command:
 ```
 inter-doom.exe -timedemo demo1
 ```
 
-However, it have notable limitation on Windows OS - it's not very friendly with screen capturing software.
+However, it has a notable limitation on Windows OS – it's not very friendly with screen capturing software.
 
 
 ### The rest of changes
@@ -56,10 +71,10 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
 * Add `-shorttics` command line parameter for playing with low turning resolution to emulate demo recording.
 
 **Bug fixes**
-* Fixed bug when status bar background was turned into Tutti-Frutti effect. It was causing rare silent crashes as well.
+* Fixed bug when the status bar background was turned into Tutti-Frutti effect. It was causing rare silent crashes as well.
 * Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
 * Fixed possible crash on drawing fuzzy sprites as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucency. (thanks Daniil Petrov).
-* Negative health is showing correctly when player dies by voodoo doll kill.
+* Negative health is showing correctly when a player dies by voodoo doll kill.
 * Fixed non-working brown/red color translation.
 * Fixed barely notable weapon shaking while closing automap.
 
@@ -72,39 +87,39 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
 
 **Multiplayer**
 * Level Time widget will be replaced with Timer if `-timer` parameter is present.
-* In Deathmatch mode all automap is revealed initially.
+* In Deathmatch mode full automap is revealed initially.
 * Added interpolation and fixed incorrect angles for all players.
-* Added support for color translation of "translucent" fuzz effect. Players with partial invisibility now colored properly.
+* Added support for color translation of "translucent" fuzz effect. Players with partial invisibility are now colored properly.
 
 **Gameplay**
 * Added new option "Game mechanics: strict vanilla mode" for restoring full vanilla game mechanics.
 * Level fixes: kept only small texture fixes and removed all others. Enabled feature now safe for demos and network games.
 * Added an option to display disk icon activity on top of the screen.
-* Dead monster placed on maps now also can be randomly flipped.
-* Blue and red Wolfenstein background now showing only in original Doom II upon entering MAP31 and MAP32 respectively.
+* Dead monsters placed on maps now also can be randomly flipped.
+* The blue and red Wolfenstein background is now shown only in original Doom II upon entering MAP31 and MAP32 respectively.
 * Gameplay Features: removed "Aggressive Lost Souls" features as an obscure and added "Default Skill Level".
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
-  * Animation now smoother.
+  * Animation is now smoother.
   * Objects no longer unlit sometimes while wipe animation of game loading.
   * Safer code.
-* Crushed monsters resurrected by Arch-Vile (a.k.a "Ghost monsters") now more translucent and having less color saturation for more "ghostly" effect, 
-  if "Colored blood and corpses" feature is enabled.
-* Status bar weapon no longer "shaking" for one frame while bobbing and toggling automap on/off.
+* Crushed monsters resurrected by Arch-Vile (a.k.a. "Ghost monsters")
+  now more translucent and having less color saturation for more "ghostly" effect if "Colored blood and corpses" feature is enabled.
+* Status bar weapon is no longer "shaking" for one frame while bobbing and toggling automap on/off.
 
 **Status Bar**
 * Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
 * Face background representing player color in netgame again.
-* Berserk pack no longer appearing on status bar with background while active automap.
+* Berserk pack no longer appearing on status bar with a background while active automap.
 
 **Cheat codes**
 * Added `BUDDHA` cheat code (thanks Roman Fomin).
-* Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing same thing, but it explodes monsters.
+* Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing the same thing, but it explodes monsters.
 * Reimplemented `VERSION` cheat code (by Dasperal).
 
 **Intermission screen**
-* Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once text is fully printed.
+* Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once the text is fully printed.
 
 **Automap**
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
@@ -127,14 +142,14 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
   Affected by `-lang` (by Dasperal).
 
 **Bug fixes**
-* [Linux] Fixed possible framebuffer overflow on drawing automap background (thanks hfc2x).
+* [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
 * Fixed glitched translucency of Shadowspere pickup fog.
 
 **Cheat codes**
 * Reimplemented `VERSION` cheat code (by Dasperal).
 
 **Menu**
-* Added "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
+* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
 
 **Automap**
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
@@ -160,6 +175,6 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
 * Reimplemented `VERSION` cheat code (by Dasperal).
 
 **Menu**
-* Added "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
+* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 
 [**Older versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
