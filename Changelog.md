@@ -162,4 +162,4 @@ However, it have notable limitation on Windows OS - it's not very friendly with 
 **Menu**
 * Added "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 
-[**Older version**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
+[**Older versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
