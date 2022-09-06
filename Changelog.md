@@ -1,4 +1,4 @@
-## International Doom 6.0 (2022-??-??)
+## International Doom 6.0 (2022-09-16)
 
 Sixth anniversary of the project!
 This is a new major version, with lots of performance and stability improvements,
