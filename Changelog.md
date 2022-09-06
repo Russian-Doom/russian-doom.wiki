@@ -25,7 +25,7 @@ Some of them are optional, but many are not, and previously was disabled only in
 Having dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item,
 available in the Gameplay section: «Game Mechanics: Strict vanilla mode».
 By setting it to «on», all fixes will be disabled for retaining 100% original game mechanics.
-No changes will be made to "unsafe" gameplay options, they just be shaded to indicate their inactivity.
+No changes will be made to the values of "unsafe" gameplay options, they just be shaded to indicate their inactivity.
 
 In more simple words: if you prefer accurate gameplay, set this option to «on».
 If you prefer casual gameplay, then leave this option as «off».
@@ -112,6 +112,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Crushed monsters resurrected by Arch-Vile (a.k.a. "Ghost monsters")
   now more translucent and having less color saturation for more "ghostly" effect if "Colored blood and corpses" feature is enabled.
 * Status bar weapon is no longer "shaking" for one frame while bobbing and toggling automap on/off.
+* Improved contrast of CR_GREEN coloring translation table for better matching up of other colors.
 
 **Status Bar**
 * Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
