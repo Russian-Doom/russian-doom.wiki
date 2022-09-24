@@ -4,7 +4,7 @@
 * Fixed broken hitscan attacks in non-strict gameplay mode (thanks @nesper8).
 
 **Visual**
-* Improved brightmap of COMPUTE1 texture.
+* Improved brightmap of COMPUTE1 texture (thanks @NightFright2k19).
 
 ## International Doom 6.0 (2022-09-16)
 
