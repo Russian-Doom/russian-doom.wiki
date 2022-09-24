@@ -4,10 +4,11 @@
 * Fixed broken hitscan attacks in non-strict gameplay mode (thanks @nesper8).
 
 **Improvements**
-* Fixed false positive on [Virustotal](https://www.virustotal.com/) of `inter-doom.com` console wrapper (by @Dasperal).
+* Improved texture alignment fix for Doom E2M4.
+* Fixed false positive on [Virustotal](https://www.virustotal.com/) for `inter-doom.com` console wrapper (by Dasperal).
 * Improved brightmap of COMPUTE1 texture (thanks @NightFright2k19).
 * Better synchronization code for animated textures and flats (thanks @jeffdoggett and @andrikpowell).
-* On Linux, binaries now again installed to `bin` directory. Directory `games` isn't recognized by all distros (by @Dasperal).
+* On Linux, binaries now again installed to `bin` directory. Directory `games` isn't recognized by all distros (by Dasperal).
 
 ## International Doom 6.0 (2022-09-16)
 
