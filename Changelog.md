@@ -1,14 +1,141 @@
-## International Doom 6.0.1 (2022-XX-XX)
+## International Doom 6.1 (2022-??-??)
+
+### Directory based wad autoload
+
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom.
+
+Set `autoload_root` config variable to the path to autoload root directory
+or provide it with `-autoloadroot <dir>` command line parameter.  
+Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `doom.wad`, `nerve.wad`, etc.)
+and place in that subdirectory PWADs and/or Dehacked patches you want to autoload for this wad.  
+Autoload applied only for explicitly specified wads (e.g. IWAD or PWADs, loaded via `-file <path> ...` command line parameter).  
+To disable autoload, use `-noautoload` command line parameter.
+
+Loading order:
+1) Explicitly specified wad
+2) Associated internal resources
+3) Associated autoloaded files in unspecified order
+4) Next explicitly specified wad
+
+### WIP
+
+WIP
+
+
+## International Heretic 5.3 (2022-??-??)
+
+### Directory based wad autoload
+
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom.
+
+Set `autoload_root` config variable to the path to autoload root directory
+or provide it with `-autoloadroot <dir>` command line parameter.  
+Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `heretic.wad`)
+and place in that subdirectory PWADs and/or Hehacked patches you want to autoload for this wad.  
+Autoload applied only for explicitly specified wads (e.g. IWAD or PWADs, loaded via `-file <path> ...` command line parameter).  
+To disable autoload, use `-noautoload` command line parameter.
+
+Loading order:
+1) Explicitly specified wad
+2) Associated internal resources
+3) Associated autoloaded files in unspecified order
+4) Next explicitly specified wad
+
+### Technical improvements
+
+* More performance improvements have been made to rendering and drawing functions.
+* Added `--version` command line parameter (by Dasperal).
+* Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
+* Updated zlib library to 1.2.12 (by Dasperal).
+* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
+* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `E<x>M<y>` (thanks GreenCake, by Dasperal).
+* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
+* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+  Affected by `-lang` (by Dasperal).
+* Added bash completion and Man pages on Linux (by Dasperal).
+* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
+* Added component-based install when building from sources
+  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+
+### Bug fixes
+
+* [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
+* Fixed glitched translucency of Shadowspere pickup fog.
+
+### Cheat codes
+
+* Reimplemented `VERSION` cheat code (by Dasperal).
+
+### Menu
+
+* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
+
+### Automap
+
+* Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
+* Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
+* `RAVMAP` cheat code working again, added extended colors and things now have their actual radius.
+
+
+## International Hexen 5.2 (2022-??-??)
+
+### Directory based wad autoload
+
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom.
+
+Set `autoload_root` config variable to the path to autoload root directory
+or provide it with `-autoloadroot <dir>` command line parameter.  
+Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `hexen.wad`, `hexdd.wad`, etc.)
+and place in that subdirectory PWADs you want to autoload for this wad.  
+Autoload applied only for explicitly specified wads (e.g. IWAD or PWADs, loaded via `-file <path> ...` command line parameter).  
+To disable autoload, use `-noautoload` command line parameter.
+
+Loading order:
+1) Explicitly specified wad
+2) Associated internal resources
+3) Associated autoloaded files in unspecified order
+4) Next explicitly specified wad
+
+### Technical improvements
+
+* Added `--version` command line parameter (by Dasperal).
+* Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
+* Updated zlib library to 1.2.12 (by Dasperal).
+* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
+* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `MAP<x>` which
+  selects level by map number instead of hxvisit number (thanks GreenCake, by Dasperal).
+* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
+* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+  Affected by `-lang` (by Dasperal).
+* (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
+* Added bash completion and Man pages on Linux (by Dasperal).
+* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
+* Added component-based install when building from sources
+  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+
+### Cheat codes
+
+* Reimplemented `VERSION` cheat code (by Dasperal).
+
+### Menu
+
+* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
+
+
+## International Doom 6.0.1 (2022-09-24)
 
 **Bug fixes**
 * Fixed broken hitscan attacks in non-strict gameplay mode (thanks @nesper8).
 
 **Improvements**
 * Improved texture alignment fix for Doom E2M4.
-* Fixed false positive on [Virustotal](https://www.virustotal.com/) for `inter-doom.com` console wrapper (by Dasperal).
+* Fixed false positive on [Virustotal](https://www.virustotal.com/) for `inter-doom.com` console wrapper for x64 version (by Dasperal).
 * Improved brightmap of COMPUTE1 texture (thanks @NightFright2k19).
 * Better synchronization code for animated textures and flats (thanks @jeffdoggett and @andrikpowell).
 * On Linux, binaries now again installed to `bin` directory. Directory `games` isn't recognized by all distros (by Dasperal).
+
 
 ## International Doom 6.0 (2022-09-16)
 
@@ -143,65 +270,5 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
 * Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
 * Things drawn by `IDDT` cheat now have their actual radius.
-
-
-## International Heretic 5.3 (2022-??-??)
-
-**Technical improvements**
-* More performance improvements have been made to rendering and drawing functions.
-* Added `--version` command line parameter (by Dasperal).
-* Updated SDL_mixer library to 2.6.1 (by Dasperal).
-* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
-* Updated zlib library to 1.2.12 (by Dasperal).
-* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
-* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `E<x>M<y>` (thanks GreenCake, by Dasperal).
-* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
-* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
-  Affected by `-lang` (by Dasperal).
-* Added bash completion and Man pages on Linux (by Dasperal).
-* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
-* Added component-based install when building from sources
-  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-
-**Bug fixes**
-* [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
-* Fixed glitched translucency of Shadowspere pickup fog.
-
-**Cheat codes**
-* Reimplemented `VERSION` cheat code (by Dasperal).
-
-**Menu**
-* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
-
-**Automap**
-* Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
-* Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
-* `RAVMAP` cheat code working again, added extended colors and things now have their actual radius.
-
-
-## International Hexen 5.2 (2022-??-??)
-
-**Technical improvements**
-* Added `--version` command line parameter (by Dasperal).
-* Updated SDL_mixer library to 2.6.1 (by Dasperal).
-* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
-* Updated zlib library to 1.2.12 (by Dasperal).
-* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
-* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `MAP<x>` which 
-  selects level by map number instead of hxvisit number (thanks GreenCake, by Dasperal).
-* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
-* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
-  Affected by `-lang` (by Dasperal).
-* (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
-* Added bash completion and Man pages on Linux (by Dasperal).
-* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
-* Added component-based install when building from sources
-  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-
-**Cheat codes**
-* Reimplemented `VERSION` cheat code (by Dasperal).
-
-**Menu**
-* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 
 [**Older versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
