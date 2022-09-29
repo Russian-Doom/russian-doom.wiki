@@ -7,7 +7,7 @@ Replaced `autoload_*_* config` variables with directory based autoload like in C
 Set `autoload_root` config variable to the path to autoload root directory
 or provide it with `-autoloadroot <dir>` command line parameter.  
 Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `doom.wad`, `nerve.wad`, etc.)
-and place in that subdirectory PWADs and/or Dehacked patches you want to autoload for this wad.  
+and place in that subdirectory PWADs and/or Dehacked patches you want to autoload after this wad.  
 Autoload applied only for explicitly specified wads (e.g. IWAD or PWADs, loaded via `-file <path> ...` command line parameter).  
 To disable autoload, use `-noautoload` command line parameter.
 
