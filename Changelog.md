@@ -184,7 +184,6 @@ inter-doom.exe -timedemo demo1
 
 However, it has a notable limitation on Windows OS – it's not very friendly with screen capturing software.
 
-
 ### The rest of changes
 
 **Technical improvements**
