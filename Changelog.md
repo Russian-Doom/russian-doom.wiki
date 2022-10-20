@@ -2,7 +2,7 @@
 
 ### Directory based wad autoload
 
-Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom.
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom (by Dasperal).
 
 Set `autoload_root` config variable to the path to autoload root directory
 or provide it with `-autoloadroot <dir>` command line parameter.  
@@ -17,16 +17,19 @@ Loading order:
 3) Associated autoloaded files in unspecified order
 4) Next explicitly specified wad
 
-### WIP
+### Technical improvements
 
-WIP
+* Updated SDL library to 2.24.1.
+* Fixed renderer freeze after playing about ~30 consecutive hours.
+* Fixed Antivirus false positives (by Dasperal).
+  If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 
 
 ## International Hexen 5.2 (2022-??-??)
 
 ### Directory based wad autoload
 
-Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom.
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom (by Dasperal).
 
 Set `autoload_root` config variable to the path to autoload root directory
 or provide it with `-autoloadroot <dir>` command line parameter.  
@@ -58,6 +61,10 @@ Loading order:
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+* Updated SDL library to 2.24.1.
+* Fixed renderer freeze after playing about ~30 consecutive hours.
+* Fixed Antivirus false positives (by Dasperal).
+  If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 
 ### Cheat codes
 
@@ -72,7 +79,7 @@ Loading order:
 
 ### Directory based wad autoload
 
-Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom.
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom (by Dasperal).
 
 Set `autoload_root` config variable to the path to autoload root directory
 or provide it with `-autoloadroot <dir>` command line parameter.  
@@ -86,6 +93,11 @@ Loading order:
 2) Associated internal resources
 3) Associated autoloaded files in unspecified order
 4) Next explicitly specified wad
+
+### Demo compatibility restored
+
+Full compatibility with "vanilla" demos now restored.
+Demos recorded under Inter-Heretic are also playable in respective engines.
 
 ### Technical improvements
 
@@ -103,6 +115,10 @@ Loading order:
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+* Updated SDL library to 2.24.1.
+* Fixed renderer freeze after playing about ~30 consecutive hours.
+* Fixed Antivirus false positives (by Dasperal).
+  If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 
 ### Bug fixes
 
@@ -116,6 +132,7 @@ Loading order:
 ### Menu
 
 * Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
+* The main Menu behavior is now the same as in Doom; toggleables no longer opening the menu while playing demos.
 
 ### Automap
 
