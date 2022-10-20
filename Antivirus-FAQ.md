@@ -2,7 +2,8 @@
 
 ### My antivirus says that these downloads are infected with a virus. Should I be concerned?
 
-No. These are false positives. Your antivirus is broken. Please switch to a different antivirus product.
+No. These are false positives. Your antivirus is broken. Please switch to a different antivirus product
+or report this to your antivirus maintainers as false positive.
 
 ### Are you sure that these files aren't infected?
 
