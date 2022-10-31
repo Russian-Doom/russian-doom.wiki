@@ -55,7 +55,7 @@ Loading order:
   selects level by map number instead of hxvisit number (thanks GreenCake, by Dasperal).
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
-  Affected by `-lang` (by Dasperal).
+  Affected by `-lang <lang>` (by Dasperal).
 * (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
 * Added bash completion and Man pages on Linux (by Dasperal).
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
@@ -110,7 +110,7 @@ Demos recorded under Inter-Heretic are also playable in respective engines.
 * Added `-map` alias for `-warp` command lime parameter and extend their syntax with `E<x>M<y>` (thanks GreenCake, by Dasperal).
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
-  Affected by `-lang` (by Dasperal).
+  Affected by `-lang <lang>` (by Dasperal).
 * Added bash completion and Man pages on Linux (by Dasperal).
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
@@ -220,7 +220,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
   with `E<x>M<y>` for Doom and `MAP<x>` for Doom 2 (thanks GreenCake, by Dasperal).
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
 * Added `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
-  Affected by `-lang` (by Dasperal).
+  Affected by `-lang <lang>` (by Dasperal).
 * Fixed Windows native MIDI transitions across level changes (thanks ceski-1).
 * Added support for Doom 1 IWADs version 1.0 and 1.1.
 * Added `-shorttics` command line parameter for playing with low turning resolution to emulate demo recording.
@@ -236,7 +236,6 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed possible crash on drawing fuzzy sprites as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucency. (thanks Daniil Petrov).
 * Negative health is showing correctly when a player dies by voodoo doll kill.
 * Fixed non-working brown/red color translation.
-* Fixed barely notable weapon shaking while closing automap.
 
 **Demos**
 * Restored full compatibility with Doom 1.2/1.25, 1.6/1.666, 1.9, Ultimate Doom and Final Doom demos (a.k.a. complevels 0, 1, 2, 3 and 4).
@@ -246,18 +245,18 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed incorrect length of demo progress bar in emulated 4:3 screen of wide screen mode.
 
 **Multiplayer**
-* Level Time widget will be replaced with Timer if `-timer` parameter is present.
+* Level Time widget will be replaced with Timer if `-timer <n>` parameter is present.
 * In Deathmatch mode full automap is revealed initially.
 * Added interpolation and fixed incorrect angles for all players.
 * Added support for color translation of "translucent" fuzz effect. Players with partial invisibility are now colored properly.
 
 **Gameplay**
-* Added new option "Game mechanics: strict vanilla mode" for restoring full vanilla game mechanics.
 * Level fixes: kept only small texture fixes and removed all others. Enabled feature now safe for demos and network games.
 * Added an option to display disk icon activity on top of the screen.
 * Dead monsters placed on maps now also can be randomly flipped.
 * The blue and red Wolfenstein background is now shown only in original Doom II upon entering MAP31 and MAP32 respectively.
-* Gameplay Features: removed "Aggressive Lost Souls" features as an obscure and added "Default Skill Level".
+* Removed "Aggressive Lost Souls" features as an obscure.
+* Added "Default Skill Level" option.
 
 **Visual**
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
