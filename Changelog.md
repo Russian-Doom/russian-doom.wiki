@@ -48,6 +48,7 @@ Loading order:
 
 * Added `--version` command line parameter (by Dasperal).
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated SDL_net library to 2.2.0.
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
 * Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
@@ -104,6 +105,7 @@ Demos recorded under Inter-Heretic are also playable in respective engines.
 * More performance improvements have been made to rendering and drawing functions.
 * Added `--version` command line parameter (by Dasperal).
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
+* Updated SDL_net library to 2.2.0.
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
 * Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
@@ -201,9 +203,8 @@ inter-doom.exe -timedemo demo1
 
 However, it has a notable limitation on Windows OS – it's not very friendly with screen capturing software.
 
-### The rest of changes
+### Technical improvements
 
-**Technical improvements**
 * Significant performance improvements have been made to level loading time and rendering functions.
 * Slightly optimized memory consumption.
 * Reduced loading time of vanilla levels with "Fix errors on vanilla maps" feature enabled.
@@ -230,27 +231,31 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
 * Added `-complevel <0-4>` command line parameter.
 
-**Bug fixes**
+### Bug fixes
+
 * Fixed bug when the status bar background was turned into Tutti-Frutti effect. It was causing rare silent crashes as well.
 * Fixed incorrect monster movement speeds provided in Dehacked patches. Notably in REKKR's Jackalope monsters.
 * Fixed possible crash on drawing fuzzy sprites as translucent sprites. Notably in STRAIN's BFG ball explosion with enabled translucency. (thanks Daniil Petrov).
 * Negative health is showing correctly when a player dies by voodoo doll kill.
 * Fixed non-working brown/red color translation.
 
-**Demos**
+### Demos
+
 * Restored full compatibility with Doom 1.2/1.25, 1.6/1.666, 1.9, Ultimate Doom and Final Doom demos (a.k.a. complevels 0, 1, 2, 3 and 4).
 * Spy mode (`F12`) now showing status bar and messages of chosen player.
 * Demo recording/playback timer now using HH:MM:SS.MS values.
 * Fixed incorrect demo timer value and demo bar length for multiplayer demos (thanks Fabian Greffrath and Roman Fomin).
 * Fixed incorrect length of demo progress bar in emulated 4:3 screen of wide screen mode.
 
-**Multiplayer**
+### Multiplayer
+
 * Level Time widget will be replaced with Timer if `-timer <n>` parameter is present.
 * In Deathmatch mode full automap is revealed initially.
 * Added interpolation and fixed incorrect angles for all players.
 * Added support for color translation of "translucent" fuzz effect. Players with partial invisibility are now colored properly.
 
-**Gameplay**
+### Gameplay
+
 * Level fixes: kept only small texture fixes and removed all others. Enabled feature now safe for demos and network games.
 * Added an option to display disk icon activity on top of the screen.
 * Dead monsters placed on maps now also can be randomly flipped.
@@ -258,7 +263,8 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Removed "Aggressive Lost Souls" features as an obscure.
 * Added "Default Skill Level" option.
 
-**Visual**
+### Visual
+
 * Further improvements have been made to animated glowing brightmaps (Flaming Barrel, Evil Eye and Floating Skull Rock objects):
   * Animation is now smoother.
   * Objects no longer unlit sometimes while wipe animation of game loading.
@@ -268,20 +274,24 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Status bar weapon is no longer "shaking" for one frame while bobbing and toggling automap on/off.
 * Improved contrast of CR_GREEN coloring translation table for better matching up of other colors.
 
-**Status Bar**
+### Status Bar
+
 * Transparent sign FRAGS will appear in Deathmatch instead of ARMS.
 * Face background representing player color in netgame again.
 * Berserk pack no longer appearing on status bar with a background while active automap.
 
-**Cheat codes**
+### Cheat codes
+
 * Added `BUDDHA` cheat code (thanks Roman Fomin).
 * Added `KILLEM` cheat code, which kills every monster on the level. `TNTEM` still here and doing the same thing, but it explodes monsters.
 * Reimplemented `VERSION` cheat code (by Dasperal).
 
-**Intermission screen**
+### Intermission screen
+
 * Improved text skipping: double pressing of <kbd><b>ATTACK</b></kbd>/<kbd><b>USE</b></kbd> button no longer needed once the text is fully printed.
 
-**Automap**
+### Automap
+
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
 * Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
 * Things drawn by `IDDT` cheat now have their actual radius.
