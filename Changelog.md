@@ -188,10 +188,12 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 
 ## International Doom 6.0.1 (2022-09-24)
 
-**Bug fixes**
+### Bug fixes
+
 * Fixed broken hitscan attacks in non-strict gameplay mode (thanks @nesper8).
 
-**Improvements**
+### Improvements
+
 * Improved texture alignment fix for Doom E2M4.
 * Fixed false positive on [Virustotal](https://www.virustotal.com/) for `inter-doom.com` console wrapper for x64 version (by Dasperal).
 * Improved brightmap of COMPUTE1 texture (thanks @NightFright2k19).
