@@ -76,7 +76,7 @@ Loading order:
 * Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 
 
-## International Heretic 5.3 (2022-??-??)
+## International Heretic 6.0 (2022-??-??)
 
 ### Directory based wad autoload
 
@@ -100,6 +100,19 @@ Loading order:
 Full compatibility with "vanilla" demos now restored.
 Demos recorded under Inter-Heretic are also playable in respective engines.
 
+### New screen renderer: OpenGL ES 2.0
+
+Or blitter, or backend, or scaling api, or whatever you prefer, available in the Rendering menu.
+In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking.
+To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers
+and see which one is giving more average FPS.
+Example of benchmarking command:
+```
+inter-heretic.exe -timedemo demo1
+```
+
+However, it has a notable limitation on Windows OS – it's not very friendly with screen capturing software.
+
 ### Technical improvements
 
 * More performance improvements have been made to rendering and drawing functions.
@@ -121,11 +134,37 @@ Demos recorded under Inter-Heretic are also playable in respective engines.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
+* Sounds no longer played in `-nodraw` mode.
 
 ### Bug fixes
 
 * [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
 * Fixed glitched translucency of Shadowspere pickup fog.
+
+### Demos
+
+* Added demo fast-forward feature from Crispy Doom.
+* Added demo progress bar and timer features from Crispy Doom.
+
+### Multiplayer
+
+* Fixed incorrect prayers coloring in netgame.
+* Players who left the game no longer interpolated.
+* Added missing "Player № left the game" message.
+* Fixed wrong font in coop tally screen.
+* Updated chat code:
+  * Sent message is replicated locally, instead of "-message sent-" text.
+  * Chat line no longer overlapped by level stats widgets.
+
+### Visual
+
+* Added "Window options" to "Rendering options" menu:
+  * "Bordered window" with values "On" and "Off".
+  * "Window size". Can be changed faster by holding the "Run" button.
+  * "Window title" with values "Brief" and "Full".
+  * "Always on top" with values "On" and "Off".
+  * "Preserve window aspect ratio" with values "On" and "Off".
+* Added the "Diminished lighting" option to the "Rendering options" menu.
 
 ### Cheat codes
 
@@ -135,12 +174,16 @@ Demos recorded under Inter-Heretic are also playable in respective engines.
 
 * Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-noartiskip` command line parameter (by Dasperal).
 * The main Menu behavior is now the same as in Doom; toggleables no longer opening the menu while playing demos.
+* Fixed menu lock-up by pressing the mouse button.
+* Fixed coloring of the gold strings broken after transition to HSV.
+* Page numbers now colored gray.
 
 ### Automap
 
 * Redrawing of map lines while player movement, panning and zooming now interpolated (thanks Roman Fomin).
 * Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
 * `RAVMAP` cheat code working again, added extended colors and things now have their actual radius.
+* Fixed player arrow jerking and wrong angle in netgame.
 
 
 ## International Doom 6.0.1 (2022-09-24)
