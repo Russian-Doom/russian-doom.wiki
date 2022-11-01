@@ -11,5 +11,5 @@
 
 ### History of changes
 
-Changelog for the current version available in [English](https://github.com/JNechaevsky/inter-doom/wiki/Changelog) and [Russian](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)) languages.  
-Changelog for old versions also available in [English](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions)) and [Russian](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions)) languages.
+Changelog for the current and upcoming versions available in [English](https://github.com/JNechaevsky/inter-doom/wiki/Changelog) and [Russian](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)) languages.  
+Changelog for previous versions also available in [English](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions)) and [Russian](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions)) languages.

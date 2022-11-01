@@ -1,3 +1,5 @@
+[**Текущие версии**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus))
+
 ## International Doom 5.3 (2022-06-12)
 
 **Технические улучшения**

@@ -347,4 +347,4 @@ inter-doom.exe -timedemo demo1
 * Исправлена возможность исчезновения линий около краёв гигантских карт (Спасибо Andrey Budko).
 * Объекты отображаемые с помощью чит-кода `IDDT` теперь имеют их реальный радиус.
 
-[**Старые версии**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions))
+[**Предыдущие версии**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions))

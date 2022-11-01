@@ -339,4 +339,4 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
 * Things drawn by `IDDT` cheat now have their actual radius.
 
-[**Older versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
+[**Previous versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
