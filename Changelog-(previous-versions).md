@@ -49,6 +49,7 @@
   * The rest of things are colored gray.
 
 **Bug fixes**
+
 * Fixed pickup inability in `-vanilla` mode in some rare instances.
 
 
@@ -86,6 +87,7 @@
 * Fixed potential crash while drawing some sprites with "Extra Translucency" feature disabled (thanks hfc2x).
 
 **Gameplay Features**
+
 * Shortened "Kills/Items/Secret" HUD widget to "K/I/S", skill level showing now optional (thanks NightFright).
   Additionally, added coloring feature.
 
@@ -126,6 +128,7 @@
 * Fixed crash on shutdown under Linux if fullscreen was enabled (by Dasperal).
 
 **Rendering**
+
 * Scrolling of sky textures now interpolated.
 * Scrolling of wall textures now interpolated.
 * Scrolling of floor textures now interpolated. Engine now can scroll even 64x64 floor textures properly.
@@ -135,6 +138,7 @@
 * Wooden spike raising/lowering animation now interpolated.
 
 **Game Mechanics**
+
 * Player now fly up by pressing jump key while active Wings of Wrath (thanks Dasperal).
 * Improved falling leafs (id 113) physics. Now they:
   * Can fly down from tall ledges.
@@ -142,17 +146,20 @@
   * Flowing and sinking in water/sludge, disappearing in lava floors.
 
 **Menu**
+
 * Implemented messages colorization.
 * Implemented random player class selection.
 * Added Mouse acceleration and threshold adjustment sliders into Controls menu (thanks RICALHO MILOS).
 
 **Gameplay Features**
+
 * Implemented "Fix errors on vanilla maps" feature, which will fix various texture misalignments on original Hexen and Death Kings maps.
 * Added "Swirling liquids" feature.
 * Implemented "Imitate player's breathing" feature.
 * Implement various crosshairs types.
 
 **Automap**
+
 * Crosshair now appearing in the center of the screen when automap isn't following player.
 * Implemented variable grid size.
 * Implemented variable marks color.
@@ -598,6 +605,7 @@ autoload_retail_pwad4         ""
 * Improved program portability for various case like running from read-only network drive and others (by Dasperal).
 
 **Fixes**
+
 * Fixed OPL music volume was too low.
 * Fixed vanilla bug when ambient sounds was stop playing ([DoomWiki](https://doomwiki.org/wiki/Heretic_ambient_sounds_stop_playing)).
 * Fixed automap scaling between levels. It is also hiding when player dies.
@@ -610,8 +618,6 @@ autoload_retail_pwad4         ""
 * Fixed infinite corpse sliding in some rare cases.
 * Fixed a bug when monsters was able to stuck into each other in the air or when placed into each other in map.
 * Fixed vanilla bug with non-repeated demon scrolling on episode 3 ending.
-
-
 
 
 ## Russian Hexen 4.2 (2021-07-03)
@@ -636,6 +642,7 @@ a necessary attention will be given to Hexen. Please stay tuned.
 
 ![fixed](https://user-images.githubusercontent.com/21193394/124345650-ec63fe00-dbe2-11eb-8f8a-61e77cf43003.png)
 
+
 ## Russian Doom 4.7.1 (05/04/2021)
 
 * Game now remember window posiotion after quit.
@@ -658,7 +665,6 @@ a necessary attention will be given to Hexen. Please stay tuned.
 * Jaguar Doom: pistol now behaving same original Doom for Atari Jaguar.
 * Jaguar Doom: fixed incorrect status bar apperance after language changing.
 * Various small code improvements.
-
 
 
 ## Russian Doom 4.7 (04/25/2021)
@@ -696,7 +702,6 @@ a necessary attention will be given to Hexen. Please stay tuned.
 * Various small code improvements.
 
 
-
 ## Russian Doom 4.6.1 (01/03/2021)
 
 * Implemented support for 21:9 display aspect ratio.
@@ -705,12 +710,10 @@ a necessary attention will be given to Hexen. Please stay tuned.
 * Updated SDL library to version 2.0.14.
 
 
-
 ## Russian Heretic 4.3 (01/03/2021)
 
 * Implemented support for 21:9 display aspect ratio.
 * Updated SDL library to version 2.0.14.
-
 
 
 ## Russian Hexen 4.1 (01/03/2021)
@@ -720,7 +723,6 @@ a necessary attention will be given to Hexen. Please stay tuned.
 * Fixed incorrect CHESS* gfx placement in wide screen mode.
 * Added "Porch Palette Changing" menu item in Rendering menu.
 * Updated SDL library to version 2.0.14.
-
 
 
 ## Russian Doom 4.6 (12/31/2020)
@@ -764,8 +766,7 @@ autoload_doom2_pwad1          "base\D2SPFX19.WAD"
 * Jaguar Doom: fixed potentially incorrect translucency.
 
 
-
-Russian Doom 4.5 (09/16/2020)
+## Russian Doom 4.5 (09/16/2020)
 
 * Project's four years anniversary!
 * Improved trancslucensy, now it's same to previous versions of the project.
@@ -786,7 +787,6 @@ Russian Doom 4.5 (09/16/2020)
 * Health: crosshair will be colored according to player's health.
 * Target highlighting: crosshair will be highlighted when target is present in attack line.
 * Target highlighting + Health: consolidated two previous options.
-
 
 
 ## Russian Doom 4.4 (07/04/2020)
@@ -810,12 +810,11 @@ Russian Doom 4.5 (09/16/2020)
 * IDMYPOS cheat code now showing human-readable coordinates.
 
 
-
 ## Russian Doom 4.3 and Russian Heretic 4.1 (05/17/2020)
 
 Implemented selection between 4:3, 5:4, 16:9 and 16:10 display aspect ratios. Selection available in Rendering ingame menu, as well as in Setup executable. Executables "`*-wide.exe`" no longer needed and can be safely removed. In aspect ratios 16:9 and 16:10 minimal screen size will emulate 4:3 mode. (thanks @drfrag666, @fabiangreffrath and @DwarsYT).
 
-Common
+**Common**
 
 * Midiproc executable no longer checking version differences, all games can be installed into one folder.
 * Windows OS only: on clean installation (i.e. w/o existing .ini config file), game language will be automatically set to English, if preferred system locale is not Russian, Ukrainian or Belorussian.
@@ -832,7 +831,7 @@ Common
 * Program compiler updated to GCC 10.1.0, updated all included DLLs to their actual versions.
 * Various small performance improvements.
 
-Doom
+**Doom**
 
 * Fixed a bug when bullet puffs were hopping after shooting moving platforms.
 * No Rest for the Living now using hellish sky texture on MAP04-08.
@@ -843,7 +842,7 @@ Doom
 * Graphical patch for Ultra Nightmare skill level will no longer appear, if any of skill level patches replaced.
 * TNTEM cheat code now showing amount of killed monsters.
 
-Heretic
+**Heretic**
 
 * Fixed incorrect "on" on negative health feature (thanks @hfc2x).
 * Implemented Level brightness feature from Unity Doom.
@@ -866,7 +865,6 @@ Heretic
 * NOISE cheat code working again.
 
 
-
 ## Russian Doom 4.2 (03/21/2020)
 
 * Improved camera in widescreen mode - instead of scaling, game view now extended.
@@ -887,7 +885,6 @@ Heretic
 * Updated musical libraries Flac, Fluidsynth and Mpeg to the current version in MSYS enviroment.
 
 
-
 ## Russian Doom 4.1 (02/15/2020)
 
 * Added support for main version of SIGIL with 5th episode (thanks Allard).
@@ -905,7 +902,6 @@ Heretic
 * Negative player health made hot-swappable: no longer needed to start the game with negative health enabled.
 
 
-
 ## Russian Heretic 4.0 (02/03/2020)
 
 * Project updated to next version. It is highly recommended to make a clean install because of newly introduced language hot-swapping between English and Russian languages, which is available in Options menu, restarting is not needed. Structure of translation PWAD changed and significantly shortened.
@@ -921,7 +917,6 @@ Heretic
 * Setup: added English names for bindable artifacts.
 
 
-
 ## Version 4.0 (11/25/2019)
 
 Project updated to next version. It is highly recommended to make a clean install by following reasons:
@@ -930,7 +925,7 @@ Project updated to next version. It is highly recommended to make a clean instal
 
 2. Dehacked parser now able to load BOOM/MBF actions, such mods like Smoothed Doom and Black Ops now working. However, because of this some unique RusDoom resources, like animated candles and candelabras were removed, making save games incompatible from 3.x version. Config files from previous version working fine.
 
-Updates on Doom:
+**Updates on Doom**:
 
 * Language can be changed right in Options menu.
 * Dehacked parser now able to work with BOOM/MBF actions.
@@ -949,31 +944,31 @@ Updates on Doom:
 * Weapons no longer will be changed after using IDCLEV and IDMUS cheat codes.
 * Updated icons.
 
-Improved Rendering menu:
+**Improved Rendering menu**:
 
 * Added option to turn on/off vertical sync.
 * Aspect ratio correction now shows fixed ratio (4:3 for common mode, 16:9 for wide mode).
 * Added optional FPS counter.
 * Added PNG/PCX screenshot format selection.
 
-Improved Display menu:
+**Improved Display menu**:
 
 * Shadow casting moved to Display menu from Gameplay menu.
 * Added automap color scheme section. Available schemas are: Doom, Boom, Jaguar, Raven и Strife.
 * Improved Controls menu:
 * Added back "No vertical mouse movement" feature.
 
-Improved Gameplay menu:
+**Improved Gameplay menu**:
 
 * Added page numbers.
 * Graphical: added weapons flipping feature.
 * Gameplay: added levels flipping feature.
 
 
-
 ## Version 3.3 (9/29/2019)
 
-Doom:
+**Doom**:
+
 * DEHACKED parser now able to read some BEX specifics: PARS and CODEPTR sections. BOOM-specific actions like A_Stop, A_Mushroom, A_Scratch and others are not supported.
 * Updated support and graphics for SIGIL versions 1.2 and 1.21. Only compat versions are supported.
 * Implemented customization of pickup messages color. Can be choosen in "Gameplay / Graphical" section.
@@ -981,7 +976,6 @@ Doom:
 * Added automap rotate mode. Can be toggled via "R" button in opened automap.
 * Updates on Heretic:
 * Fixed critical bug when opening automap was crashing game.
-
 
 
 ## Version 3.2.1 (8/4/2019)
@@ -1005,10 +999,9 @@ Doom:
 * Changed total level times format on intermission screen from DD:HH:MM:SS to HHHH:MM:SS.
 
 
-
 ## Version 3.2 (6/22/2019)
 
-Technical improvements
+**Technical improvements**
 
 * SDL libraries updated to most recent version: SDL2 to 2.0.9, SDL_Mixer to 2.0.4.
 * Wide screen code consolidated with standard one, making all in-game functions always same for both executables. Still not hot-swapping, though.
@@ -1020,7 +1013,7 @@ Technical improvements
 * Windows: all saved games now stored in "savegames" folder.
 * Changed screenshot filename template to: screenshot-game-num.png.
 
-Doom
+**Doom**
 
 * Colored blood no longer using custom sprites, colorization done via color translation tables.
 * Added optional colored HUD. Can be activated via in-game menu “Gameplay” as well as by changing colored_hud to “1” in configuration file.
@@ -1035,11 +1028,11 @@ Doom
 * Game skill level now appearing along with level stats on automap.
 * Russian: fixed grammatical typo in "Получено BFG9000! О, да." > "Получено BFG9000! О да."
 
-SIGIL
+**SIGIL**
 
 * Implemented translation of COMPAT version.
 
-Jaguar Doom
+**Jaguar Doom**
 
 * Upgraded to Yaguar Doom project, which including:
 * Jaguar HUD.
@@ -1050,11 +1043,11 @@ Jaguar Doom
 * Few safe bugs and specifics of game world.
 * It can be started as before: `russian-doom.exe -jaguar` or `russian-doom-wide.exe -jaguar`
 
-Press Beta:
+**Press Beta**:
 
 * Added brightmaps for TEKWALL2 and TEKWALL5 textures.
 
-Heretic:
+**Heretic**:
 
 * Implemented wide screen mode executable.
 * Added wide screen HUD by Hellser, Neoworm, TerminusEst13 и PSTrooper.
@@ -1071,7 +1064,7 @@ Heretic:
 * Russian: "Морфийное яйцо" changed to "Яйцо превращения".
 * Game skill level now appearing along with level stats on automap.
 
-Hexen:
+**Hexen**:
 
 * Implemented wide screen mode executable.
 * Fixed a visual bug with showing “-1” mana in some instances.
@@ -1083,7 +1076,6 @@ Hexen:
 * Glass shards of broken stained glass windows no longer disappear.
 
 
-
 ## Version 3.1a (02/09/2019)
 
 Small but important update on all three games.
@@ -1091,7 +1083,6 @@ Small but important update on all three games.
 * Doom: same to the console versions, missing key for locked door or object will blink on status bar three times. Not in -vanilla mode. (thanks Fabian Greffrath)
 * Heretic: fixed bug with slow projectiles speed in 5th and 6th skill levels. Projectiles speed in 6th skill level is equal to 5th skill level (thanks mykola-ambar and theleo_ua).
 * Hexen: added Korax Russian voiceover, only for Russian language (great thanks Andrew Grischenko and Nemrtvi).
-
 
 
 ## Version 3.1 (11/25/2018)
@@ -1122,14 +1113,13 @@ Small but important update on all three games.
 * Missing Archvile's FLAMST sound.
 
 
-
 ## Version 3.0 (09/16/2018)
 
 Anniversary update! Two years ago first version of the project was released, and now all supported games have a support for English language.
 
 Also, translated resources was restructured, so it is highly recommended to make a clean install of this version.
 
-Most interesting:
+**Most interesting**:
 
 Implemented total conversion, a restoration of Doom for Atari Jaguar:
 
@@ -1143,13 +1133,12 @@ Implemented total conversion, a restoration of Doom for Atari Jaguar:
 
 All supported games now supporting fallback to English language. It can be choosen in the Main Menu of Setup executable by pressing F4 (don't forget to save the changes before quit), or by setting english_language 1 in configuration files. The language is chosen individually for each game.
 
-Other updates:
+**Other updates**:
 
 * Extenstion of config files were changed from .cfg to .ini. The structure and contents weren't changed.
 * Weapon will no longer squat down after falling from high height in "-vanilla" mode.
 * (DoomWiki) Fixed a "Key pickup resets palette" bug. Fix is not applied in "-vanilla" game mode.
 * Small improvement in controls in uncapped FPS mode.
-
 
 
 ## Version 2.7 (06/11/2018)
@@ -1158,8 +1147,8 @@ Uncapped framerate now optionally available by default, with taking vertical syn
 
 This version is available in both x86 and x64 editions. Please note that because of code specifics, x64 edition does not have any real performance benefits, but if you prefer to run native x64 executable in native x64 OS, you are free to do this. :)
 
-Updates on Doom:
-Improvements:
+**Updates on Doom**:  
+**Improvements**:
 
 * Reworked "Ultra Nightmare!" skill level:
 * Range of received damage decreased.
@@ -1189,15 +1178,15 @@ Improvements:
 * Lost Souls aren't bouncing from floor and ceiling.
 * Bugs and crashes aren't preserved, episode can be finished normally.
 
-Bugs fixed:
+**Bugs fixed**:
 
 * Fixed vanilla bug with incorrecly limited ammout of diminished lightning levels.
 * Press Beta: fixed a bug with missing HELP1 screen.
 * Pause now working correctly on intermission and text screens. Additionaly, it fixes music lockups in some cases after loading new level.
 * Game will give a proper error message in case of detected Compressed ZDBSP on the map, and will not lock up as invisible process.
 
-Updates on Heretic and Hexen:
-Heretic only:
+**Updates on Heretic and Hexen**:  
+**Heretic only**:
 
 * Implemented statistics on automap.
 * Applied brightmap to the sprite of teleporting D'Sparil.
@@ -1211,7 +1200,7 @@ Heretic only:
 * Amount of ammo not increased.
 * Cheat codes are available.
 
-Hexen only:
+**Hexen only**:
 
 * Fixed floor texture distortion while camera rotating.
 * Applied brightmap to "TPORTX" texture.
@@ -1222,7 +1211,7 @@ Hexen only:
 * Ammount of received mana is not increased.
 * Cheat codes are available.
 
-Common:
+**Common**:
 
 * Added optional local time widget, available by pressing "/" button.
 * Implemented optional crosshair, static red and with health indication. Can be toggled by pressing "X" button (variables: "crosshair_draw", "crosshair_health" и "crosshair_scale").
@@ -1240,8 +1229,8 @@ Common:
 
 ## Version 2.6 (04/11/2018)
 
-Updates on Doom:
-Most interesting:
+**Updates on Doom**:  
+**Most interesting**:
 
 * Finished sub-project of fixing common errors and mistakes for vanilla maps:
 * No modified maps are included in game archives, all corrects made throug the code.
@@ -1256,7 +1245,7 @@ Most interesting:
 * Improvement is optional and can be disabled in Setup executable or in configuration file (variable: "fix_map_errors"). It is also not available in -vanilla game mode.
 * Note: improvement not available in IWADs with version below 1.9.
 
-Improvements:
+**Improvements**:
 
 * Linedef specific 56 (crushed) will now crush everyone to death. This will fix a trapping bug on Deimos Lab (E2M4).
 * Monster's hitscan attacks now also hitting floors and ceilings.
@@ -1266,7 +1255,7 @@ Improvements:
 * Cheat codes are allowed in Ultra-Nightmare skill. Enjoy any level with IDFA code!
 * Animated sprites of candle and candelabra (not available in -vanilla mode).
 
-Technical:
+**Technical**:
 
 * By disabling aspect ratio correctiion game window will use whole screen area.
 * Screenshots now saving in PNG format. Saving in PCX still optionally available.
@@ -1274,7 +1263,7 @@ Technical:
 * Nuked OPL3 by maestro Alexey Khokholov updated to version 1.8.
 * Windows: error messages are no longer cut in some instances and showing in full lenght.
 
-Bugs fixed:
+**Bugs fixed**:
 
 * Light Amplification Visor will no longer slightly affect sky texture.
 * Changing music volume while game is paused will no longer resume music playing.
@@ -1293,11 +1282,10 @@ Bugs fixed:
 * Hexen: optional fake contrast will no longer appear on foggy levels.
 
 
-
 ## Version 2.5 (02/11/2018)
 
-Updates on Doom:
-Most interesting:
+**Updates on Doom**:  
+**Most interesting**:
 
 * Implemented new skill level - "Ultra Nightmare!":
 * Monster's behaviour will be same to -fast.
@@ -1313,7 +1301,7 @@ Most interesting:
 * Cheat codes are available only from Beta.
 * Not implemented: scoring system and BFG which firing 40 cells.
 
-Improvements:
+**Improvements**:
 
 * Different wall brightmaps now working correct on different wall segments. Additionally, brightmap will be applied to charging state of BFG900 (red lights).
 * Improved mouse look. Missilies will no longer explode on impact with sky ceilings, and richochet puffs will be appeared on floor and ceilings (thanks Fabian Greffrath for this!). Mouse looks is now also safe for network games.
@@ -1339,7 +1327,6 @@ Improvements:
 * [Hexen] Fake contrast becomes optional. (config file variable: "fake_contrast").
 
 
-
 ## Version 2.4 (12/31/2017)
 
 Brightmapping for wall textures has been rewritten and now safe for performance. Nothing will be changed visually, though.
@@ -1354,8 +1341,8 @@ Sadly, any saved games from previous version will not work.
 
 I've also would like to personally thank theleo_ua for help with testing, nice ideas, and most important - for the inspiration of start working on Heretic and Hexen! Leo's streams can be found on Twitch (twitch.tv/theleo_ua), don't forget to subscribe! :-)
 
-Updates in DOOM:
-Improvements:
+**Updates in DOOM**:  
+**Improvements**:
 
 * Implemented mouse look, by amplitude it's similar to Heretic. Can be toggled by pressing "~" and rebinded in Setup executable.
 * Implemented floating spheres-powerups with 1/3 amplitude of Heretic. Disabled by default, but maybe there are fans of this feature (config file variable: "floating_powerups").
@@ -1363,14 +1350,14 @@ Improvements:
 * Created "even taller" skies that will cover whole mouse look amplitude without necessity of sky texture scaling.
 * Corpses will no longer be "freezed" on ledges in some cases, and will "slide" down from them. Implementation based on Torque method from founding father Lee Killough.
 
-Translation:
+**Translation**:
 
 * The names of fourth episode has been verified with Russian synodal translation, two names corrected:
 * Истинное отвращение -> Истинная ненависть
 * Непокорное зло -> Неудержимое зло
 
-Updates in Heretic:
-Improvements:
+**Updates in Heretic**:  
+**Improvements**:
 
 * Implemented mouse look, by amplitude it's similar to Heretic. Can be toggled by pressing "~" and rebinded in Setup executable.
 * Implemented full brightmapping for sprites, HUD weapons, walls and floors/ceilings (config file variable: "brightmaps").
@@ -1386,7 +1373,7 @@ Improvements:
 * Bobbing animation of Staff and Gauntlets, empowered by Tome of Power will be smoothen.
 * Save game field and network chat now accepts all symbols (х, ъ, ж, э, б, ю, as well as [, ], :, ", / and \).
 
-Technical improvements:
+**Technical improvements**:
 
 * Command line parameter -MONOSFX now working.
 * Command line parameter -VANILLA now working. Note: this mode will not bring back any vanilla-specific bugs.
@@ -1400,7 +1387,7 @@ Technical improvements:
 * Added texts for changed gamma-correction levels.
 * Graphical startup now disabled by default.
 
-Limit-removing:
+**Limit-removing**:
 
 * Game engine strengthened significantly:
 * Renderer upgraded to 32-bit integer math.
@@ -1413,7 +1400,7 @@ Limit-removing:
 * Almost completely removed MAXINTERCEPTS limit.
 * Removed MAXVISPLANES, MAXDRAWSEGS и MAXVISSPRITE limits.
 
-Fixed bugs:
+**Fixed bugs**:
 
 * Optionally fixed bug of unaffected sky by gold invulnerability palette (config file variable: "invul_sky").
 * Fixed original bug of one missing yellow bonus palette.
@@ -1430,8 +1417,8 @@ Fixed bugs:
 * Fixed missing 1 pixel line of transparent sprites.
 * Fixed logical bug with transparency: transparent HUD weapons will also be affected by yellow invulnerability palette.
 
-Updates in Hexen:
-Improvements:
+**Updates in Hexen**:  
+**Improvements**:
 
 * Implemented mouse look, by amplitude it's similar to Heretic. Can be toggled by pressing "~" and rebinded in Setup executable.
 * Implemented full brightmapping for sprites, HUD weapons, walls and floors/ceilings (config file variable: "brightmaps").
@@ -1445,15 +1432,14 @@ Improvements:
 * Save game field and network chat now accepts all symbols (х, ъ, ж, э, б, ю, as well as [, ], :, ", / and \).
 * Fixed a bug with missing music in unpatched version of Hexen: Deathkings of the Dark Citadel.
 
-Translation:
+**Translation**:
 
 * Fixed small typos and incorrections.
 
-Updates in SETUP.exe:
+**Updates in SETUP.exe**:
 
 * The section of optional enhancements "Дополнительные параметры игры" now also available for Heretic and Hexen.
 * Software rendering variable (force_software_rendered) now also available as menu item in the section of advanced display options.
-
 
 
 ## Version 2.3 (11/25/2017)
@@ -1469,17 +1455,17 @@ russian-doom.exe -iwad freedoom1.wad or freedoom2.wad
 
 Added three new command line parameters (exclusively for Doom):
 
-`-vanilla`
+`-vanilla`  
 Similarly to DOS version, this will disable all optional enhancements, making the game feeling more original-like. Parameter does not do any changes in config file. Note: this mode will not bring back any vanilla-specific bugs.
 
-`-fliplevels`
+`-fliplevels`  
 Game levels will be mirrored. Additionally, this mode can be set in Setup executable, effect will be same. Mirroring is safe for saved games, for example, level can be started in normal mode, saved, and loaded with mirrored mode - everything will be fine.
 
-`-monosfx`
+`-monosfx`  
 Emulation of mono-speaker SFX. Will be useful for playing the game in one earphone or in case of having some problems with real audio hardware.
 
-Updates in DOOM:
-Technical improvements:
+**Updates in DOOM**:  
+**Technical improvements**:
 
 * (DoomWiki) Fixed "Gamma correction resets palette" bug.
 * (DoomWiki) Fixed "Revenant tracers desync internal demos" bug.
@@ -1518,7 +1504,7 @@ Technical improvements:
 * Fake contrast now optional and disabled by default (config file variable: "fake_contrast").
 * Logical and audible corrections in the behavior of switches.
 
-Gameplay:
+**Gameplay**:
 
 * Added squished sprite of Spider Mastermind. Something like easter egg, that can be seen on MAP06 of Doom II.
 * Cheat code "IDDQD" will resurrect dead player.
@@ -1530,7 +1516,7 @@ Gameplay:
 * Fixed bug of missing yellow key on TNT's map 31.
 * Added exploded Doomguy's face animation sequence from Atari Doom, and one from frame for crushed state from PSX Doom.
 
-Translation:
+**Translation**:
 
 * By compatibility reasons, intermission screen again using only "Уровень завершен" and "Загружается уровень" for all levels.
 * Corrected small typos in ENDOOM screens.
@@ -1542,7 +1528,7 @@ Translation:
 * Hexen: fixed bug of glitched INTERPIC background.
 * Hexen: translated startup screen title.
 
-Updates in SETUP.exe:
+**Updates in SETUP.exe**:
 
 * Added support and translation of large forn (thanks theleo_ua for notifying).
 * Advanced display options section is renamed from "Эксперементальные функции" to "Рендеринг".
@@ -1562,8 +1548,8 @@ Also added improved support and translation of The Master Levels for Doom II.
 
 Completed writing of project's Philosophy, updated online help of Setup executable.
 
-Updates on DOOM:
-Translation:
+**Updates on DOOM**:  
+**Translation**:
 
 * Added improved support and translation of the Master-Levels for Doom II.
 * Improved few pixels in the status bar.
@@ -1571,7 +1557,7 @@ Translation:
 * Improved TNT help screen: removed "Дьяволюция" title, improved palette.
 * Title "НОВАЯ ИГРА" will be also appeared while episode selection in Doom I.
 
-Gameplay:
+**Gameplay**:
 
 * Added unique feature: in god mode (iddqd or sphere), hero's eyes will be colored yellow while grinning/rampage states! Additionally, few pixels was fixed on hero's hair.
 * (Git) Created and implemented tall sky textures for preventing any sky leaks and unaesthetic vertical repeating.
@@ -1590,7 +1576,7 @@ Gameplay:
 * Disabled prompt Y/N for quick saving and loading. Now F6/F9 will immediately saves/loads game if quicksaving slot was chosen (optional, enabled by default).
 * Zombieman's firing frame will be in full bright.
 
-Technical imporevements:
+**Technical imporevements**:
 
 * Added implementation of higher resolution (640x400)! Classical 320x200 mode still available by pressing F5.
 * Completely reworked and improved my dimmed palettes. If game looks too dark, brightness can be increased by pressing F11.
@@ -1612,7 +1598,7 @@ Technical imporevements:
 * Added implementation of higher resolution (640x400)! Classical resolution (320x200) will no longer be available.
 * Standard controls changed to WADS+E (Space for jumping in Hexen), always run turned on, vertical mouse movement turned off.
 
-Обновление SETUP.exe:
+**Обновление SETUP.exe**:
 
 * All new optional gameplay features and enhancement are placed in "Дополнительные параметры игры" section.
 * Added new experimental features to the additional display options:
@@ -1620,7 +1606,6 @@ Technical imporevements:
 * Disabling screen wipe (Отключение эффекта плавной смены экрана): significantly speeds up the loading of levels and saved games, can be useful for debugging purposes.
 * Flash borders (VGA porch emulation) (Мерцание бордюрами экрана): in case of activation, black screen borders will also flash while picking up items and getting hurt.
 * Integer scaling (Целочисленное масштабирование окна): while resizing screen pixels will only increase by integer values: x2, x3 and so on.
-
 
 
 ## Version 2.1 (02/17/2017)
@@ -1631,7 +1616,7 @@ Engine becomes much more powerful, mostly all limits was removed, many vanilla b
 
 I'm also infinitely grateful to Fabian for all his help, advices and endless patience. :-)
 
-Updates on DOOM:
+**Updates on DOOM**:
 
 * The name «Эксперимент на Плутонии» globally replaced to «Эксперимент "Плутония"».
 * Added support and translation of No Rest for the Living addon. It does not require BFG Edition IWAD (i.e. will work with standard DOOM2.WAD), and must be started by command: russian-doom.exe -file nerve.wad
@@ -1639,7 +1624,7 @@ Updates on DOOM:
 * Few global aesthetic corrections in lowercase letters "ц", "ш" and "щ".
 * Added missing pixel in volume menu title.
 
-Gameplay:
+**Gameplay**:
 
 * Added optional discreet transparency.
 * Added optional colored blood. This option will also makes dead players (map decoration) colored randomly.
@@ -1663,7 +1648,7 @@ Gameplay:
 * Command line parameters -respawn, -fast and -nomonsters will keep working after starting new game.
 * CapsLock now toggles always run mode.
 
-Bugs fixed:
+**Bugs fixed**:
 
 * (DoomWiki) Fixed bug of targets are not preserved in saved games.
 * (Doomwiki) Fixed "Wall wiggle" bug. Only for high detail.
@@ -1689,7 +1674,7 @@ Bugs fixed:
 * "HOM" error will no longer appear on sectors with both ceiling and floor sky texture.
 * Fixed logical bug with fading invincibility and light amplification visor.
 
-Technical improvements:
+**Technical improvements**:
 
 * Disabled error message "Solidsegs Overflow (vanilla may crash here)".
 * Improved protection from "Z_Malloc: failed on allocation of ..." error.
@@ -1718,7 +1703,8 @@ Technical improvements:
 * Vanilla limits for saving games and demo recordings removed completelly.
 * Word "Секреты" globally replaced to "Тайники".
 
-Updates on SETUP.exe:
+**Updates on SETUP.exe**:
+
 * Online help now briefly translated.
 * Ex-compatibility section renamed to "Дополнительные параметры игры". Now it's available only for Doom.
 * (#840) fixed bug when wierd symbols appeared in key binding of non-US layout.
@@ -1732,14 +1718,14 @@ Updates on SETUP.exe:
 * Improved Linux support (compilation and installation). However, it is still necessary to copy some files manually (please reffer to README.txt in source code archive).
 
 
-
 ## Version 2.0 (01/17/2017)
 
 Project has been migrated to SDL-2! Now regardless of the system screen resolution fullscreen picture will scaled without blurring, and it is also to change window mode from windowed to fullscreen by pressing Alt+Enter.
 
 Alas, game will not run anymore on Windows 9x-2000 operating systems.
 
-Updates on DOOM game:
+**Updates on DOOM game**:
+
 * Many aesthetic changes to the menu items and level titles fonts, thereby 70% of graphics updated.
 * Translated title of games series: "Ад на Земле" (Hell on Earth), "Дьяволюция" (Evilution) and "Эксперимент на Плутонии" (The Plutonia Experiment), including TITLEPICs and M_DOOM graphics.
 * Added optional game palette fix, that makes game colors more good looking on modern monitors.
@@ -1784,12 +1770,12 @@ Updates on DOOM game:
 * Fixed original Chocolate Doom bug of wrong pairing of Hexen player classes and skill levels.
 
 
-
 ## Version 1.1 (10/27/2016)
 
 Added the translation of games Heretic and Hexen, updated Launcher and Setup.exe
 
-Updates on DOOM game:
+**Updates on DOOM game**:
+
 * The letter "Й" now has got stroke in top of the symbol.
 * Levels, which names are pointed in the plural number, intermission screen says "загружаются".
 * Doom 1 Registered now displays correct CREDIT and ENDOOM screens, not from Ultimate DOOM.
@@ -1799,22 +1785,26 @@ Updates on DOOM game:
 * Tiny aestethic correction in chars of the game menu.
 * Some grammar mistakes corrected.
 
-Added the Heretic translation:
+**Added the Heretic translation**:
+
 * Translation supports all existing versions: Shareware (including Beta), Registered and Retail. Depending on game version different credits and ENDTEXT screens will be used.
 * Bug of original version is fixed, at which messages after saving game were stopped to display. Great thanks to CapnClever for investigation and fixing advice.
 * The graphics traditionnaly drawn in style of original game.
 
-Added Hexen translation:
+**Added Hexen translation**:
+
 * Translation supports all existing versions: Shareware (Four levels demo), released version 1.1 and addon Deathkings of the Dark Citadel.
 * The graphics traditionnaly drawn in style of original game. Exception: status bad.
 * Bug of original version is fixed, at which on the level Gibbet passage to Heresiarch did not open.
 * Bug of Deathkings is fixed, at which on the level Locus Requiescat in the southern region you might fall between grate and stone hill. The passage now is a little wider, and takes the possibility for player to get out.
 
-Updated Setup.exe:
+**Updated Setup.exe**:
+
 * Added support for Heretic and Hexen.
 * Some grammar corrections.
 
-Updated Launcher:
+**Updated Launcher**:
+
 * Redesigned interface.
 * Added support for new games.
 * Upon placing mouse cursor on buttons, popup message will tell which IWAD is necessary for game.
@@ -1822,4 +1812,4 @@ Updated Launcher:
 
 ## Version 1.0 (09/16/2016)
 
-First initial release.
+Initial release.
