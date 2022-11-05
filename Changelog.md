@@ -139,12 +139,13 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 ### Bug fixes
 
 * [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
-* Fixed glitched translucency of Shadowspere pickup fog.
+* Fixed glitched translucency of Shadow Sphere pickup fog.
 
 ### Demos
 
 * Added demo fast-forward feature from Crispy Doom.
 * Added demo progress bar and timer features from Crispy Doom.
+* Spy mode (`F12`) now showing status bar and messages of chosen player.
 
 ### Multiplayer
 
@@ -155,6 +156,10 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Updated chat code:
   * Sent message is replicated locally, instead of "-message sent-" text.
   * Chat line no longer overlapped by level stats widgets.
+
+### Gameplay
+
+* Added "Default Skill Level" option (Thanks mikeday0).
 
 ### Visual
 
