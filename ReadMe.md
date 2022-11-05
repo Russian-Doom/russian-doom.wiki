@@ -36,35 +36,36 @@ removed limits and offers many optional aesthetic game enhancements.
 
 <a name="1"></a><sup>[1](#1)</sup> Translation and restoration.
 No need to download anything, Beta is available "from the box" with command line parameter: `inter-doom -beta`  
-<a name="2"></a><sup>[2](#2)</sup> As a total conversion with preserving and emulating important assets.
+<a name="2"></a><sup>[2](#2)</sup> As a total conversion, with preserving and emulating important assets.
 Available "from the box" with command line parameter: `inter-doom -jaguar`
 
 
 ## 1.1 Port specifics
 
-| Feature                                                                 |                                               Doom                                                | Doom<br>(DOS) |     Heretic      |                          Hexen                           |
-|-------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------:|:-------------:|:----------------:|:--------------------------------------------------------:|
-| Static engine limits removed                                            |                                                ✔️                                                 |      ✔️       |        ✔️        |                            ✔️                            |
-| Support for extended nodes                                              |                                         DeePBSP<br>ZDBSP️                                         |       ❌       | DeePBSP<br>ZDBSP |                         DeePBSP                          |
-| Support for custom sprites<br>and flats in PWAD                         |                                                ✔️                                                 |      ✔️       |        ✔️        |                            ✔                             |
-| Support for custom texture<br>animations and switches                   | [ANIMATED](https://doomwiki.org/wiki/ANIMATED),<br>[SWITCHES](https://doomwiki.org/wiki/SWITCHES) |       ❌       |        ❌         | Native<br>[ANIMDEFS](https://doomwiki.org/wiki/ANIMDEFS) |
-| Support for DeHackEd<sup>[3](#3)</sup><br>or HeHackEd in Heretic        |                                                ✔️                                                 |       ❌       |        ✔️        |                           N/A                            |
-| [Vanilla bugs](https://doomwiki.org/wiki/Engine_bug) fixed (mostly all) |                                                ✔️                                                 |      ✔️       |        ✔️        |                            ✔️                            |
-| Support for [`TRANMAP`](https://doomwiki.org/wiki/TRANMAP)  lump        |                                                 ❌                                                 |       ❌       |        ❌         |                            ❌                             |
-| Support for [`UMAPINFO`](https://doomwiki.org/wiki/UMAPINFO) lump       |                                                 ❌                                                 |       ❌       |        ❌         |                            ❌                             |
-| Support for [`LANGUAGE`](https://zdoom.org/wiki/LANGUAGE) lump and CSV  |                                                 ❌                                                 |       ❌       |        ❌         |                            ❌                             |
-| Support for BOOM/MBF<br>and it's extensions                             |                                                 ❌                                                 |       ❌       |        ❌         |                            ❌                             |
-| Vanilla Demo compatibility                                              |                                                ✔️                                                 |      Low      |        ✔         |                           Low                            |
+| Feature                                                                 |                                               Doom                                                | Doom<br>(DOS) |     Heretic      |                     Hexen                      |
+|-------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------:|:-------------:|:----------------:|:----------------------------------------------:|
+| Static engine limits removed                                            |                                                ✔️                                                 |      ✔️       |        ✔️        |                       ✔️                       |
+| Support for extended nodes                                              |                                         DeePBSP<br>ZDBSP️                                         |       ❌       | DeePBSP<br>ZDBSP |                    DeePBSP                     |
+| Support for custom sprites<br>and flats in PWAD                         |                                                ✔️                                                 |      ✔️       |        ✔️        |                       ✔                        |
+| Support for custom texture<br>animations and switches                   | [ANIMATED](https://doomwiki.org/wiki/ANIMATED),<br>[SWITCHES](https://doomwiki.org/wiki/SWITCHES) |       ❌       |        ❌         | [ANIMDEFS](https://doomwiki.org/wiki/ANIMDEFS) |
+| Support for DeHackEd<sup>[3](#3)</sup><br>or HeHackEd in Heretic        |                                                ✔️                                                 |       ❌       |        ✔️        |                      N/A                       |
+| [Vanilla bugs](https://doomwiki.org/wiki/Engine_bug) fixed (mostly all) |                                                ✔️                                                 |      ✔️       |        ✔️        |                       ✔️                       |
+| Support for [`TRANMAP`](https://doomwiki.org/wiki/TRANMAP)  lump        |                                                 ❌                                                 |       ❌       |        ❌         |                       ❌                        |
+| Support for [`UMAPINFO`](https://doomwiki.org/wiki/UMAPINFO) lump       |                                                 ❌                                                 |       ❌       |        ❌         |                       ❌                        |
+| Support for [`LANGUAGE`](https://zdoom.org/wiki/LANGUAGE) lump and CSV  |                                                 ❌                                                 |       ❌       |        ❌         |                       ❌                        |
+| Support for BOOM/MBF<br>and it's extensions                             |                                                 ❌                                                 |       ❌       |        ❌         |                       ❌                        |
+| Vanilla Demo compatibility                                              |                                                ✔️                                                 |      Low      |        ✔         |                      Low                       |
 
-<a name="3"></a><sup>[3](#3)</sup> _Lump or `-deh` parameter, including BEX extensions and extended states range from [Doom Retro](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS)._
+<a name="3"></a><sup>[3](#3)</sup> _Lump or `-deh` parameter, including BEX extensions and extended states range from
+[Doom Retro](https://github.com/bradharding/doomretro/wiki/INFORMATION-FOR-MAPPERS#DEHACKED-LUMPS)._
 
 
 ## 2. Install and startup
 
-Minimal system requirements:
+**Minimal system requirements:**
 
 * OS:
-  * Microsoft Windows XP / 7 / 8.1 / 10 / 11 (32 or 64 bit editions)
+  * Microsoft Windows XP / Vista / 7 / 8.1 / 10 / 11 (32 or 64 bit editions)
   * Linux
 * CPU:
   * Intel Celeron/Pentium III or higher
@@ -72,7 +73,7 @@ Minimal system requirements:
 * RAM: 256 MB or more
 * Free disk space: 64 MB or more
 
-IWAD required to run games:
+**IWAD required to run games:**
 ```
 Doom Shareware ................................ DOOM1.WAD
 Doom / Ultimate DOOM .......................... DOOM.WAD
@@ -91,19 +92,22 @@ Hexen: Deathkings of the Dark Citadel ......... HEXEN.WAD + HEXDD.WAD
 	
 _Note that HACX, Strife and Chex Quest are not translated and not supported._
 
-Where to get official IWADs?
+**Where to get official IWADs?**
+
 Since these games may not be classificated as "Abandonware", they may be purchased legally in the following stores:
 
 * Steam: http://store.steampowered.com
 * GOG.com: https://www.gog.com
 
-Where to place IWADs?
+**Where to place IWADs?**
+
 IWADs is necessary to be placed in root folder with executable files.
 
-How to start the game?
+**How to start the game?**
+
 There are few ways to start:
 
-1) Command line parameter "-iwad". Example of launching DOOM II: `inter-doom –iwad DOOM2.WAD`
+1) Command line parameter `-iwad`. Example of launching DOOM II: `inter-doom –iwad DOOM2.WAD`
 2) Creating of batch files according the analogy of the order above.
 
 No need to use `-file` for loading Russian resources, port will load them by itself, according to launched game, and it's version.
@@ -159,7 +163,7 @@ Valid values are: `0` - Doom v1.2, `1` - Doom v1.666, `2` - Doom v1.9, `3` - Ult
 
 All keybindings can be configured in the "Customize controls" menu.
 Any function can be bind to any keyboard key, any mouse button or any Controller button.
-A function can be bind to multiple keys, but one key can be bing to only one function except some functions that don't overlap in gameplay.
+A function can be bind to multiple keys, but one key can be bing to only one function, except some functions that don't overlap in gameplay.
 
 Some new default bindings:
 ```
@@ -177,11 +181,11 @@ to add mapping for your controller via an environment variable.
 
 In the "Gamepad Settings" menu you can find per controller (Controllers are distinguished based on their GUID) settings for:
 * Meaning of each axis:
-  * Movement.
-  * Strafing.
-  * Turning.
-  * Vertical look.
-  * None (Button).
+  * Movement
+  * Strafing
+  * Turning
+  * Vertical look
+  * None (Button)
 * Sensitivity and dead zone for each axis.
 * Inversion of each axis.
 
