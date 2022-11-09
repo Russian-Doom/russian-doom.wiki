@@ -40,7 +40,7 @@ No need to download anything, Beta is available "from the box" with command line
 Available "from the box" with command line parameter: `inter-doom -jaguar`
 
 
-## 1.1 Port specifics
+## 1.1. Port specifics
 
 | Feature                                                                 |                                               Doom                                                | Doom<br>(DOS) |     Heretic      |                     Hexen                      |
 |-------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------:|:-------------:|:----------------:|:----------------------------------------------:|
@@ -118,7 +118,7 @@ No need to use `-file` for loading Russian resources, port will load them by its
 * Addon "Hexen: Deathkings of the Dark Citadel" is starting through `-file`, i.e.: `inter-hexen -file hexdd.wad`.
 
 
-## 2.1 Directory based wad autoload
+## 2.1. Directory based wad autoload
 
 Set `autoload_root` config variable to the path to autoload root directory or provide it with `-autoloadroot <dir>` command line parameter.  
 Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `doom.wad`, `nerve.wad`, etc.)
@@ -167,12 +167,12 @@ A function can be bind to multiple keys, but one key can be bing to only one fun
 
 Some new default bindings:
 ```
- ~ .......... toggle mouse look.
- CapsLock ... toggle always run.
- X .......... toggle crosshair.
+ ~ .......... toggle mouse look
+ CapsLock ... toggle always run
+ X .......... toggle crosshair
 
- O .......... toggle automap overlay mode.
- R .......... toggle automap rotation mode.
+ O .......... toggle automap overlay mode
+ R .......... toggle automap rotation mode
 ```
 
 Controller support is implemented using SDL Controller API and relies on Xbox gamepad-like bindings of the controller's buttons.
@@ -211,13 +211,14 @@ Some of them are visual enhancers that make the game look prettier, while others
   By default, fake contrast is off.
 * **Translucency:** Turn this on to enable certain projectiles to appear transparent, making them see-through to a certain degree.
   The default behavior is on.
-* **Fuzz Effect:** The spectres and players under the influence of a blursphere use an
+* **Fuzz Effect:** The spectres and players under the influence of a Blur Sphere use an
   effect to give them a fuzzy appearance that makes them difficult to see clearly.
-  The "Original" setting is how vanilla Doom renders the effect.
-  The "Original (B&W)" setting makes anything behind the effect greyscale.
-  Both the "Improved" and "Improved (B&W)" setting function the same, only instead
-  of using Doom's regular fuzz effect, uses International Doom's fuzz effect that fixes bugs related to the effect.
-  "Translucent" gives the fuzz effect the same visual effect as the "Translucency" setting.
+  * The "Original" setting is how vanilla Doom renders the effect.
+  * The "Original (B&W)" setting makes anything behind the effect greyscale.
+  * Both the "Improved" and "Improved (B&W)" setting function the same, only instead
+    of using Doom's regular fuzz effect, uses International Doom's fuzz effect that fixes bugs related to the effect.
+  * "Translucent" gives the fuzz effect the same visual effect as the "Translucency" setting.
+  
   By default, the setting is on "Improved".
 * **Colored Blood and Corpses:** Turning this setting on enables certain monsters to
   bleed different colors other than the default red.
@@ -226,10 +227,10 @@ Some of them are visual enhancers that make the game look prettier, while others
   or blood will be swirling slightly, giving it a more lively appearance.
   By default, the setting is on "Improved".
 * **Invulnerability Affects Sky:** In vanilla Doom, getting an invulnerability sphere
-  will turn the entire level geometry to an inverted greyscale except for the sky.
+  will turn the entire level geometry to an inverted greyscale, except for the sky.
   Turning this on will also affect the sky.
 * **Sky Drawing Mode:** "Normal" sets the sky to the vanilla setting, while "Linear" makes
-  the sky no longer "stretch" on horizonal edges (it's more noticeable on widescreen
+  the sky no longer "stretch" on horizontal edges (it's more noticeable on widescreen
   resolutions), which prevents the fish-eye effect that may bother some players.
 * **Randomly Mirrored Corpses:** This setting enables dead monsters and corpses placed
   on the map to have a random chance of being mirrored, which can provide visual variety
