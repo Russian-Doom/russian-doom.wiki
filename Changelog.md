@@ -19,10 +19,11 @@ Loading order:
 
 ### Technical improvements
 
-* Updated SDL library to 2.24.1.
+* Updated SDL library to 2.24.2.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
+* Suppressed interpolation of some objects for the first tic.
 
 
 ## International Hexen 5.2 (2022-??-??)
@@ -62,7 +63,7 @@ Loading order:
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-* Updated SDL library to 2.24.1.
+* Updated SDL library to 2.24.2.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
@@ -100,6 +101,20 @@ Loading order:
 Full compatibility with "vanilla" demos now restored.
 Demos recorded under Inter-Heretic are also playable in respective engines.
 
+### Optional 100% vanilla game mechanics
+
+There are numerous small bug fixes which sometimes affect game mechanics more or less.
+Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode.
+Having dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item,
+available in the Gameplay section: "Game Mechanics: Strict vanilla mode".
+By setting it to "on", all fixes will be disabled for retaining 100% original game mechanics.
+No changes will be made to the values of "unsafe" gameplay options, they just be shaded to indicate their inactivity.
+
+In more simple words: if you prefer accurate gameplay, set this option to "on".
+If you prefer casual gameplay, then leave this option as "off".
+
+Note: while demo playing or recording, all fixes are always disabled for compatibility reasons.
+
 ### New screen renderer: OpenGL ES 2.0
 
 Or blitter, or backend, or scaling api, or whatever you prefer, available in the Rendering menu.
@@ -130,22 +145,27 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-* Updated SDL library to 2.24.1.
+* Updated SDL library to 2.24.2.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 * Sounds no longer played in `-nodraw` mode.
+* Removed INTERCEPTS and SPECHIT limits.
 
 ### Bug fixes
 
 * [Linux] Fixed possible framebuffer overflow when drawing the automap background (thanks hfc2x).
 * Fixed glitched translucency of Shadow Sphere pickup fog.
+* Limited bonus palette time to 4 seconds.
+  Game screen no longer stands yellow for a huge amount of time if a player picks up hundreds of items in a short time period.
 
 ### Demos
 
 * Added demo fast-forward feature from Crispy Doom.
 * Added demo progress bar and timer features from Crispy Doom.
 * Spy mode (`F12`) now showing status bar and messages of chosen player.
+* Command line parameter `-demoextend` no longer mandatory for demo playback.
+* Added ability to pause demo playback. And unfortunately, internal demo playback is now unable to start while the menu is active.
 
 ### Multiplayer
 
@@ -170,6 +190,8 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
   * "Always on top" with values "On" and "Off".
   * "Preserve window aspect ratio" with values "On" and "Off".
 * Added the "Diminished lighting" option to the "Rendering options" menu.
+* Fixed missing brightmaps on extra translucent columns.
+* Added circular flowing effect to swirling liquids.
 
 ### Cheat codes
 
@@ -231,12 +253,12 @@ Demos recorded under Inter-Doom are also playable in respective engines.
 There are numerous small bug fixes which sometimes affect game mechanics more or less.
 Some of them are optional, but many are not, and previously was disabled only in `-vanilla` game mode.
 Having dozens of micro-switches for all possible fixes was a no-go, so I've added one simple menu item,
-available in the Gameplay section: «Game Mechanics: Strict vanilla mode».
-By setting it to «on», all fixes will be disabled for retaining 100% original game mechanics.
+available in the Gameplay section: "Game Mechanics: Strict vanilla mode".
+By setting it to "on", all fixes will be disabled for retaining 100% original game mechanics.
 No changes will be made to the values of "unsafe" gameplay options, they just be shaded to indicate their inactivity.
 
-In more simple words: if you prefer accurate gameplay, set this option to «on».
-If you prefer casual gameplay, then leave this option as «off».
+In more simple words: if you prefer accurate gameplay, set this option to "on".
+If you prefer casual gameplay, then leave this option as "off".
 
 Note: while demo playing or recording, all fixes are always disabled for compatibility reasons.
 
