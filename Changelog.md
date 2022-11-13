@@ -24,6 +24,15 @@ Loading order:
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 * Suppressed interpolation of some objects for the first tic.
+* Setting Default Skill Level no longer requires program restart.
+
+### Bug fixes
+* Fixed incorrect distance calculation in extreme heights for X/Y/Z sound attenuation axises.
+* Bullet puffs no longer "slippering" from floor to closest wall in strict vanilla mode.
+* For providing maximum compatibility with complicated mapping tricks, following improvements has been removed from improved "Collision Physics":
+  * Hexen-style collision with things.
+  * Smooth sliding along diagonal two-sided blocking linedefs.
+  * Removed wallrunning on S-N walls.
 
 
 ## International Hexen 5.2 (2022-??-??)
