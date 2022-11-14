@@ -24,6 +24,7 @@ Loading order:
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 * Suppressed interpolation of some objects for the first tic.
+* Suppressed interpolation of instant-raising/lowering sectors (thanks @mikeday0 and @OpenRift412).
 * Setting Default Skill Level no longer requires program restart.
 
 ### Bug fixes
