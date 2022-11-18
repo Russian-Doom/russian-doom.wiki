@@ -1,5 +1,7 @@
 ## International Doom 6.1 (2022-??-??)
 
+Clean installation of the distribution is recommended. You can still use your old config files and saves.
+
 ### Directory based wad autoload
 
 Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom (by Dasperal).
@@ -26,17 +28,34 @@ Loading order:
 * Suppressed interpolation of some objects for the first tic.
 * Suppressed interpolation of instant-raising/lowering sectors (thanks @mikeday0 and @OpenRift412).
 * Setting Default Skill Level no longer requires program restart.
+* Updated samplerate library to official 0.2.2 (by Dasperal). **If you build windows binaries from source code, see changes in COMPILING.md**!
+* Due to previous update to SDL_mixer 2.6.1, removed no longer needed libraries that been replaced by internal SDL_mixer components:
+  *  `libvorbis` and `libvorbisfile` replaced by `stb_vorbis` component of SDL_mixer.
+  *  `libflac` replaced by `dr_flac` component of SDL_mixer.
+  *  `libmpg123` replaced by `dr_mp3` component of SDL_mixer.
+
+  And added `libopus` and `libopusfile` for OPUS audio support (by Dasperal).
+* Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
+* Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
 
 ### Bug fixes
 * Fixed incorrect distance calculation in extreme heights for X/Y/Z sound attenuation axises.
-* Bullet puffs no longer "slippering" from floor to closest wall in strict vanilla mode.
-* For providing maximum compatibility with complicated mapping tricks, following improvements has been removed from improved "Collision Physics":
+* Bullet puffs no longer "slippering" from the floor to the closest wall in strict vanilla mode.
+* To provide maximum compatibility with complicated mapping tricks, the following improvements have been removed from improved "Collision Physics":
   * Hexen-style collision with things.
   * Smooth sliding along diagonal two-sided blocking linedefs.
   * Removed wallrunning on S-N walls.
+* Disabled interpolation for instant-raising/lowering sectors (Thanks mikeday0 and OpenRift412).
+* Fixed internal demos playback didn't start while the user in a menu.
+
+### Visual
+
+* Blood now colorized via HSV if custom PLAYPAL is loaded.
 
 
 ## International Hexen 5.2 (2022-??-??)
+
+Clean installation of the distribution is recommended. You can still use your old config files and saves.
 
 ### Directory based wad autoload
 
@@ -59,6 +78,12 @@ Loading order:
 
 * Added `--version` command line parameter (by Dasperal).
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
+  Due to this, removed no longer needed libraries that been replaced by internal SDL_mixer components:
+  *  `libvorbis` and `libvorbisfile` replaced by `stb_vorbis` component of SDL_mixer.
+  *  `libflac` replaced by `dr_flac` component of SDL_mixer.
+  *  `libmpg123` replaced by `dr_mp3` component of SDL_mixer.
+
+  And added `libopus` and `libopusfile` for OPUS audio support.
 * Updated SDL_net library to 2.2.0.
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
@@ -77,6 +102,13 @@ Loading order:
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
+* Updated samplerate library to official 0.2.2 (by Dasperal). **If you build windows binaries from source code, see changes in COMPILING.md**!
+* Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
+* Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
+
+### Bug fixes
+
+* Disabled interpolation for instant-raising/lowering sectors (Thanks mikeday0 and OpenRift412).
 
 ### Cheat codes
 
@@ -88,6 +120,8 @@ Loading order:
 
 
 ## International Heretic 6.0 (2022-??-??)
+
+Clean installation of the distribution is recommended. You can still use your old config files and saves.
 
 ### Directory based wad autoload
 
@@ -143,6 +177,12 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * More performance improvements have been made to rendering and drawing functions.
 * Added `--version` command line parameter (by Dasperal).
 * Updated SDL_mixer library to 2.6.1 (by Dasperal).
+  Due to this, removed no longer needed libraries that been replaced by internal SDL_mixer components:
+  *  `libvorbis` and `libvorbisfile` replaced by `stb_vorbis` component of SDL_mixer.
+  *  `libflac` replaced by `dr_flac` component of SDL_mixer.
+  *  `libmpg123` replaced by `dr_mp3` component of SDL_mixer.
+
+  And added `libopus` and `libopusfile` for OPUS audio support.
 * Updated SDL_net library to 2.2.0.
 * Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
 * Updated zlib library to 1.2.12 (by Dasperal).
@@ -161,6 +201,9 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 * Sounds no longer played in `-nodraw` mode.
 * Removed INTERCEPTS and SPECHIT limits.
+* Updated samplerate library to official 0.2.2 (by Dasperal). **If you build windows binaries from source code, see changes in COMPILING.md**!
+* Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
+* Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
 
 ### Bug fixes
 
@@ -168,6 +211,8 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed glitched translucency of Shadow Sphere pickup fog.
 * Limited bonus palette time to 4 seconds.
   Game screen no longer stands yellow for a huge amount of time if a player picks up hundreds of items in a short time period.
+* Disabled interpolation for instant-raising/lowering sectors (Thanks mikeday0 and OpenRift412).
+* Fixed internal demos playback didn't start while the user in a menu.
 
 ### Demos
 
