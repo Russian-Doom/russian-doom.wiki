@@ -52,6 +52,10 @@ Loading order:
 
 * Blood now colorized via HSV if custom PLAYPAL is loaded.
 
+### Automap
+
+* Added option to select position of the statistics widget: "Top" or "Bottom".
+
 
 ## International Hexen 5.2 (2022-??-??)
 
@@ -117,6 +121,7 @@ Loading order:
 ### Menu
 
 * Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
+* Keybinding for "Detail level" was separated from "Suicide" and works as intended (by Dasperal).
 
 
 ## International Heretic 6.0 (2022-??-??)
@@ -266,6 +271,8 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed possible automap lines overflow/disappearing near the edges of huge maps (thanks Andrey Budko).
 * `RAVMAP` cheat code working again, added extended colors and things now have their actual radius.
 * Fixed player arrow jerking and wrong angle in netgame.
+* Added option to select position of the statistics widget: "Top" or "Bottom".
+* Added option to show level name in the statistics widget.
 
 
 ## International Doom 6.0.1 (2022-09-24)
