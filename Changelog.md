@@ -52,6 +52,10 @@ Loading order:
 
 * Blood now colorized via HSV if custom PLAYPAL is loaded.
 
+### Physical
+* Floating powerups feature now safe for demos and available in Strict mode.
+* Renamed "Weapon bobbing while firing" feature to "Weapon attack alignment", added "Centered" option (thanks nickxcom).
+
 ### Automap
 
 * Added option to select position of the statistics widget: "Top" or "Bottom".
