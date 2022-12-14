@@ -20,7 +20,6 @@ Loading order:
 4) Next explicitly specified wad
 
 ### Technical improvements
-
 * Updated SDL library to 2.26.0.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
@@ -34,7 +33,7 @@ Loading order:
   *  `libflac` replaced by `dr_flac` component of SDL_mixer.
   *  `libmpg123` replaced by `dr_mp3` component of SDL_mixer.
 
-  And added `libopus` and `libopusfile` for OPUS audio support (by Dasperal).
+Added `libopus` and `libopusfile` for OPUS audio support (by Dasperal).
 * Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
 * Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
 
