@@ -37,7 +37,7 @@
   * библиотека `libflac` заменен на внутренний компонент SDL_mixer `dr_flac`.
   * библиотека `libmpg123` заменен на внутренний компонент SDL_mixer `dr_mp3`.
 
-И добавлены библиотеки `libopus` и `libopusfile` для поддержки OPUS (Спасибо Dasperal).
+  И добавлены библиотеки `libopus` и `libopusfile` для поддержки OPUS (Спасибо Dasperal).
 * Заменены библиотеки `libpng` и `zlib` на библиотеку `miniz` (Спасибо Dasperal).
 * Из дистрибутива для Windows удалена более не нужная библиотека `libgcc_s_dw2-1.dll` (Спасибо Dasperal).
 
