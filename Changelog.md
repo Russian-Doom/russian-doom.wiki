@@ -39,6 +39,7 @@ Loading order:
 * Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
 
 ### Bug fixes
+
 * Fixed incorrect distance calculation in extreme heights for X/Y/Z sound attenuation axises.
 * Bullet puffs no longer "slippering" from the floor to the closest wall in strict vanilla mode.
 * To provide maximum compatibility with complicated mapping tricks, the following improvements have been removed from improved "Collision Physics":
@@ -53,6 +54,7 @@ Loading order:
 * Blood now colorized via HSV if custom PLAYPAL is loaded.
 
 ### Physical
+
 * Floating powerups feature now safe for demos and available in Strict mode.
 * Renamed "Weapon bobbing while firing" feature to "Weapon attack alignment", added "Centered" option (thanks nickxcom).
 
