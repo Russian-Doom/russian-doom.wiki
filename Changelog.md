@@ -28,7 +28,7 @@ Loading order:
 * Suppressed interpolation of some objects for the first tic.
 * Suppressed interpolation of instant-raising/lowering sectors (thanks @mikeday0 and @OpenRift412).
 * Setting Default Skill Level no longer requires program restart.
-* Updated samplerate library to official 0.2.2 (by Dasperal). **If you build windows binaries from source code, see changes in COMPILING.md**!
+* Updated `libsamplerate` to version 0.1.9-2 (by Dasperal).
 * Due to previous update to SDL_mixer 2.6.1, removed no longer needed libraries that been replaced by internal SDL_mixer components:
   *  `libvorbis` and `libvorbisfile` replaced by `stb_vorbis` component of SDL_mixer.
   *  `libflac` replaced by `dr_flac` component of SDL_mixer.
@@ -52,6 +52,11 @@ Loading order:
 ### Visual
 
 * Blood now colorized via HSV if custom PLAYPAL is loaded.
+* Weapon bobbing is now always interpolated.
+
+### Menu
+
+* Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
 
 ### Physical
 
@@ -112,7 +117,7 @@ Loading order:
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
-* Updated samplerate library to official 0.2.2 (by Dasperal). **If you build windows binaries from source code, see changes in COMPILING.md**!
+* Updated `libsamplerate` to version 0.1.9-2 (by Dasperal).
 * Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
 * Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
 
@@ -128,6 +133,7 @@ Loading order:
 
 * Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 * Keybinding for "Detail level" was separated from "Suicide" and works as intended (by Dasperal).
+* Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
 
 
 ## International Heretic 6.0 (2022-??-??)
@@ -212,7 +218,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
 * Sounds no longer played in `-nodraw` mode.
 * Removed INTERCEPTS and SPECHIT limits.
-* Updated samplerate library to official 0.2.2 (by Dasperal). **If you build windows binaries from source code, see changes in COMPILING.md**!
+* Updated `libsamplerate` to version 0.1.9-2 (by Dasperal).
 * Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
 * Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
 
@@ -258,6 +264,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Added the "Diminished lighting" option to the "Rendering options" menu.
 * Fixed missing brightmaps on extra translucent columns.
 * Added circular flowing effect to swirling liquids.
+* Weapon bobbing is now always interpolated.
 
 ### Cheat codes
 
@@ -270,6 +277,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed menu lock-up by pressing the mouse button.
 * Fixed coloring of the gold strings broken after transition to HSV.
 * Page numbers now colored gray.
+* Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
 
 ### Automap
 
