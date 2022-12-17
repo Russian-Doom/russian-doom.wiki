@@ -37,6 +37,7 @@ Loading order:
   And added `libopus` and `libopusfile` for OPUS audio support (by Dasperal).
 * Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
 * Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
+* Fixed crush on a window resize in Fedora Linux (by Dasperal).
 
 ### Bug fixes
 
@@ -278,6 +279,10 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Fixed coloring of the gold strings broken after transition to HSV.
 * Page numbers now colored gray.
 * Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
+
+### Physical
+
+* Renamed "Weapon bobbing while firing" feature to "Weapon attack alignment", added "Centered" option (thanks nickxcom).
 
 ### Automap
 
