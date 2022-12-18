@@ -21,7 +21,7 @@ Loading order:
 
 ### Technical improvements
 
-* Updated SDL library to 2.26.0.
+* Updated SDL library to 2.26.1.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
@@ -114,7 +114,7 @@ Loading order:
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-* Updated SDL library to 2.26.0.
+* Updated SDL library to 2.26.1.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
@@ -213,7 +213,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-* Updated SDL library to 2.26.0.
+* Updated SDL library to 2.26.1.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
