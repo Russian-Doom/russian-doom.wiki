@@ -137,7 +137,7 @@ Loading order:
 * Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
 
 
-## International Heretic 6.0 (2022-??-??)
+## International Heretic 6.1 (2022-12-31)
 
 Clean installation of the distribution is recommended. You can still use your old config files and saves.
 
