@@ -1,3 +1,25 @@
+## International Doom 6.2 (2023-??-??)
+
+### Implemented 1280x800 game resolution
+
+WIP: @JNechaevsky, Add feature description here
+
+### Bug fixes
+
+* Fixed floating powerups hopping for 1st tic at level or save game loading.
+
+
+## International Heretic 6.1 (2023-??-??)
+
+### Implemented 1280x800 game resolution
+
+WIP: @JNechaevsky, Add feature description here
+
+### WIP
+
+WIP
+
+
 ## International Hexen 5.2 (2023-??-??)
 
 Clean installation of the distribution is recommended. You can still use your old config files and saves.
@@ -18,6 +40,10 @@ Loading order:
 2) Associated internal resources
 3) Associated autoloaded files in unspecified order
 4) Next explicitly specified wad
+
+### Implemented 1280x800 game resolution
+
+WIP: @JNechaevsky, Add feature description here
 
 ### Technical improvements
 
@@ -54,6 +80,7 @@ Loading order:
 ### Bug fixes
 
 * Disabled interpolation for instant-raising/lowering sectors (Thanks mikeday0 and OpenRift412).
+* Fixed broken triggers on MAP48 "Constable's Gate" of "Hexen: Deathkings of the Dark Citadel" (Thanks xX_Lol6_Xx at DoomWorld forums).
 
 ### Cheat codes
 
