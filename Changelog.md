@@ -1,3 +1,71 @@
+## International Hexen 5.2 (2023-??-??)
+
+Clean installation of the distribution is recommended. You can still use your old config files and saves.
+
+### Directory based wad autoload
+
+Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom (by Dasperal).
+
+Set `autoload_root` config variable to the path to autoload root directory
+or provide it with `-autoloadroot <dir>` command line parameter.  
+Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `hexen.wad`, `hexdd.wad`, etc.)
+and place in that subdirectory PWADs you want to autoload for this wad.  
+Autoload applied only for explicitly specified wads (e.g. IWAD or PWADs, loaded via `-file <path> ...` command line parameter).  
+To disable autoload, use `-noautoload` command line parameter.
+
+Loading order:
+1) Explicitly specified wad
+2) Associated internal resources
+3) Associated autoloaded files in unspecified order
+4) Next explicitly specified wad
+
+### Technical improvements
+
+* Added `--version` command line parameter (by Dasperal).
+* Updated SDL_mixer library to 2.6.1 (by Dasperal).
+  Due to this, removed no longer needed libraries that been replaced by internal SDL_mixer components:
+  *  `libvorbis` and `libvorbisfile` replaced by `stb_vorbis` component of SDL_mixer.
+  *  `libflac` replaced by `dr_flac` component of SDL_mixer.
+  *  `libmpg123` replaced by `dr_mp3` component of SDL_mixer.
+
+  And added `libopus` and `libopusfile` for OPUS audio support.
+* Updated SDL_net library to 2.2.0.
+* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
+* Updated zlib library to 1.2.12 (by Dasperal).
+* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
+* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `MAP<x>` which
+  selects level by map number instead of hxvisit number (thanks GreenCake, by Dasperal).
+* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
+* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
+  Affected by `-lang <lang>` (by Dasperal).
+* (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
+* Added bash completion and Man pages on Linux (by Dasperal).
+* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
+* Added component-based install when building from sources
+  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+* Updated SDL library to 2.26.1.
+* Fixed renderer freeze after playing about ~30 consecutive hours.
+* Fixed Antivirus false positives (by Dasperal).
+  If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
+* Updated `libsamplerate` to version 0.1.9-2 (by Dasperal).
+* Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
+* Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
+
+### Bug fixes
+
+* Disabled interpolation for instant-raising/lowering sectors (Thanks mikeday0 and OpenRift412).
+
+### Cheat codes
+
+* Reimplemented `VERSION` cheat code (by Dasperal).
+
+### Menu
+
+* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
+* Keybinding for "Detail level" was separated from "Suicide" and works as intended (by Dasperal).
+* Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
+
+
 ## International Doom 6.1 (2022-12-31)
 
 Clean installation of the distribution is recommended. You can still use your old config files and saves.
@@ -67,74 +135,6 @@ Loading order:
 ### Automap
 
 * Added option to select position of the statistics widget: "Top" or "Bottom".
-
-
-## International Hexen 5.2 (2022-??-??)
-
-Clean installation of the distribution is recommended. You can still use your old config files and saves.
-
-### Directory based wad autoload
-
-Replaced `autoload_*_* config` variables with directory based autoload like in Crispy Doom (by Dasperal).
-
-Set `autoload_root` config variable to the path to autoload root directory
-or provide it with `-autoloadroot <dir>` command line parameter.  
-Navigate to the specified directory, create a subdirectory with the name of wad (e.g. `hexen.wad`, `hexdd.wad`, etc.)
-and place in that subdirectory PWADs you want to autoload for this wad.  
-Autoload applied only for explicitly specified wads (e.g. IWAD or PWADs, loaded via `-file <path> ...` command line parameter).  
-To disable autoload, use `-noautoload` command line parameter.
-
-Loading order:
-1) Explicitly specified wad
-2) Associated internal resources
-3) Associated autoloaded files in unspecified order
-4) Next explicitly specified wad
-
-### Technical improvements
-
-* Added `--version` command line parameter (by Dasperal).
-* Updated SDL_mixer library to 2.6.1 (by Dasperal).
-  Due to this, removed no longer needed libraries that been replaced by internal SDL_mixer components:
-  *  `libvorbis` and `libvorbisfile` replaced by `stb_vorbis` component of SDL_mixer.
-  *  `libflac` replaced by `dr_flac` component of SDL_mixer.
-  *  `libmpg123` replaced by `dr_mp3` component of SDL_mixer.
-
-  And added `libopus` and `libopusfile` for OPUS audio support.
-* Updated SDL_net library to 2.2.0.
-* Updated libogg and libmodplug libraries to versions bundled with SDL_mixer 2.6.1 (by Dasperal).
-* Updated zlib library to 1.2.12 (by Dasperal).
-* Removed `-debug` and `-debugfile` command line parameters (by Dasperal).
-* Added `-map` alias for `-warp` command lime parameter and extend their syntax with `MAP<x>` which
-  selects level by map number instead of hxvisit number (thanks GreenCake, by Dasperal).
-* Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
-* Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
-  Affected by `-lang <lang>` (by Dasperal).
-* (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
-* Added bash completion and Man pages on Linux (by Dasperal).
-* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
-* Added component-based install when building from sources
-  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-* Updated SDL library to 2.26.1.
-* Fixed renderer freeze after playing about ~30 consecutive hours.
-* Fixed Antivirus false positives (by Dasperal).
-  If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
-* Updated `libsamplerate` to version 0.1.9-2 (by Dasperal).
-* Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
-* Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
-
-### Bug fixes
-
-* Disabled interpolation for instant-raising/lowering sectors (Thanks mikeday0 and OpenRift412).
-
-### Cheat codes
-
-* Reimplemented `VERSION` cheat code (by Dasperal).
-
-### Menu
-
-* Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
-* Keybinding for "Detail level" was separated from "Suicide" and works as intended (by Dasperal).
-* Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
 
 
 ## International Heretic 6.0 (2022-12-31)
