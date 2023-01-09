@@ -1,8 +1,20 @@
 ## International Doom 6.2 (2023-??-??)
 
-### Implemented 1280x800 game resolution
+### Rendering
 
-WIP: @JNechaevsky, Add feature description here
+* Implemented support for "quad resolution" which represents 1280x800 screen resolution. Can be set in Rendering / Rendering Resolution, values are:
+  * Low: classic 320x200
+  * Middle: crispy 640x400
+  * High: new 1280x800
+
+Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and intermission/finale text backgrounds.
+
+### Technical improvements
+* Updated SDL library to 2.26.2.
+
+### Gameplay
+
+* Added support for `-coop_spawns` command line parameter, which will spawn items and enemies from netgame in single player game (thanks AwesomeSphere).
 
 ### Bug fixes
 
@@ -11,18 +23,28 @@ WIP: @JNechaevsky, Add feature description here
 
 ## International Heretic 6.1 (2023-??-??)
 
-### Implemented 1280x800 game resolution
+### Rendering
 
-WIP: @JNechaevsky, Add feature description here
+* Implemented support for "quad resolution" which represents 1280x800 screen resolution. Can be set in Rendering / Rendering Resolution, values are:
+  * Low: classic 320x200
+  * Middle: crispy 640x400
+  * High: new 1280x800
 
-### WIP
+Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and finale text backgrounds.
 
-WIP
+### Technical improvements
+* Updated SDL library to 2.26.2.
+
+### Gameplay
+
+* Added support for `-coop_spawns` command line parameter, which will spawn items and enemies from netgame in single player game (thanks AwesomeSphere).
 
 
-## International Hexen 5.2 (2023-??-??)
+## International Hexen 6.0 (2023-??-??)
 
 Clean installation of the distribution is recommended. You can still use your old config files and saves.
+
+Please note: this version doesn't provide full support for demos and optional 100% original game mechanics.
 
 ### Directory based wad autoload
 
@@ -41,9 +63,14 @@ Loading order:
 3) Associated autoloaded files in unspecified order
 4) Next explicitly specified wad
 
-### Implemented 1280x800 game resolution
+### Rendering
 
-WIP: @JNechaevsky, Add feature description here
+* Implemented support for "quad resolution" which represents 1280x800 screen resolution. Can be set in Rendering / Rendering Resolution, values are:
+  * Low: classic 320x200
+  * Middle: crispy 640x400
+  * High: new 1280x800
+
+Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and finale text backgrounds.
 
 ### Technical improvements
 
@@ -69,7 +96,7 @@ WIP: @JNechaevsky, Add feature description here
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
-* Updated SDL library to 2.26.1.
+* Updated SDL library to 2.26.2.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
   If your antivirus still detects viruses, report it to your antivirus maintainers as false positive.
