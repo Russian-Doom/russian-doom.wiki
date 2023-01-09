@@ -70,7 +70,7 @@ Loading order:
   * Middle: crispy 640x400
   * High: new 1280x800
 
-Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and finale text backgrounds.
+Note: in-game detail toggling no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and finale text backgrounds.
 
 ### Technical improvements
 
