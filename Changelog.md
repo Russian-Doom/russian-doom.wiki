@@ -7,9 +7,11 @@
   * Middle: crispy 640x400
   * High: new 1280x800
 
-Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and intermission/finale text backgrounds.
+  Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level",
+  which toggling detail level of tiled graphics like status bar and intermission/finale text backgrounds.
 
 ### Technical improvements
+
 * Updated SDL library to 2.26.2.
 
 ### Gameplay
@@ -30,10 +32,14 @@ Note: in-game detail toggling by pressing `F5` no longer available and was repla
   * Middle: crispy 640x400
   * High: new 1280x800
 
-Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and finale text backgrounds.
+  Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level",
+  which toggling detail level of tiled graphics like status bar and finale text backgrounds.
 
 ### Technical improvements
+
 * Updated SDL library to 2.26.2.
+* Internal resources now installed to `/usr/(local/)/share/inter-heretic` on Linux.
+* Removed `MAX_MACE_SPOTS` limit (By Dasperal, Thanks theleo_ua).
 
 ### Gameplay
 
@@ -70,7 +76,21 @@ Loading order:
   * Middle: crispy 640x400
   * High: new 1280x800
 
-Note: in-game detail toggling no longer available and was replaced with "Background detail level", which toggling detail level of tiled graphics like status bar and finale text backgrounds.
+  Note: in-game detail toggling by pressing `F5` no longer available and was replaced with "Background detail level",
+  which toggling detail level of tiled graphics like status bar and intermission/finale text backgrounds.
+
+### New screen renderer: OpenGL ES 2.0
+
+Or blitter, or backend, or scaling api, or whatever you prefer, available in the Rendering menu.
+In practice, it is faster than usual Direct 3D and may give more FPS in both common usage and `-timedemo` benchmarking.
+To make sure is it better for your system, you can try to run `-timedemo` benchmark with both renderers
+and see which one is giving more average FPS.
+Example of benchmarking command:
+```
+inter-hexen.exe -timedemo demo1
+```
+
+However, it has a notable limitation on Windows OS – it's not very friendly with screen capturing software.
 
 ### Technical improvements
 
@@ -91,7 +111,7 @@ Note: in-game detail toggling no longer available and was replaced with "Backgro
 * Added `-lang <lang>` command line parameter to force language on startup. Valid values are: `en`, `ru` (by Dasperal).
 * Add `--help` (`-h`, `-help`, `/?`, `-?`) command line parameter which prints out all available command line parameters and their description.
   Affected by `-lang <lang>` (by Dasperal).
-* (!!! TODO: `13d40d4` wasn't done for Hexen !!!) More performance improvements have been made to rendering and drawing functions.
+* More performance improvements have been made to rendering and drawing functions.
 * Added bash completion and Man pages on Linux (by Dasperal).
 * Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
@@ -103,6 +123,7 @@ Note: in-game detail toggling no longer available and was replaced with "Backgro
 * Updated `libsamplerate` to version 0.1.9-2 (by Dasperal).
 * Replaced `libpng` and `zlib` libraries with the `miniz` library (by Dasperal).
 * Removed no longer needed `libgcc_s_dw2-1.dll` from windows distribution (by Dasperal).
+* Internal resources now installed to `/usr/(local/)/share/inter-hexen` on Linux.
 
 ### Bug fixes
 
