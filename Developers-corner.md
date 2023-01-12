@@ -4,6 +4,13 @@
   (SSH: `git@github.com:JNechaevsky/inter-doom.git`)
 * Wiki repository: `https://github.com/JNechaevsky/inter-doom.wiki.git`  
   (SSH: `git@github.com:JNechaevsky/inter-doom.wiki.git`)
+* Arch Linux (AUR) package repositories:
+  * [inter-doom](https://aur.archlinux.org/packages/inter-doom) :
+    `https://aur.archlinux.org/inter-doom.git`  
+    (SSH: `ssh://aur@aur.archlinux.org/inter-doom.git`)
+  * [inter-heretic](https://aur.archlinux.org/packages/inter-heretic) :
+    `https://aur.archlinux.org/inter-heretic.git`  
+    (SSH: `ssh://aur@aur.archlinux.org/inter-heretic.git`)
 
 ### Links to upstream repositories for libraries
 
