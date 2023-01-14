@@ -46,6 +46,7 @@ inter-hexen [options]
 | -nomonsters | Disable monsters | Doom, Heretic, Hexen |
 | -respawn | Monsters respawn after being killed | Doom, Heretic, Hexen |
 | -fast | Monsters move faster | Doom, Heretic, Hexen |
+| -coop_spawns | Single player game with additional spawns as in cooperative netgame | Doom, Heretic |
 | -turbo [\<x\>] | Turbo mode. The player`s speed is multiplied by [x]%%. If unspecified, <x> defaults to 200. Values are rounded up to 10 and down to 400 | Doom |
 | -vanilla | Activate vanilla gameplay mode. All optional enhancements will be disabled without modifying configuration files | Doom, Heretic, Hexen |
 | -beta | Emulate Press Beta Doom version | Doom |
