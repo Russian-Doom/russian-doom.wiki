@@ -142,7 +142,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 
 ### Gameplay
 
-* Added "Assembled Weapon Widget" feature, which will show fourth weapon pieces in transparent status bar. Available in Gameplay / Status Bar section.
+* Added "Assembled Weapon Widget" feature, which will show fourth weapon pieces in transparent status bar. Available in Gameplay / Status Bar section (thanks @WhiteMagicRaven).
 
 
 ## International Doom 6.1 (2022-12-31)
