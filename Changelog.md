@@ -1,4 +1,4 @@
-## International Doom 6.2 (2023-??-??)
+## International Doom 6.2 (2023-01-15)
 
 ### Rendering
 
@@ -23,7 +23,7 @@
 * Fixed floating powerups hopping for 1st tic at level or save game loading.
 
 
-## International Heretic 6.1 (2023-??-??)
+## International Heretic 6.1 (2023-01-15)
 
 ### Rendering
 
@@ -46,7 +46,7 @@
 * Added support for `-coop_spawns` command line parameter, which will spawn items and enemies from netgame in single player game (thanks AwesomeSphere).
 
 
-## International Hexen 6.0 (2023-??-??)
+## International Hexen 6.0 (2023-01-15)
 
 Clean installation of the distribution is recommended. You can still use your old config files and saves.
 
@@ -139,6 +139,10 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Added the "Skip artefact on 'use' while running" option in the "Controls" menu replacing removed `-artiskip` command line parameter (by Dasperal).
 * Keybinding for "Detail level" was separated from "Suicide" and works as intended (by Dasperal).
 * Added back "Sampling frequency" menu item in the "Sound system" menu (by Dasperal).
+
+### Gameplay
+
+* Added "Assembled Weapon Widget" feature, which will show fourth weapon pieces in transparent status bar. Available in Gameplay / Status Bar section.
 
 
 ## International Doom 6.1 (2022-12-31)
