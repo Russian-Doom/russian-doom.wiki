@@ -1,4 +1,4 @@
-## International Doom 6.2.1,  Heretic 6.1.1, Hexen 6.0.1 (2023-01-XX)
+## International Doom 6.2.1,  Heretic 6.1.1, Hexen 6.0.1 (2023-01-17)
 
 * Fixed broken color translation indexes, causing colored blood and menu sliders using wrong colors (by @Dasperal, thanks @Meerschweinmann).
 
