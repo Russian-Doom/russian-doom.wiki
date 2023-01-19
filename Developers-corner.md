@@ -11,6 +11,15 @@
   * [inter-heretic](https://aur.archlinux.org/packages/inter-heretic) :
     `https://aur.archlinux.org/inter-heretic.git`  
     (SSH: `ssh://aur@aur.archlinux.org/inter-heretic.git`)
+  * [inter-hexen](https://aur.archlinux.org/packages/inter-hexen) :
+    `https://aur.archlinux.org/inter-hexen.git`  
+    (SSH: `ssh://aur@aur.archlinux.org/inter-hexen.git`)
+  * Dev builds: 
+    [inter-doom-git](https://aur.archlinux.org/packages/inter-doom-git),
+    [inter-heretic-git](https://aur.archlinux.org/packages/inter-heretic-git),
+    [inter-hexen-git](https://aur.archlinux.org/packages/inter-hexen-git) :  
+    `https://aur.archlinux.org/inter-doom-git.git`  
+    (SSH: `ssh://aur@aur.archlinux.org/inter-doom-git.git`)
 
 ### Links to upstream repositories for libraries
 

@@ -22,5 +22,10 @@ For other distributions, you can build International Heretic from source code by
 
 ### International Hexen
 
-You can build International Hexen from source code by following the instructions in
+You can get International Hexen on your Linux distribution by using one of the following commands:
+
+* [Arch Linux (AUR)](https://aur.archlinux.org/packages/inter-hexen):
+  `yay -S inter-hexen`
+
+For other distributions, you can build International Hexen from source code by following the instructions in
 [COMPILING.md](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md#building-international-doom-on-linux)
