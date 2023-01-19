@@ -31,8 +31,8 @@ This project contains maximum possible Russian translation of the following game
 * Hexen
 * Hexen: Deathkings of the Dark Citadel
 
-Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 display resolution, improved game palettes,
-removed limits and offers many optional aesthetic game enhancements.
+Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 and 1280x800 rendering resolutions,
+improved game palettes, removed limits and offers many optional aesthetic game enhancements.
 
 <a name="1"></a><sup>[1](#1)</sup> Translation and restoration.
 No need to download anything, Beta is available "from the box" with command line parameter: `inter-doom -beta`  
