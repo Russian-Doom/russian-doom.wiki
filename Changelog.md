@@ -2,6 +2,7 @@
 
 * Fixed broken color translation indexes, causing colored blood and menu sliders using wrong colors (by @Dasperal, thanks @Meerschweinmann).
 
+
 ## International Doom 6.2 (2023-01-15)
 
 ### Rendering
