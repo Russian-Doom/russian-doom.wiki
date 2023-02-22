@@ -1,3 +1,45 @@
+## International Doom 6.3 (2023-??-??)
+
+### Technical improvements
+
+* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
+* Updated `SDL2` library to version 2.26.3 (by Dasperal).
+* Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+
+### Bug fixes
+
+* Fixed bug with inability to load savegame while netdemo is playing (thanks Blue Phoenix).
+* Fixed bug with no monsters spawns when starting a single-player game after netdemo playback (thanks Blue Phoenix).
+
+
+## International Heretic 6.2 (2023-??-??)
+
+### Technical improvements
+
+* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
+* Updated `SDL2` library to version 2.26.3 (by Dasperal).
+* Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+
+### Bug fixes
+
+* Fixed "Look forward" button not working properly while recording a demo (by Dasperal).
+* Fixed bug with vertical look not working on gamepad (by Dasperal, thanks PatrykIBM).
+* Fixed bug with minimal vertical movement of the mouse doesn't affect vertical look (by Dasperal, thanks Hanomamoru).
+
+
+## International Hexen 6.1 (2023-??-??)
+
+### Technical improvements
+
+* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
+* Updated `SDL2` library to version 2.26.3 (by Dasperal).
+* Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+
+### Bug fixes
+
+* Fixed bug with polyobjects doors spinning wildly with uncapped framerate (by mikeday0).
+
+
 ## International Doom 6.2.1,  Heretic 6.1.1, Hexen 6.0.1 (2023-01-17)
 
 * Fixed broken color translation indexes, causing colored blood and menu sliders using wrong colors (by @Dasperal, thanks @Meerschweinmann).
