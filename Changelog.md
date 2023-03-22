@@ -25,6 +25,7 @@
 * Fixed "Look forward" button not working properly while recording a demo (by Dasperal).
 * Fixed bug with vertical look not working on gamepad (by Dasperal, thanks PatrykIBM).
 * Fixed bug with minimal vertical movement of the mouse doesn't affect vertical look (by Dasperal, thanks Hanomamoru).
+* Fixed typo in Level select menu, "Посоъ ада" -> "Посох ада" (by Dasperal, thanks Lord Taurus).
 
 
 ## International Hexen 6.1 (2023-??-??)
