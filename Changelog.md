@@ -3,22 +3,27 @@
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.3 (by Dasperal).
+* Updated `SDL2` library to version 2.26.4 (by Dasperal).
 * Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+* Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
 
 ### Bug fixes
 
 * Fixed bug with inability to load savegame while netdemo is playing (thanks Blue Phoenix).
 * Fixed bug with no monsters spawns when starting a single-player game after netdemo playback (thanks Blue Phoenix).
 
+### Gameplay
+
+* Visible sectors with secrets now optionally highlighted in automap. Can be disabled in Display/Automap menu.
 
 ## International Heretic 6.2 (2023-??-??)
 
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.3 (by Dasperal).
+* Updated `SDL2` library to version 2.26.4 (by Dasperal).
 * Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+* Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
 
 ### Bug fixes
 
@@ -33,8 +38,9 @@
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.3 (by Dasperal).
+* Updated `SDL2` library to version 2.26.4 (by Dasperal).
 * Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+* Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
 
 ### Bug fixes
 
