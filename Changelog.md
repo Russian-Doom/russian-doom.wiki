@@ -6,6 +6,7 @@
 * Updated `SDL2` library to version 2.26.4 (by Dasperal).
 * Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
 * Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
+* Improved console output prints and fixed broken non-Latin character appearance (with Dasperal).
 
 ### Bug fixes
 
@@ -24,6 +25,7 @@
 * Updated `SDL2` library to version 2.26.4 (by Dasperal).
 * Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
 * Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
+* Improved console output prints and fixed broken non-Latin character appearance (with Dasperal).
 
 ### Bug fixes
 
@@ -41,6 +43,7 @@
 * Updated `SDL2` library to version 2.26.4 (by Dasperal).
 * Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
 * Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
+* Improved console output prints and fixed broken non-Latin character appearance (with Dasperal).
 
 ### Bug fixes
 
