@@ -3,29 +3,33 @@
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.4 (by Dasperal).
+* Updated `SDL2` library to version 2.26.4.
 * Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
-* Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
-* Improved console output prints and fixed broken non-Latin character appearance (with Dasperal).
+* Added support for drag-n-drop of iwad/pwad/deh/bex files and demo lumps into executable.
+* Improved console output prints.
+* Fixed broken unicode characters in console output (by Dasperal).
 
 ### Bug fixes
 
 * Fixed bug with inability to load savegame while netdemo is playing (thanks Blue Phoenix).
 * Fixed bug with no monsters spawns when starting a single-player game after netdemo playback (thanks Blue Phoenix).
+* Fixed status bar blinking when using menu shading.
 
 ### Gameplay
 
-* Visible sectors with secrets now optionally highlighted in automap. Can be disabled in Display/Automap menu.
+* Visible sectors with secrets now optionally highlighted in automap. Can be disabled in "Display" > "automap and statistics..." menu.
+
 
 ## International Heretic 6.2 (2023-??-??)
 
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.4 (by Dasperal).
-* Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
-* Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
-* Improved console output prints and fixed broken non-Latin character appearance (with Dasperal).
+* Updated `SDL2` library to version 2.26.4.
+* Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+* Added support for drag-n-drop of iwad/pwad/deh/bex files and demo lumps into executable.
+* Improved console output prints.
+* Fixed broken unicode characters in console output (by Dasperal).
 
 ### Bug fixes
 
@@ -34,16 +38,21 @@
 * Fixed bug with minimal vertical movement of the mouse doesn't affect vertical look (by Dasperal, thanks Hanomamoru).
 * Fixed typo in Level select menu, "Посоъ ада" -> "Посох ада" (by Dasperal, thanks Lord Taurus).
 
+### Gameplay
+
+* Visible sectors with secrets now optionally highlighted in automap. Can be disabled in "Display" > "automap and statistics..." menu.
+
 
 ## International Hexen 6.1 (2023-??-??)
 
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.4 (by Dasperal).
-* Update `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
-* Added support for drag-n-drop of iwad/pwad/deh/bex files into executable.
-* Improved console output prints and fixed broken non-Latin character appearance (with Dasperal).
+* Updated `SDL2` library to version 2.26.4.
+* Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
+* Added support for drag-n-drop of iwad/pwad/deh/bex files and demo lumps into executable.
+* Improved console output prints.
+* Fixed broken unicode characters in console output (by Dasperal).
 
 ### Bug fixes
 
@@ -170,7 +179,6 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
   Affected by `-lang <lang>` (by Dasperal).
 * More performance improvements have been made to rendering and drawing functions.
 * Added bash completion and Man pages on Linux (by Dasperal).
-* Binaries on Linux now installed to `game` instead of `bin` (by Dasperal).
 * Added component-based install when building from sources
   (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
 * Updated SDL library to 2.26.2.
