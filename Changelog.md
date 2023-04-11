@@ -2,34 +2,41 @@
 
 ### Technical improvements
 
-* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.4.
+* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal).
+* Updated `SDL2` library to version 2.26.5 (by Dasperal).
 * Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
 * Added support for drag-n-drop of iwad/pwad/deh/bex files and demo lumps into executable.
 * Improved console output prints.
 * Fixed broken unicode characters in console output (by Dasperal).
+* Changes in settings are now saved even if the game was closed with error.
 
 ### Bug fixes
 
 * Fixed bug with inability to load savegame while netdemo is playing (thanks Blue Phoenix).
 * Fixed bug with no monsters spawns when starting a single-player game after netdemo playback (thanks Blue Phoenix).
-* Fixed status bar blinking when using menu shading.
+* Fixed status bar blinking while demo playback when using Menu shading.
+* Fixed window position reset after toggling fullscreen mode.
 
 ### Gameplay
 
 * Visible sectors with secrets now optionally highlighted in automap. Can be disabled in "Display" > "automap and statistics..." menu.
+
+### Automap
+
+* Improved coloring of objects displayed in IDDT cheat mode.
 
 
 ## International Heretic 6.2 (2023-??-??)
 
 ### Technical improvements
 
-* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.4.
+* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal).
+* Updated `SDL2` library to version 2.26.5 (by Dasperal).
 * Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
 * Added support for drag-n-drop of iwad/pwad/deh/bex files and demo lumps into executable.
 * Improved console output prints.
 * Fixed broken unicode characters in console output (by Dasperal).
+* Changes in settings are now saved even if the game was closed with error.
 
 ### Bug fixes
 
@@ -37,6 +44,7 @@
 * Fixed bug with vertical look not working on gamepad (by Dasperal, thanks PatrykIBM).
 * Fixed bug with minimal vertical movement of the mouse doesn't affect vertical look (by Dasperal, thanks Hanomamoru).
 * Fixed typo in Level select menu, "Посоъ ада" -> "Посох ада" (by Dasperal, thanks Lord Taurus).
+* Fixed window position reset after toggling fullscreen mode.
 
 ### Gameplay
 
@@ -47,16 +55,18 @@
 
 ### Technical improvements
 
-* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal)
-* Updated `SDL2` library to version 2.26.4.
+* Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal).
+* Updated `SDL2` library to version 2.26.5 (by Dasperal).
 * Updated `SDL2_mixer`, `libmodplug`, `libogg`, `libopus`, `libopusfile` libraries to version 2.6.3 (by Dasperal).
 * Added support for drag-n-drop of iwad/pwad/deh/bex files and demo lumps into executable.
 * Improved console output prints.
 * Fixed broken unicode characters in console output (by Dasperal).
+* Changes in settings are now saved even if the game was closed with error.
 
 ### Bug fixes
 
 * Fixed bug with polyobjects doors spinning wildly with uncapped framerate (by mikeday0).
+* Fixed window position reset after toggling fullscreen mode.
 
 
 ## International Doom 6.2.1,  Heretic 6.1.1, Hexen 6.0.1 (2023-01-17)
