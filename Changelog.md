@@ -24,6 +24,11 @@
 ### Automap
 
 * Improved coloring of objects displayed in IDDT cheat mode.
+* Wall colors of secret sectors are now palette-independent.
+
+### Menu
+
+* Added "Show last message" feature and key binding (by Dasperal).
 
 
 ## International Heretic 6.2 (2023-??-??)
@@ -50,6 +55,10 @@
 
 * Visible sectors with secrets now optionally highlighted in automap. Can be disabled in "Display" > "automap and statistics..." menu.
 
+### Menu
+
+* Added "Show last message" feature and key binding (by Dasperal).
+
 
 ## International Hexen 6.1 (2023-??-??)
 
@@ -62,11 +71,29 @@
 * Improved console output prints.
 * Fixed broken unicode characters in console output (by Dasperal).
 * Changes in settings are now saved even if the game was closed with error.
+* Added support for cumulative `SNDINFO` lumps (by Dasperal).
+  Fixes Korax voiceover not working when russian lanruage was selected in wads, that modify `SNDINFO` lump.
 
 ### Bug fixes
 
 * Fixed bug with polyobjects doors spinning wildly with uncapped framerate (by mikeday0).
 * Fixed window position reset after toggling fullscreen mode.
+* Fixed bug with armor icons on automap screen was drawn incorrectly in "quad resolution" for some values of armor (by Dasperal).
+
+### Graphics
+
+* Restored original's transparency of fullscreen inventory bar and armor icons on automap (by Dasperal).
+
+### Gameplay
+
+* The "Hmmm" sound is now played when the player activates a puzzle line without the required puzzle item (by Dasperal).
+* Added ability to use puzzle items on things (like Yorick's statue) by pressing the "Use" key (by Dasperal).
+  Not available in: demo record / playback, multiplayer game, `-vanilla` mode.
+* 6th skill level no longer conflicts with ACS in wads, being defined as the 5th (by Dasperal).
+
+### Menu
+
+* Added "Show last message" feature and key binding (by Dasperal).
 
 
 ## International Doom 6.2.1,  Heretic 6.1.1, Hexen 6.0.1 (2023-01-17)
