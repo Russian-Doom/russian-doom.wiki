@@ -9,6 +9,7 @@
 * Improved console output prints.
 * Fixed broken unicode characters in console output (by Dasperal).
 * Changes in settings are now saved even if the game was closed with error.
+* Added support for compressed ZDBSP nodes (by Dasperal).
 
 ### Bug fixes
 
@@ -42,6 +43,7 @@
 * Improved console output prints.
 * Fixed broken unicode characters in console output (by Dasperal).
 * Changes in settings are now saved even if the game was closed with error.
+* Added support for compressed ZDBSP nodes (by Dasperal).
 
 ### Bug fixes
 
@@ -73,6 +75,7 @@
 * Changes in settings are now saved even if the game was closed with error.
 * Added support for cumulative `SNDINFO` lumps (by Dasperal).
   Fixes Korax voiceover not working when russian lanruage was selected in wads, that modify `SNDINFO` lump.
+* Added support for DeePBSP, ZDBSP and compressed ZDBSP nodes.
 
 ### Bug fixes
 
