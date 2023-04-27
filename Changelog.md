@@ -10,6 +10,8 @@
 * Fixed broken unicode characters in console output (by Dasperal).
 * Changes in settings are now saved even if the game was closed with error.
 * Added support for compressed ZDBSP nodes (by Dasperal).
+* Fixed audio stutters on Windows Vista (by Dasperal). For quick fix on older versions, see
+  [#439](https://github.com/JNechaevsky/inter-doom/issues/439#issuecomment-1519145302).
 
 ### Bug fixes
 
@@ -17,6 +19,7 @@
 * Fixed bug with no monsters spawns when starting a single-player game after netdemo playback (thanks Blue Phoenix).
 * Fixed status bar blinking while demo playback when using Menu shading.
 * Fixed window position reset after toggling fullscreen mode.
+* Fixed frags counter jumping after one of the players left the game.
 
 ### Gameplay
 
@@ -34,6 +37,8 @@
 
 ## International Heretic 6.2 (2023-??-??)
 
+Savegames may become incompatible with older versions of International Heretic and DOS Heretic.
+
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal).
@@ -44,6 +49,9 @@
 * Fixed broken unicode characters in console output (by Dasperal).
 * Changes in settings are now saved even if the game was closed with error.
 * Added support for compressed ZDBSP nodes (by Dasperal).
+* Fixed audio stutters on Windows Vista (by Dasperal). For quick fix on older versions, see
+  [#439](https://github.com/JNechaevsky/inter-doom/issues/439#issuecomment-1519145302).
+* Seeker missile targets now stored in savegames (by Dasperal).
 
 ### Bug fixes
 
@@ -64,6 +72,8 @@
 
 ## International Hexen 6.1 (2023-??-??)
 
+Savegames may become incompatible with older versions of International Hexen and DOS Hexen.
+
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal).
@@ -76,12 +86,15 @@
 * Added support for cumulative `SNDINFO` lumps (by Dasperal).
   Fixes Korax voiceover not working when russian lanruage was selected in wads, that modify `SNDINFO` lump.
 * Added support for DeePBSP, ZDBSP and compressed ZDBSP nodes.
+* Fixed audio stutters on Windows Vista (by Dasperal). For quick fix on older versions, see
+  [#439](https://github.com/JNechaevsky/inter-doom/issues/439#issuecomment-1519145302).
 
 ### Bug fixes
 
 * Fixed bug with polyobjects doors spinning wildly with uncapped framerate (by mikeday0).
 * Fixed window position reset after toggling fullscreen mode.
 * Fixed bug with armor icons on automap screen was drawn incorrectly in "quad resolution" for some values of armor (by Dasperal).
+* Fixes possible crashes when loading savegame created in a particular situations (e.g. while Korax spirits flying) (by Dasperal).
 
 ### Graphics
 
