@@ -37,8 +37,6 @@
 
 ## International Heretic 6.2 (2023-??-??)
 
-Savegames may become incompatible with older versions of International Heretic and DOS Heretic.
-
 ### Technical improvements
 
 * Updated `miniz` library to version 3.2.0 (3.0.2) (by Dasperal).
@@ -71,8 +69,6 @@ Savegames may become incompatible with older versions of International Heretic a
 
 
 ## International Hexen 6.1 (2023-??-??)
-
-Savegames may become incompatible with older versions of International Hexen and DOS Hexen.
 
 ### Technical improvements
 
