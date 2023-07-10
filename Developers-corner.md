@@ -1,9 +1,9 @@
-### Repositories related to International Doom
+### Repositories related to Russian Doom
 
-* Source code repository: https://github.com/JNechaevsky/inter-doom  
-  (SSH: `git@github.com:JNechaevsky/inter-doom.git`)
-* Wiki repository: `https://github.com/JNechaevsky/inter-doom.wiki.git`  
-  (SSH: `git@github.com:JNechaevsky/inter-doom.wiki.git`)
+* Source code repository: https://github.com/Russian-Doom/russian-doom 
+  (SSH: `git@github.com:Russian-Doom/russian-doom.git`)
+* Wiki repository: `https://github.com/Russian-Doom/russian-doom.wiki.git`  
+  (SSH: `git@github.com:Russian-Doom/russian-doom.wiki.git`)
 * Arch Linux (AUR) package repositories:
   * [inter-doom](https://aur.archlinux.org/packages/inter-doom) :
     `https://aur.archlinux.org/inter-doom.git`  

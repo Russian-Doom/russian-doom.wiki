@@ -1,6 +1,6 @@
 ## 1. About
 
-This project contains maximum possible Russian translation of the following games:
+This project contains the maximum possible Russian translation of the following games:
 
 **Doom**
 
@@ -135,7 +135,7 @@ Loading order:
 
 ## 3. Command line parameters
 
-The list of all supported command line parameters can be found on the [CLI page](https://github.com/JNechaevsky/inter-doom/wiki/CLI).
+The list of all supported command line parameters can be found on the [CLI page](https://github.com/Russian-Doom/russian-doom/wiki/CLI).
 
 The most interesting once are:
 
