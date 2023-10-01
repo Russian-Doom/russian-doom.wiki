@@ -15,6 +15,7 @@ before it was abandoned with the release of International Doom 7.0.
 * Changes in settings are now saved even if the game was closed with error (by JNechaevsky).
 * Fixed audio stutters on Windows Vista (by Dasperal). For quick fix on older versions, see
   [#439](https://github.com/Russian-Doom/russian-doom/issues/439#issuecomment-1519145302).
+* Added automatic generation of autoload subdirectories for IWads (by Dasperal).
 
 #### Doom
 
@@ -34,6 +35,7 @@ before it was abandoned with the release of International Doom 7.0.
 ### Bug fixes
 
 * Fixed window position reset after toggling fullscreen mode (by JNechaevsky).
+* Fixed display of utf-8 text in console on old Windows OSes (by Dasperal).
 
 #### Doom
 
@@ -84,6 +86,7 @@ before it was abandoned with the release of International Doom 7.0.
 ### Menu
 
 * Added "Show last message" feature and key binding (by Dasperal).
+* Renamed values for "Fake Contrast" option from "on"/"off" to "original"/"off" (thanks OpenRift).
 
 
 ## International Doom 6.2.1,  Heretic 6.1.1, Hexen 6.0.1 (2023-01-17)
