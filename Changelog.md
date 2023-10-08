@@ -2,6 +2,15 @@
 
 This release contains changes made to this code base
 before it was abandoned with the release of International Doom 7.0.
+I decided to roll back to the project's original name - Russian Doom,
+because it is a continuation of the original codebase and, unlike the new releases of International Doom,
+continues to support the translation of Doom, Heretic and Hexen games to Russian language.
+
+Starting with this release, ports of all three games will be updated simultaneously and distributed in a single package.  
+Config files from previous versions of International Doom (before 7.0) will be automatically converted to configs for Russian Doom.
+If this did not happen, you can rename the `inter-*.ini` to `russian-*.ini` files by yourself and
+replace the files created by Russian Doom with them. The savegames are also compatible,
+but you will need to move them to a new location by yourself anyway.
 
 
 ### Technical improvements
