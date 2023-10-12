@@ -219,7 +219,7 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * More performance improvements have been made to rendering and drawing functions.
 * Added bash completion and Man pages on Linux (by Dasperal).
 * Added component-based install when building from sources
-  (See [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (by Dasperal).
+  (See [CCOMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/master/COMPILING.md)) (by Dasperal).
 * Updated SDL library to 2.26.2.
 * Fixed renderer freeze after playing about ~30 consecutive hours.
 * Fixed Antivirus false positives (by Dasperal).
@@ -249,4 +249,4 @@ However, it has a notable limitation on Windows OS – it's not very friendly wi
 * Added "Assembled Weapon Widget" feature, which will show fourth weapon pieces in a transparent status bar.
   Available in the Gameplay / Status Bar section (thanks @WhiteMagicRaven).
 
-[**Previous versions**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(previous-versions))
+[**Previous versions**](https://github.com/Russian-Doom/russian-doom/wiki/Changelog-(previous-versions))

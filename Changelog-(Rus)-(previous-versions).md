@@ -1,4 +1,4 @@
-[**Текущие версии**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus))
+[**Текущие версии**](https://github.com/Russian-Doom/russian-doom/wiki/Changelog-(Rus))
 
 ## International Doom 6.1 (2022-12-31)
 
@@ -151,7 +151,7 @@ inter-heretic.exe -timedemo demo1
 * Добавлено автодополнение параметров командной строки в bash и страницы Man для Linux (Спасибо Dasperal).
 * Исполняемые файлы на Linux теперь устанавливаются в `game` вместо `bin` (Спасибо Dasperal).
 * Добавлена возможность установки отдельных компонентов при сборке из исходников
-  (Смотри [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (Спасибо Dasperal).
+  (Смотри [CCOMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/master/COMPILING.md)) (Спасибо Dasperal).
 * Обновлена библиотека SDL до версии 2.26.1.
 * Исправлено зависание рендера после ~30 часов непрерывной игры.
 * Исправлены ложные срабатывания антивируса (Спасибо Dasperal).
@@ -325,7 +325,7 @@ inter-doom.exe -timedemo demo1
 * Добавлено автодополнение параметров командной строки в bash и страницы Man для Linux (Спасибо Dasperal).
 * Исполняемые файлы на Linux теперь устанавливаются в `game` вместо `bin` (Спасибо Dasperal).
 * Добавлена возможность установки отдельных компонентов при сборке из исходников
-  (Смотри [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (Спасибо Dasperal).
+  (Смотри [CCOMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/master/COMPILING.md)) (Спасибо Dasperal).
 * Добавлен параметр командной строки `-complevel <0-4>`.
 
 **Исправления ошибок**
@@ -616,7 +616,7 @@ inter-doom.exe -timedemo demo1
 **Технические улучшения**
 
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
-  см. [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/heretic-5.1/COMPILING.md#step-21-building-with-cmake-1).
+  см. [COMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/heretic-5.1/COMPILING.md#step-21-building-with-cmake-1).
 * Убран графический экран загрузки игры.
 * Исправлена невозможность звучания MIDI и GUS в том случае, если путь к папке с портом содержит пробелы.
   Данная проблема осталась на Linux дистрибутивах с устаревшей библиотекой SDL_Mixer.
@@ -734,7 +734,7 @@ inter-doom.exe -timedemo demo1
 * Добавлена возможность автоматической загрузки до 4 PWAD-файлов в конфигурационном файле.
 * Исправлены отсутствующие строки при подборе предметов и возможный краш при запуске игры с параметром `-playdemo`.
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
-  см. [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/hexen-5.0/COMPILING.md#step-21-building-with-cmake-1).
+  см. [COMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/hexen-5.0/COMPILING.md#step-21-building-with-cmake-1).
 * Программа Midiproc более не требуется для проигрывания MIDI и цифровой музыки (спасибо Roman Formin).
 * Исправлена невозможность звучания MIDI и GUS в том случае, если путь к папке с портом содержит пробелы.
   Данная проблема осталась на Linux дистрибутивах с устаревшей библиотекой SDL_Mixer.
@@ -822,7 +822,7 @@ inter-doom.exe -timedemo demo1
 ## Русский Doom 5.1 (2021-12-26)
 
 * **Для пользователей Linux:** Опция Cmake для сборки портативной версии изменилась,
-  см. [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1).
+  см. [COMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/5.1/COMPILING.md#step-21-building-with-cmake-1).
 * Программа Midiproc более не требуется для проигрывания MIDI и цифровой музыки (спасибо Роман Фомин).
 * Переключение на программную обработку кадров более недоступно в меню реднеринга,
   однако порт автоматически переключится в режим "Software" при невозможности инициализации графического процессора.
@@ -894,7 +894,7 @@ inter-doom.exe -timedemo demo1
 **Улучшения**
 
 * **Для пользователей Linux:** Правила установки изменились,
-  смотри [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
+  смотри [COMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
 * Объединено меню биндинга клавиатуры и мыши, добавлена возможность назначения нескольких клавиш и назначения кнопок геймпада (Dasperal).
 * Линии карты стали перерисовываться значительно плавнее.
 * Увеличена скорость приближения/отдаления и прокрутки карты.
@@ -937,7 +937,7 @@ inter-doom.exe -timedemo demo1
 **Улучшения**
 
 * **Для пользователей Linux:** Правила установки изменились,
-  смотри [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
+  смотри [COMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/heretic-5.0/COMPILING.md#step-3-installing-russian-doom-1) для большей информации.
 * В игру возвращён режим низкой детализации. Доступен по нажатию `F5` или в меню настройки экрана.
 * Значительно улучшено меню настроек.
 * Реализовано меню биндинга клавиш управления (Dasperal).
@@ -1024,7 +1024,7 @@ autoload_retail_pwad4         ""
 * Исправлен неприятный баг с мусорными данными в объектах приводивших к крашу игры (Заметно на MAP10 и некоторых других).
   Спасибо **Anton**, **Ilko** и **Civvie 11** за обнаружение, а также спасибо **Dasperal** за правильное исправление!
 * **Для пользователей Linux:** Правила установки изменились,
-  смотри [COMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1).
+  смотри [COMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/hexen-4.2/COMPILING.md#step-3-installing-russian-doom-1).
 * Обновлена программа Midiproc и добавлена поддержка трекерной музыки (когда выбрана "Midi/Mp3/Ogg/Flac/Tracker" музыка).
 * Остатки текста от главного меню и меню выбора уровня сложности будут правильно очищаться из статус-бара.
 * Соотношение сторон по умолчанию изменено на 16:9.

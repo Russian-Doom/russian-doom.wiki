@@ -223,7 +223,7 @@ inter-hexen.exe -timedemo demo1
 * Были сделаны существенные улучшения производительности механизма загрузки уровней и функций рендера.
 * Добавлено автодополнение параметров командной строки в bash и страницы Man для Linux (Спасибо Dasperal).
 * Добавлена возможность установки отдельных компонентов при сборке из исходников
-  (Смотри [CCOMPILING.MD](https://github.com/JNechaevsky/inter-doom/blob/master/COMPILING.md)) (Спасибо Dasperal).
+  (Смотри [CCOMPILING.MD](https://github.com/Russian-Doom/russian-doom/blob/master/COMPILING.md)) (Спасибо Dasperal).
 * Обновлена библиотека SDL до версии 2.26.2.
 * Исправлено зависание рендера после ~30 часов непрерывной игры.
 * Исправлены ложные срабатывания антивируса (Спасибо Dasperal).
@@ -252,4 +252,4 @@ inter-hexen.exe -timedemo demo1
 
 * В раздел "Геймплей / Статус-бар" добавлен пункт "Виджет собранного оружия", который отображает части 4-го оружия при прозрачном статус-баре (спасибо @WhiteMagicRaven).
 
-[**Предыдущие версии**](https://github.com/JNechaevsky/inter-doom/wiki/Changelog-(Rus)-(previous-versions))
+[**Предыдущие версии**](https://github.com/Russian-Doom/russian-doom/wiki/Changelog-(Rus)-(previous-versions))
