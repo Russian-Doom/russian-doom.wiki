@@ -97,5 +97,5 @@
 * Переименованы значения для опции "Имитация контрастности" с "вкл"/"выкл" на "оригинальная"/"выкл" (Спасибо OpenRift).
 
 
-[**Старые версии ID**](ru-ID-Legacy-changelog.md)
-[**Старые версии RD**](ru-RD-Legacy-changelog.md)
+[**Старые версии ID**](ru-ID-Legacy-changelog)
+[**Старые версии RD**](ru-RD-Legacy-changelog)

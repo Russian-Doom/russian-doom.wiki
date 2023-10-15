@@ -1,5 +1,5 @@
-[**Современные версии RD**](ru-Changelog.md)  
-[**Старые версии ID**](ru-ID-Legacy-changelog.md)
+[**Современные версии RD**](ru-Changelog)  
+[**Старые версии ID**](ru-ID-Legacy-changelog)
 
 
 ## Русский Doom 5.1 (2021-12-26)

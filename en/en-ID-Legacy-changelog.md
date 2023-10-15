@@ -1,4 +1,4 @@
-[**Modern RD versions**](en-Changelog.md)
+[**Modern RD versions**](en-Changelog)
 
 
 ## International Doom 6.2.1, Heretic 6.1.1, Hexen 6.0.1 (2023-01-17)
@@ -956,4 +956,4 @@ This is a new major version with significantly improved port functions, performa
 * Implemented background opacity in automap overlay mode feature.
 
 
-[**Legacy RD versions**](en-RD-Legacy-changelog.md)
+[**Legacy RD versions**](en-RD-Legacy-changelog)
