@@ -11,7 +11,7 @@ Those packages are built on GitHub servers.
 If GitHub servers get infected, you will probably know about that from news media.
 
 If you are still concerned, you can build Russian Doom from source code, see
-[COMPILING.ms](https://github.com/Russian-Doom/russian-doom/blob/master/COMPILING.md#building-international-doom-on-windows).
+[COMPILING.ms](https://github.com/Russian-Doom/russian-doom/blob/master/COMPILING.md#building-russian-doom-on-windows).
 
 ### Why can't you just fix this problem?
 
