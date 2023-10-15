@@ -1,5 +1,27 @@
 ## Command line interface
 
+The most interesting once are:
+
+`-vanilla`
+
+Similarly to the DOS version, this will disable all optional enhancements, making the game feeling more original-like.
+This parameter does not affect the config file.  
+**Note**: this mode will not bring back any vanilla-specific bugs.
+
+`-beta`
+
+Start Doom Press Beta emulation.
+
+`-jaguar`
+
+Start Doom for Atari Jaguar emulation.
+
+`-complevel <n>`
+
+Toggles various bug fixes and enhanced features for maximum compatibility with other (related) Doom source ports.
+Valid values are: `0` - Doom v1.2, `1` - Doom v1.666, `2` - Doom v1.9, `3` - Ultimate Doom, `4` - Final Doom
+
+
 ### Usage
 
 ```shell
