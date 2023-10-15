@@ -1,5 +1,3 @@
-# Acknowledgments
-
 Project's author would like to thank everyone for code, technical, linguistic, informative, moral and spiritual support:
 
 **[Chocolate Doom](https://www.chocolate-doom.org) source port collective**

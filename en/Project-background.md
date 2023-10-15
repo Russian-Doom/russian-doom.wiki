@@ -1,5 +1,3 @@
-# Project background
-
 My first translation attempt was in 2001. Back then, I was a teen without much
 knowledge, and the overall quality of translation of original DOS executable was not very good.
 But I with my colleague Sergey "Disctrich" Ivanov, were the first who figured out how to do this.

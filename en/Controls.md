@@ -1,5 +1,3 @@
-# Keybindings and Controller support
-
 All keybindings can be configured in the "Customize controls" menu.
 Any function can be bind to any keyboard key, any mouse button or any Controller button.
 A function can be bind to multiple keys, but one key can be bing to only one function, except some functions that don't overlap in gameplay.
@@ -13,6 +11,8 @@ Some new default bindings:
  O .......... toggle automap overlay mode
  R .......... toggle automap rotation mode
 ```
+
+## Controller support
 
 Controller support is implemented using SDL Controller API and relies on Xbox gamepad-like bindings of the controller's buttons.
 If SDL does not support your controller, you can use [SDL2 Gamepad Tool](https://generalarcade.com/gamepadtool/)

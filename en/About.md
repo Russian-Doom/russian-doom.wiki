@@ -1,5 +1,3 @@
-# About
-
 This project contains the maximum possible Russian translation of the following games:
 
 **Doom**

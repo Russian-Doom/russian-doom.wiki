@@ -1,6 +1,4 @@
-# Install and startup
-
-**Minimal system requirements:**
+### Minimal system requirements
 
 * OS:
 	* Microsoft Windows XP / Vista / 7 / 8.1 / 10 / 11 (32 or 64 bit editions)
@@ -11,7 +9,7 @@
 * RAM: 256 MB or more
 * Free disk space: 64 MB or more
 
-**IWAD required to run games:**
+### IWAD required to run games
 ```
 Doom Shareware ................................ DOOM1.WAD
 Doom / Ultimate DOOM .......................... DOOM.WAD
@@ -37,11 +35,11 @@ Since these games may not be classificated as "Abandonware", they may be purchas
 * Steam: http://store.steampowered.com
 * GOG.com: https://www.gog.com
 
-**Where to place IWADs?**
+### Where to place IWADs?
 
 IWADs is necessary to be placed in root folder with executable files.
 
-**How to start the game?**
+### How to start the game?
 
 There are few ways to start:
 

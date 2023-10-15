@@ -5,7 +5,7 @@
 * [Command line interface](Command-line-interface)
 * Display options
 * Sound options
-* [Keybindings and Controller support](Keybindings-and-Controller-support)
+* [Controls](Controls)
 * [Gameplay enhancements](Gameplay-enhancements)
 * Modding support
 * [Changelog](Changelog)

@@ -1,6 +1,4 @@
-## Command line interface
-
-The most interesting once are:
+The most interesting options once are:
 
 `-vanilla`
 

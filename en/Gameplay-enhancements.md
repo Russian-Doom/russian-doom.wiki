@@ -1,16 +1,14 @@
-# Gameplay enhancements
-
 There are multiple gameplay settings that can be toggled from the Options menu.
 Some of them are visual enhancers that make the game look prettier, while others can change the way the game plays
 (beware, this could break certain maps!)
 
-**Game mechanics**
+### Game mechanics
 
 * **Strict vanilla mode:** There are numerous small bug fixes which sometimes affect game mechanics more or less.
   By setting this option to "On", all fixes will be disabled for retaining 100% original game mechanics.
   No changes will be made to the values of "unsafe" gameplay options, they just be shaded to indicate their inactivity.
 
-**Graphical**
+### Graphical
 
 * **Brightmaps:** This enables brightmaps for Game's textures, which makes certain textures with bright areas illuminate in dark areas.
   Disable this if you are playing a wad that replaces the textures in order to avoid any issues with brightmaps.
@@ -47,7 +45,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **Flip Weapons:** Turning this on will horizontally flip the weapons.
   This doesn't have much practical use other than making left-handed players more welcome.
 
-**Status Bar**
+### Status Bar
 
 * **Extra Player Faces:** Turning this setting on will give the HUD mugshot additional faces.
   This is most apparent when an invulnerability sphere is activated.
@@ -59,7 +57,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **Colored health gem:** If this setting is turned on, Gem at the bottom of the Heretic/Hexen status bar is color-coded based on player's health.
   There are two variants of coloring: with brighter colors and with lighter once.
 
-**Coloring**
+### Coloring
 
 * **High Value:** This is the color used for the HUD when you have more than 100% health or
   more than 100% (50% with a backpack) of ammo for your selected weapon.
@@ -80,13 +78,13 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **No Armor:** If you have no armor, this will select the color used for the HUD.
   If an invulnerability sphere is in effect, the number will always be white.
 
-**Heretic ammo widget**
+### Heretic ammo widget
 
 * **Draw widget:** If this setting is set on "Brief", the ammo widget will only show the amount of player's current ammo.
   If this setting is set on "Full", the ammo widget will show both the amount of player's current ammo and the maximum amount of ammo player can cary.
 * **Coloring:** If this setting is turned on, numbers used to ammo amount are color-coded.
 
-**Audible**
+### Audible
 
 * **Sound Attenuation Axises:** The default setting is "X/Y", which limits the sound origins to the X and Y axes only.
   "X/Y/Z" allows the Z axis to affect sound attenuation, which can be a bit disorienting for people more used to the vanilla setting.
@@ -101,7 +99,7 @@ Some of them are visual enhancers that make the game look prettier, while others
   The vanilla setting is off.
   This setting is suppressed by the "Strict vanilla mode" setting.
 
-**Crosshair**
+### Crosshair
 
 * **Draw Crosshair:** Vanilla Doom has no crosshair for the player to use, but International Doom
   has the option of providing the player a crosshair, which can assist with sniping and general aiming.
@@ -122,7 +120,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 	* "Target Highlighting" will have the crosshair change color if an enemy is directly on the crosshair.
 	* "Target Highlighting+Health" combines both of the settings.
 
-**Physical**
+### Physical
 
 * **Collision physics:** If this option is set to "Improved" the following fixes will be applied:
 	* BLOCKMAP bug fix.
@@ -157,7 +155,7 @@ Some of them are visual enhancers that make the game look prettier, while others
   This setting also gives the chainsaw smoother bobbing.
 * **Floating items amplitude:** This setting changes the amplitude of floating items vertical movement.
 
-**Tactical**
+### Tactical
 
 * **Notify of Revealed Secrets:** In vanilla Doom, there is no indication of a secret area being entered.
   Turning this on and entering a secret room plays a sound effect and displays "A secret is revealed!".
@@ -170,7 +168,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **Artifacts timer:** This option enables numerical timer under artifact's indicators and sets their color to:
   "Gold", "Silver", or "Colored" e.g. dependent on the amount of time left.
 
-**Gameplay**
+### Gameplay
 
 * **Default skill level:** Sets the skill level pointed by the cursor when first opening the skill level select menu.
 * **Fix Textures Of Vanilla Maps:** If you are playing maps from retail Doom and have this
@@ -186,7 +184,7 @@ Some of them are visual enhancers that make the game look prettier, while others
   the pain elementals stop spawning additional ones.
   Turning this off removes that limit, but keep in mind that a few maps were built around this limitation, such as Hell Revealed's MAP19.
 
-**Demos**
+### Demos
 
 * **Show Demo Timer:** There are three settings for this option, and they all display a timer in the upper right corner of the screen.
   "Playback" only shows the timer when a demo is playing, "Recording" shows it when the player is recording a demo, and "Always"
