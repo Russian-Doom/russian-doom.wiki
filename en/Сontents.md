@@ -9,7 +9,7 @@
 * [Gameplay enhancements](Gameplay-enhancements)
 * Modding support
 * [Changelog](Changelog)
-  * [legacy International Doom Changelog](Legacy-ID-changelog)
-  * [legacy Russian Doom Changelog](Legacy-RD-changelog)
+  * [Legacy International Doom Changelog](Legacy-ID-changelog)
+  * [Legacy Russian Doom Changelog](Legacy-RD-changelog)
 * [Project background](Project-background)
 * [Acknowledgments](Acknowledgments)
