@@ -14,9 +14,9 @@
 
 ### History of changes
 
-Changelog for the current and upcoming versions available in [English](en-Changelog)
-and [Russian](ru-Changelog) languages.  
-Changelog for legacy International Doom versions available in [English](en-ID-Legacy-changelog)
-and [Russian](ru-ID-Legacy-changelog) languages.  
-Changelog for legacy Russian Doom versions available in [English](en-RD-Legacy-changelog)
-and [Russian](ru-RD-Legacy-changelog) languages.
+Changelog for the current and upcoming versions available
+in [English](Changelog) and [Russian](История-изменений) languages.  
+Changelog for legacy International Doom versions available
+in [English](Legacy-ID-changelog) and [Russian](История-изменений-старых-версий-ID) languages.  
+Changelog for legacy Russian Doom versions available
+in [English](Legacy-RD-changelog) and [Russian](История-изменений-старых-версий-RD) languages.

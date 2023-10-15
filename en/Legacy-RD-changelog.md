@@ -1,5 +1,5 @@
-[**Modern RD versions**](en-Changelog)  
-[**Legacy ID versions**](en-ID-Legacy-changelog)
+[**Modern RD versions**](Changelog)  
+[**Legacy ID versions**](Legacy-ID-changelog)
 
 
 ## Russian Doom 5.1 (2021-12-26)
