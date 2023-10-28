@@ -98,5 +98,5 @@ but you will need to move them to a new location by yourself anyway.
 * Renamed values for "Fake Contrast" option from "on"/"off" to "original"/"off" (thanks OpenRift).
 
 
-[**Legacy ID versions**](Legacy-ID-changelog)
+[**Legacy ID versions**](Legacy-ID-changelog)  
 [**Legacy RD versions**](Legacy-RD-changelog)
