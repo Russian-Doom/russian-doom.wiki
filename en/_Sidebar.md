@@ -13,3 +13,6 @@
 	* [Legacy Russian Doom Changelog](Legacy-RD-changelog)
 * [Project background](Project-background)
 * [Acknowledgments](Acknowledgments)
+
+Other languages:
+* [Русский](Оглавление)
