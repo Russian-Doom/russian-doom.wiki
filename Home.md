@@ -1,5 +1,4 @@
 # Welcome to Russian Doom Wiki!
 
-## Chose you language
-## [English](Сontents)
-## [Русский](Оглавление)
+### [English](Сontents)
+### [Русский](Оглавление)
