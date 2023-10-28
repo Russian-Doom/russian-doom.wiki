@@ -14,5 +14,10 @@
 * [Project background](Project-background)
 * [Acknowledgments](Acknowledgments)
 
-Other languages:
+Wiki on other languages:
 * [Русский](Оглавление)
+
+Other pages:
+* [Antivirus FAQ](Antivirus-FAQ)
+* [Get on Linux](Get-on-Linux)
+* [Developer's corner](Developers-corner)

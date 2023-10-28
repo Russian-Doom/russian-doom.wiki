@@ -14,5 +14,10 @@
 * [Предыстория проекта](Предыстория-проекта)
 * [Благодарности](Благодарности)
 
-Other languages:
+Wiki on other languages:
 * [English](Сontents)
+
+Other pages:
+* [Antivirus FAQ](Antivirus-FAQ)
+* [Get on Linux](Get-on-Linux)
+* [Developer's corner](Developers-corner)
