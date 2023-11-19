@@ -1,6 +1,13 @@
 ## Russian Doom 6.4 (202?-??-??)
 
-WIP
+### Graphics (Doom)
+
+* Improved brightmaps for:
+  * Armor bonus sprite (by JNechaevsky)
+  * BFG world sprite (by JNechaevsky)
+  * BFG firing sprite (by JNechaevsky)
+  * `SW2STONE` texture in Doom 1 (by JNechaevsky)
+  * `M_TEC` texture in TNT (by Dasperal, inspired by JNechaevsky)
 
 
 ## Russian Doom 6.3 (2023-10-29)
