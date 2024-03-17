@@ -1,13 +1,28 @@
 ## Russian Doom 6.4 (202?-??-??)
 
-### Graphics (Doom)
+### Graphics
 
-* Improved brightmaps for:
+* **[Doom]** Improved brightmaps for:
   * Armor bonus sprite (by JNechaevsky)
   * BFG world sprite (by JNechaevsky)
   * BFG firing sprite (by JNechaevsky)
   * `SW2STONE` texture in Doom 1 (by JNechaevsky)
   * `M_TEC` texture in TNT (by Dasperal, inspired by JNechaevsky)
+
+* **[Hexen]** A bit nicer alignment for vertical fourth weapon widget for mage class
+
+### Status bar
+
+* **[Hexen]** Added on screen timer for the Torch artifact.
+* **[Hexen]** Map name on the automap screen is now displayed 5 pixels upper
+  so long names didn't overlap with the status bar.
+
+### Menu
+
+* **[All]** Implemented value change by 10 instead of by one while holding Run button for all generic "sliders" in menus.
+* **[Hexen]** Added "Show active artifacts" toggle in the "Status Bar" section of the "Gameplay settings" menu.
+* **[Hexen]** Added sound to map selector in the Level Select menu.
+* **[Hexen]** Fixed typo in Level select menu "зелная"->"зеленая".
 
 
 ## Russian Doom 6.3 (2023-10-29)
