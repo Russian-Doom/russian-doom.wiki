@@ -1,5 +1,22 @@
 ## Russian Doom 6.4 (202?-??-??)
 
+### Technical improvements
+
+* **[All]** Screenshots are now saved to the "screenshots/" subdirectory.
+* **[Doom]** Added support for 4-6 episode par times in BEX.
+
+### Bug fixes
+
+* **[Doom]** Fixed bug with extra fast Demons when the game was started with
+  any form of fast monsters using the Level Select menu.
+* **[Doom]** Fixed brightmap for Sigil.
+* **[Hexen]** Fixed bug with Backpack added using the Level select menu didn't double Phoenix and Firemace max ammo.
+* **[Hexen]** Fixed translation of values for option "Проигрывать демозаписи", was inverted.
+* **[Heretic][Hexen]** Fixed internal resources lookup on Linux.
+* **[Heretic][Hexen]** Fixed bug with the music change was restoring the music volume for the inactive window
+  even if "Mute inactive window" option was enabled.
+* **[Hexen]** Fixed "Script 0 error" on Hexen MAP25 when "Fix errors on vanilla maps" option is enabled.
+
 ### Graphics
 
 * **[Doom]** Improved brightmaps for:
