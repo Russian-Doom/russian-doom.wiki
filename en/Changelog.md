@@ -13,6 +13,7 @@ Graphics lumps by Dasperal.
 
 * **[All]** Screenshots are now saved to the "screenshots/" subdirectory.
 * **[Doom]** Added support for 4-6 episode par times in BEX.
+* **[All]** CLI parameters `-record` / `-recordfrom` now properly process file names with the `.lmp` extension.
 
 ### Bug fixes
 
