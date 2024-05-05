@@ -14,6 +14,7 @@ Graphics lumps by Dasperal.
 * **[All]** Screenshots are now saved to the "screenshots/" subdirectory.
 * **[Doom]** Added support for 4-6 episode par times in BEX.
 * **[All]** CLI parameters `-record` / `-recordfrom` now properly process file names with the `.lmp` extension.
+* **[All]** Enabled mouse look in recommended default settings
 
 ### Bug fixes
 
@@ -24,8 +25,10 @@ Graphics lumps by Dasperal.
 * **[Hexen]** Fixed translation of values for option "Проигрывать демозаписи", was inverted.
 * **[Heretic][Hexen]** Fixed internal resources lookup on Linux.
 * **[Heretic][Hexen]** Fixed bug with the music change was restoring the music volume for the inactive window
-  even if "Mute inactive window" option was enabled.
+  even if the "Mute inactive window" option was enabled.
 * **[Hexen]** Fixed "Script 0 error" on Hexen MAP25 when "Fix errors on vanilla maps" option is enabled.
+* **[All]** Added missing server-side num_players validation ([CVE-2020-14983](https://github.com/advisories/GHSA-cvfr-xv48-v96r)).
+* **[All]** Added missing client-side ticdup validation.
 
 ### Gameplay
 
