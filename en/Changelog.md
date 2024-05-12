@@ -29,21 +29,28 @@ Graphics lumps by Dasperal.
 * **[Hexen]** Fixed "Script 0 error" on Hexen MAP25 when "Fix errors on vanilla maps" option is enabled.
 * **[All]** Added missing server-side num_players validation ([CVE-2020-14983](https://github.com/advisories/GHSA-cvfr-xv48-v96r)).
 * **[All]** Added missing client-side ticdup validation.
+* **[Doom]** Fixed bug with wrong ENDOOM in Russian language for Freedoom and Freedm.
+* **[All]** Fixed config file corruption if username in Windows contains non-english characters.
 
 ### Gameplay
 
-* **[Heretic][Hexen]** Added the "Center inventory cursor" option to the Gameplay options menu.
+* **[Heretic][Hexen]** Added the "Center inventory cursor" option to the Gameplay options menu.  
   When this option is enabled,
-  the selected item will be displayed in the middle of the inventory bar (if possible) when it is opening.
+  the selected item will be displayed in the middle of the inventory bar (if possible) when it is opening.  
   If there are not enough items on one of the sides to fill the inventory bar,
-  they will be shifted to that side or left if there are less than seven items in the inventory.
+  they will be shifted to that side or left if there are less than seven items in the inventory.  
   Always disabled in `-vanilla`.
-* **[Heretic][Hexen]** Added the "Skip unused artifact" option to the Gameplay options menu.
+* **[Heretic][Hexen]** Added the "Skip unused artifact" option to the Gameplay options menu.  
   When this option is enabled (vanilla),
   if you try to use an artifact that can't be used (e.g., Quartz flask while having 100 HP),
-  then the previous artifact in inventory will be selected.
-  Also, when not selected artifact is expended, the selected one will be reset to the first one.
+  then the previous artifact in inventory will be selected.  
+  Also, when not selected artifact is expended, the selected one will be reset to the first one.  
   Always enabled in `-vanilla`, netgame and demo playback/recording.
+* **[Hexen]** Added the "Wand start game mode" option to the Gameplay options menu.  
+  When this option is enabled and player travels to the new map cluster,
+  his health, armor, powerups, weapons, mana, keys and artifacts will be reset, while preserving global game state. 
+  Puzzle items are also preserved for wad compatibility.  
+  Always disabled in `-vanilla`, netgame and demo playback/recording.
 
 ### Graphics
 
