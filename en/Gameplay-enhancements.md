@@ -140,7 +140,7 @@ Some of them are visual enhancers that make the game look prettier, while others
   on a ledge, they will not fall down unless they are standing on the edge of the sector, or they are affected by momentum.
   This setting applies small amounts of momentum to monsters so that they are pushed off of the edge of the sector.
   This setting is suppressed by the "Strict vanilla mode" setting.
-* **Lethal Pellet of a Point-Blank SSG:** When firing a Super Shotgun up close to a small
+* **SSG gibs enemies:** When firing a Super Shotgun up close to a small
   enemy such as an imp, if this setting is on, there is a chance that the monster will gib.
   Normally, such an occurrence is impossible in vanilla Doom.
   This option is suppressed by the "Strict vanilla mode" setting.

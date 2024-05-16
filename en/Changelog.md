@@ -75,6 +75,7 @@ Graphics lumps by Dasperal.
 * **[Hexen]** Added "Show active artifacts" toggle in the "Status Bar" section of the "Gameplay settings" menu.
 * **[Hexen]** Added sound to map selector in the Level Select menu.
 * **[Hexen]** Fixed typo in Level select menu "зелная"->"зеленая".
+* **[Doom]** Renamed the "Lethal pellet of a point-blank SSG" gameplay option to the "SSG gibs enemies"
 
 
 ## Russian Doom 6.3 (2023-10-29)
