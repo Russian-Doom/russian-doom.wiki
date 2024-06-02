@@ -51,6 +51,14 @@ Graphics lumps by Dasperal.
   his health, armor, powerups, weapons, mana, keys and artifacts will be reset, while preserving global game state. 
   Puzzle items are also preserved for wad compatibility.  
   Always disabled in `-vanilla`, netgame and demo playback/recording.
+* **[Hexen]** Added optional fix for vanilla bug with Heresiarch zero cast time.  
+  When Heresiarch loses his target, he switches to Spawn state and
+  spawns another set of his cubes. Each additional cube reduces cast time until it becomes instant.
+  This leads to almost permanent invulnerability spell.  
+  Switch available in config as `heresiarch_zero_cast_time_fix` parameter.
+  1 = fix enabled, 0 = fix disabled.  
+  Enabled by default in Recommended settings and disabled by default in Vanilla settings.  
+  Always disabled in `-vanilla`, netgame and demo playback/recording.
 
 ### Graphics
 
