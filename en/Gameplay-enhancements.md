@@ -4,24 +4,24 @@ Some of them are visual enhancers that make the game look prettier, while others
 
 ### Game mechanics
 
-* **Strict vanilla mode:** There are numerous small bug fixes which sometimes affect game mechanics more or less.
+* **Strict vanilla mode:** There are many small bug fixes that sometimes affect game mechanics more or less.
   By setting this option to "On", all fixes will be disabled for retaining 100% original game mechanics.
   No changes will be made to the values of "unsafe" gameplay options, they just be shaded to indicate their inactivity.
 
 ### Graphical
 
 * **Brightmaps:** This enables brightmaps for Game's textures, which makes certain textures with bright areas illuminate in dark areas.
-  Disable this if you are playing a wad that replaces the textures in order to avoid any issues with brightmaps.
+  Disable this if you are playing a wad that replaces the textures to avoid any issues with brightmaps.
   The default behavior is on.
-* **Fake Contrast:** Turning this off will make walls no longer appear lighter in certain angles,
-  which mimics how the console ports of Doom typically renders them.
+* **Fake Contrast:** Turning this off will make walls no longer appear lighter at certain angles,
+  which mimics how the console ports of Doom typically render them.
   By default, fake contrast is off.
 * **Translucency:** Turn this on to enable certain projectiles to appear transparent, making them see-through to a certain degree.
   The default behavior is on.
-* **Fuzz Effect:** The spectres and players under the influence of a Blur Sphere use an
+* **Fuzz Effect:** The specters and players under the influence of a Blur Sphere use an
   effect to give them a fuzzy appearance that makes them difficult to see clearly.
 	* The "Original" setting is how vanilla Doom renders the effect.
-	* The "Original (B&W)" setting makes anything behind the effect greyscale.
+	* The "Original (B&W)" setting makes anything behind the effect in grayscale.
 	* Both the "Improved" and "Improved (B&W)" setting function the same, only instead
 	  of using Doom's regular fuzz effect, uses Russian Doom's fuzz effect that fixes bugs related to the effect.
 	* "Translucent" gives the fuzz effect the same visual effect as the "Translucency" setting.
@@ -43,14 +43,14 @@ Some of them are visual enhancers that make the game look prettier, while others
   on the map to have a random chance of being mirrored, which can provide visual variety
   in the level, especially on a map with many monsters being killed.
 * **Flip Weapons:** Turning this on will horizontally flip the weapons.
-  This doesn't have much practical use other than making left-handed players more welcome.
+  This has little practical use other than making left-handed players more welcome.
 
 ### Status Bar
 
 * **Extra Player Faces:** Turning this setting on will give the HUD mugshot additional faces.
-  This is most apparent when an invulnerability sphere is activated.
+  This is most noticeable when an invulnerability sphere is activated.
 * **Show Negative Health:** If this setting is on, instead of having 0% health on death,
-  the status bar's health value will simply continue on to the negatives, showing for example, -5% health.
+  the status bar's health value will simply continue on to the negatives, showing, for example, -5% health.
 * **Colored Hud Elements:** If this setting is turned on, numbers used to indicate health, armor, and ammo are color-coded.
   There is another setting that only touches numbers instead of the percentage sign.
   The colors used can be chosen from the "Coloring" section.
@@ -71,7 +71,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **Critical Value:** This is the color used for the HUD when you have less than 33% health
   or less than 25% (less than 12.5% with a backpack) of ammo for your selected weapon.
   If an invulnerability sphere is in effect, the number for the health will always be white.
-* **Armor Type 1:** If you pick up green armor or a armor bonus, this will select the color used for the HUD.
+* **Armor Type 1:** If you pick up green armor or an armor bonus, this will select the color used for the HUD.
   If an invulnerability sphere is in effect, the number will always be white.
 * **Armor Type 2:** If you pick up blue armor, this will select the color used for the HUD.
   If an invulnerability sphere is in effect, the number will always be white.
@@ -81,7 +81,8 @@ Some of them are visual enhancers that make the game look prettier, while others
 ### Heretic ammo widget
 
 * **Draw widget:** If this setting is set on "Brief", the ammo widget will only show the amount of player's current ammo.
-  If this setting is set on "Full", the ammo widget will show both the amount of player's current ammo and the maximum amount of ammo player can cary.
+  If this setting is set on "Full",
+  the ammo widget will show both the amount of player's current ammo and the maximum amount of ammo player can carry.
 * **Coloring:** If this setting is turned on, numbers used to ammo amount are color-coded.
 
 ### Audible
@@ -92,7 +93,7 @@ Some of them are visual enhancers that make the game look prettier, while others
   This setting can skip that part allowing an instant quit to desktop.
 * **Sound of Crushing Corpses:** When doors close on dead enemies, they will normally crush them without making any sounds.
   This setting enables the gibbing sound to play every time a monster is crushed.
-* **Single Sound of Blazing Door:** In vanilla Doom, very fast opening doors can sometimes play the opening sound twice.
+* **Single Sound of Blazing Door:** In vanilla Doom, rapid opening doors can sometimes play the opening sound twice.
   This setting fixes that bug and makes it only play once.
 * **Monster Alert Waking Up Others:** If this setting is on and monsters are alerted,
   any nearby monsters will also be alerted to the player's presence.
@@ -102,7 +103,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 ### Crosshair
 
 * **Draw Crosshair:** Vanilla Doom has no crosshair for the player to use, but Russian Doom
-  has the option of providing the player a crosshair, which can assist with sniping and general aiming.
+  has the option of providing the player with a crosshair, which can help with sniping and general aiming.
 * **Shape:** This option can set the crosshair's shape to one of:
 	* "Cross" – Cross with space in the center.
 	* "Cross/2" – Cross with connected lines in the shape of `+`.
@@ -150,8 +151,8 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **Items Are Tossed When Dropped:** If a monster drops an item on death, the item will be directly on the monster's corpse.
   If this setting is activated, items will be thrown and slightly scattered across from where the monster died.
   This setting is suppressed by the "Strict vanilla mode" setting.
-* **Weapon Bobbing While Firing:** When firing, the weapon will stay in place as it does it's firing animation.
-  This setting will keep the bobbing as the weapon is firing.
+* **Weapon Bobbing While Firing:** When firing, the weapon will stay in place as it does its firing animation.
+  This setting will keep the bobbing as the weapon is fired.
   This setting also gives the chainsaw smoother bobbing.
 * **Floating items amplitude:** This setting changes the amplitude of floating items vertical movement.
 
@@ -166,7 +167,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 * **Show active artifacts:** If this setting set to "All", indicators for "Torch", "Shadowsphere" and "Ring of Invincibility"
   will be shown on top of the screen additionally to "Tom of Power" and "Wings of Wrath".
 * **Artifacts timer:** This option enables numerical timer under artifact's indicators and sets their color to:
-  "Gold", "Silver", or "Colored" e.g. dependent on the amount of time left.
+  "Gold", "Silver", or "Colored" i.e., dependent on the amount of time left.
 
 ### Gameplay
 
