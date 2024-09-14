@@ -14,7 +14,9 @@ Graphics lumps by Dasperal.
 * **[All]** Screenshots are now saved to the "screenshots/" subdirectory.
 * **[Doom]** Added support for 4-6 episode par times in BEX.
 * **[All]** CLI parameters `-record` / `-recordfrom` now properly process file names with the `.lmp` extension.
-* **[All]** Enabled mouse look in recommended default settings
+* **[All]** Enabled mouse look in the recommended default settings.
+* **[Linux][All]** Added `.desktop` files and AppStream metadata.
+* **[Doom]** Added support for more Steam/GOG releases of Doom for IWad auto-search.
 
 ### Bug fixes
 
@@ -31,6 +33,8 @@ Graphics lumps by Dasperal.
 * **[All]** Added missing client-side ticdup validation.
 * **[Doom]** Fixed bug with wrong ENDOOM in Russian language for Freedoom and Freedm.
 * **[All]** Fixed config file corruption if username in Windows contains non-english characters.
+* **[Linux][All]** Fixed bug with "Open with..." feature wasn't working.
+* **[All]** Fixed display of fatal error messages.
 
 ### Gameplay
 
