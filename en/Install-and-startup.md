@@ -43,15 +43,15 @@ IWADs is necessary to be placed in root folder with executable files.
 
 There are few ways to start:
 
-1) Command line parameter `-iwad`. Example of launching DOOM II: `inter-doom –iwad DOOM2.WAD`
+1) Command line parameter `-iwad`. Example of launching DOOM II: `russian-doom –iwad DOOM2.WAD`
 2) Creating of batch files according the analogy of the order above.
 
 No need to use `-file` for loading Russian resources, port will load them by itself, according to launched game, and it's version.
 
 **Note:**
-* Wad "Sigil" is starting through `-file`, i.e.: `inter-doom -file sigil.wad`.
-* Addon "No Rest for the Living" is starting through `-file`, i.e.: `inter-doom -file nerve.wad`.
-* Addon "Hexen: Deathkings of the Dark Citadel" is starting through `-file`, i.e.: `inter-hexen -file hexdd.wad`.
+* Wad "Sigil" is starting through `-file`, i.e.: `russian-doom -file sigil.wad`.
+* Addon "No Rest for the Living" is starting through `-file`, i.e.: `russian-doom -file nerve.wad`.
+* Addon "Hexen: Deathkings of the Dark Citadel" is starting through `-file`, i.e.: `russian-hexen -file hexdd.wad`.
 
 
 ## Directory based wad autoload

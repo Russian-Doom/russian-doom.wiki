@@ -33,9 +33,9 @@ Additionally, the port has numerous vanilla bug fixes, enhanced 640x400 and 1280
 improved game palettes, removed limits and offers many optional aesthetic game enhancements.
 
 <a name="1"></a><sup>[1](#1)</sup> Translation and restoration.
-No need to download anything, Beta is available "from the box" with command line parameter: `inter-doom -beta`  
+No need to download anything, Beta is available "from the box" with command line parameter: `russian-doom -beta`  
 <a name="2"></a><sup>[2](#2)</sup> As a total conversion, with preserving and emulating important assets.
-Available "from the box" with command line parameter: `inter-doom -jaguar`
+Available "from the box" with command line parameter: `russian-doom -jaguar`
 
 
 ## Port specifics

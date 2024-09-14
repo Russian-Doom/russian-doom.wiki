@@ -23,7 +23,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 	* The "Original" setting is how vanilla Doom renders the effect.
 	* The "Original (B&W)" setting makes anything behind the effect greyscale.
 	* Both the "Improved" and "Improved (B&W)" setting function the same, only instead
-	  of using Doom's regular fuzz effect, uses International Doom's fuzz effect that fixes bugs related to the effect.
+	  of using Doom's regular fuzz effect, uses Russian Doom's fuzz effect that fixes bugs related to the effect.
 	* "Translucent" gives the fuzz effect the same visual effect as the "Translucency" setting.
 
   By default, the setting is on "Improved".
@@ -101,7 +101,7 @@ Some of them are visual enhancers that make the game look prettier, while others
 
 ### Crosshair
 
-* **Draw Crosshair:** Vanilla Doom has no crosshair for the player to use, but International Doom
+* **Draw Crosshair:** Vanilla Doom has no crosshair for the player to use, but Russian Doom
   has the option of providing the player a crosshair, which can assist with sniping and general aiming.
 * **Shape:** This option can set the crosshair's shape to one of:
 	* "Cross" – Cross with space in the center.
