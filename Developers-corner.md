@@ -14,8 +14,13 @@
 
 ### Links to upstream repositories for libraries
 
-* SDL: https://github.com/libsdl-org/SDL
-* SDL_mixer: https://github.com/libsdl-org/SDL_mixer
-* SDL_net: https://github.com/libsdl-org/SDL_net
-* samplerate: https://github.com/libsndfile/libsamplerate
-* miniz: https://github.com/richgel999/miniz
+* [SDL2](https://github.com/libsdl-org/SDL)
+  * [vcpkg](https://github.com/microsoft/vcpkg/tree/master/ports/sdl2)
+* [SDL2_mixer](https://github.com/libsdl-org/SDL_mixer)
+  * [vcpkg](https://github.com/microsoft/vcpkg/tree/master/ports/sdl2-mixer)
+* [SDL2_net](https://github.com/libsdl-org/SDL_net)
+  * [vcpkg](https://github.com/microsoft/vcpkg/tree/master/ports/sdl2-net)
+* [samplerate](https://github.com/libsndfile/libsamplerate)
+  * [vcpkg](https://github.com/microsoft/vcpkg/tree/master/ports/libsamplerate)
+* [miniz](https://github.com/richgel999/miniz)
+  * [vcpkg](https://github.com/microsoft/vcpkg/tree/master/ports/miniz)
